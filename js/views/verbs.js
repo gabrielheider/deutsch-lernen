@@ -20,6 +20,8 @@ const KEYBOARD_QUESTION = 'Πώς βάζω γερμανικό πληκτρολό
 const KEYBOARD_HELP = 'Στο iPhone: Ρυθμίσεις › Γενικά › Πληκτρολόγιο › Πληκτρολόγια › Προσθήκη νέου πληκτρολογίου › Γερμανικά. '
   + 'Στην ίδια σελίδα άνοιξε την «Ενεργοποίηση υπαγόρευσης», αλλιώς δεν εμφανίζεται το μικρόφωνο. '
   + 'Μετά αλλάζεις πληκτρολόγιο με το κουμπί της υδρογείου, κάτω αριστερά. Τότε η υπαγόρευση καταλαβαίνει γερμανικά.';
+const KEYBOARD_HELP_ANDROID = 'Στο Android (Gboard): πάτα το γρανάζι πάνω στο πληκτρολόγιο › Γλώσσες › Προσθήκη πληκτρολογίου › Γερμανικά. '
+  + 'Αλλάζεις γλώσσα με το κουμπί της υδρογείου ή κρατώντας πατημένο το πλήκτρο διαστήματος. Το μικρόφωνο είναι πάνω δεξιά στο πληκτρολόγιο.';
 const MIC_BROKEN_TEXT = 'Η αναγνώριση φωνής του προγράμματος περιήγησης δεν λειτουργεί εδώ. Χρησιμοποίησε το μικρόφωνο του πληκτρολογίου.';
 const NOTHING_HEARD_TEXT = 'Δεν ακούστηκε τίποτα. Δοκίμασε ξανά.';
 
@@ -526,10 +528,10 @@ function micButton(notice, onText) {
   return b;
 }
 
-// Folded help: how to get the German keyboard (and with it German dictation) on the iPhone.
+// Folded help: how to get the German keyboard (and with it German dictation) on iPhone and Android.
 function keyboardHelp() {
   const box = el('details', 'keyboard-help');
-  box.append(el('summary', null, KEYBOARD_QUESTION), el('p', null, KEYBOARD_HELP));
+  box.append(el('summary', null, KEYBOARD_QUESTION), el('p', null, KEYBOARD_HELP), el('p', null, KEYBOARD_HELP_ANDROID));
   return box;
 }
 
