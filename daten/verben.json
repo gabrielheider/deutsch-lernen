@@ -1,0 +1,397 @@
+{ "verben": [
+  { "id": "v-0001", "el": "δουλεύω", "de": "arbeiten", "stufe": "A1",
+    "hinweis": "Ομαλό ρήμα. Το θέμα λήγει σε -t, γι’ αυτό μπαίνει -e-: du arbeitest, er arbeitet.",
+    "formen": {
+      "praesens":    ["arbeite", "arbeitest", "arbeitet", "arbeiten", "arbeitet", "arbeiten"],
+      "perfekt":     ["habe gearbeitet", "hast gearbeitet", "hat gearbeitet", "haben gearbeitet", "habt gearbeitet", "haben gearbeitet"],
+      "futur":       ["werde arbeiten", "wirst arbeiten", "wird arbeiten", "werden arbeiten", "werdet arbeiten", "werden arbeiten"],
+      "imperativ":   ["arbeite", "arbeitet", "arbeiten Sie"],
+      "praeteritum": ["arbeitete", "arbeitetest", "arbeitete", "arbeiteten", "arbeitetet", "arbeiteten"],
+      "konjunktiv2": ["würde arbeiten", "würdest arbeiten", "würde arbeiten", "würden arbeiten", "würdet arbeiten", "würden arbeiten"]
+    } },
+  { "id": "v-0002", "el": "είμαι", "de": "sein", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα. Παρακείμενος με sein: ich bin gewesen. Για το παρελθόν λέμε συνήθως war.",
+    "formen": {
+      "praesens":    ["bin", "bist", "ist", "sind", "seid", "sind"],
+      "perfekt":     ["bin gewesen", "bist gewesen", "ist gewesen", "sind gewesen", "seid gewesen", "sind gewesen"],
+      "futur":       ["werde sein", "wirst sein", "wird sein", "werden sein", "werdet sein", "werden sein"],
+      "imperativ":   ["sei", "seid", "seien Sie"],
+      "praeteritum": ["war", "warst", "war", "waren", "wart", "waren"],
+      "konjunktiv2": ["wäre", "wärst", "wäre", "wären", "wärt", "wären"]
+    } },
+  { "id": "v-0003", "el": "μιλάω", "de": "sprechen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα, e → i: du sprichst, er spricht, sprich! Αόριστος sprach, μετοχή gesprochen.",
+    "formen": {
+      "praesens":    ["spreche", "sprichst", "spricht", "sprechen", "sprecht", "sprechen"],
+      "perfekt":     ["habe gesprochen", "hast gesprochen", "hat gesprochen", "haben gesprochen", "habt gesprochen", "haben gesprochen"],
+      "futur":       ["werde sprechen", "wirst sprechen", "wird sprechen", "werden sprechen", "werdet sprechen", "werden sprechen"],
+      "imperativ":   ["sprich", "sprecht", "sprechen Sie"],
+      "praeteritum": ["sprach", "sprachst", "sprach", "sprachen", "spracht", "sprachen"],
+      "konjunktiv2": ["würde sprechen", "würdest sprechen", "würde sprechen", "würden sprechen", "würdet sprechen", "würden sprechen"]
+    } },
+  { "id": "v-0004", "el": "έχω", "de": "haben", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα: du hast, er hat. Για το παρελθόν λέμε συνήθως hatte.",
+    "formen": {
+      "praesens":    ["habe", "hast", "hat", "haben", "habt", "haben"],
+      "perfekt":     ["habe gehabt", "hast gehabt", "hat gehabt", "haben gehabt", "habt gehabt", "haben gehabt"],
+      "futur":       ["werde haben", "wirst haben", "wird haben", "werden haben", "werdet haben", "werden haben"],
+      "imperativ":   ["hab / habe", "habt", "haben Sie"],
+      "praeteritum": ["hatte", "hattest", "hatte", "hatten", "hattet", "hatten"],
+      "konjunktiv2": ["hätte", "hättest", "hätte", "hätten", "hättet", "hätten"]
+    } },
+  { "id": "v-0005", "el": "θέλω", "de": "wollen", "stufe": "A1",
+    "hinweis": "Τροπικό ρήμα (Modalverb): ich will, er will χωρίς κατάληξη. Δεν έχει προστακτική.",
+    "formen": {
+      "praesens":    ["will", "willst", "will", "wollen", "wollt", "wollen"],
+      "perfekt":     ["habe gewollt", "hast gewollt", "hat gewollt", "haben gewollt", "habt gewollt", "haben gewollt"],
+      "futur":       ["werde wollen", "wirst wollen", "wird wollen", "werden wollen", "werdet wollen", "werden wollen"],
+      "praeteritum": ["wollte", "wolltest", "wollte", "wollten", "wolltet", "wollten"],
+      "konjunktiv2": ["wollte", "wolltest", "wollte", "wollten", "wolltet", "wollten"]
+    } },
+  { "id": "v-0006", "el": "μπορώ", "de": "können", "stufe": "A1",
+    "hinweis": "Τροπικό ρήμα (Modalverb): ich kann, er kann χωρίς κατάληξη. Δεν έχει προστακτική.",
+    "formen": {
+      "praesens":    ["kann", "kannst", "kann", "können", "könnt", "können"],
+      "perfekt":     ["habe gekonnt", "hast gekonnt", "hat gekonnt", "haben gekonnt", "habt gekonnt", "haben gekonnt"],
+      "futur":       ["werde können", "wirst können", "wird können", "werden können", "werdet können", "werden können"],
+      "praeteritum": ["konnte", "konntest", "konnte", "konnten", "konntet", "konnten"],
+      "konjunktiv2": ["könnte", "könntest", "könnte", "könnten", "könntet", "könnten"]
+    } },
+  { "id": "v-0007", "el": "κάνω", "de": "machen", "stufe": "A1",
+    "hinweis": "Ομαλό ρήμα. Το συνώνυμο tun είναι ανώμαλο: tat, getan.",
+    "formen": {
+      "praesens":    ["mache", "machst", "macht", "machen", "macht", "machen"],
+      "perfekt":     ["habe gemacht", "hast gemacht", "hat gemacht", "haben gemacht", "habt gemacht", "haben gemacht"],
+      "futur":       ["werde machen", "wirst machen", "wird machen", "werden machen", "werdet machen", "werden machen"],
+      "imperativ":   ["mach / mache", "macht", "machen Sie"],
+      "praeteritum": ["machte", "machtest", "machte", "machten", "machtet", "machten"],
+      "konjunktiv2": ["würde machen", "würdest machen", "würde machen", "würden machen", "würdet machen", "würden machen"]
+    } },
+  { "id": "v-0008", "el": "πάω", "de": "gehen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα: ging, gegangen. Παρακείμενος με sein: ich bin gegangen. Πάω με όχημα = fahren.",
+    "formen": {
+      "praesens":    ["gehe", "gehst", "geht", "gehen", "geht", "gehen"],
+      "perfekt":     ["bin gegangen", "bist gegangen", "ist gegangen", "sind gegangen", "seid gegangen", "sind gegangen"],
+      "futur":       ["werde gehen", "wirst gehen", "wird gehen", "werden gehen", "werdet gehen", "werden gehen"],
+      "imperativ":   ["geh / gehe", "geht", "gehen Sie"],
+      "praeteritum": ["ging", "gingst", "ging", "gingen", "gingt", "gingen"],
+      "konjunktiv2": ["würde gehen / ginge", "würdest gehen / gingest", "würde gehen / ginge", "würden gehen / gingen", "würdet gehen / ginget", "würden gehen / gingen"]
+    } },
+  { "id": "v-0009", "el": "έρχομαι", "de": "kommen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα: kam, gekommen. Παρακείμενος με sein: ich bin gekommen.",
+    "formen": {
+      "praesens":    ["komme", "kommst", "kommt", "kommen", "kommt", "kommen"],
+      "perfekt":     ["bin gekommen", "bist gekommen", "ist gekommen", "sind gekommen", "seid gekommen", "sind gekommen"],
+      "futur":       ["werde kommen", "wirst kommen", "wird kommen", "werden kommen", "werdet kommen", "werden kommen"],
+      "imperativ":   ["komm / komme", "kommt", "kommen Sie"],
+      "praeteritum": ["kam", "kamst", "kam", "kamen", "kamt", "kamen"],
+      "konjunktiv2": ["käme / würde kommen", "kämst / kämest / würdest kommen", "käme / würde kommen", "kämen / würden kommen", "kämt / kämet / würdet kommen", "kämen / würden kommen"]
+    } },
+  { "id": "v-0010", "el": "λέω", "de": "sagen", "stufe": "A1",
+    "hinweis": "Ομαλό ρήμα: sagte, gesagt.",
+    "formen": {
+      "praesens":    ["sage", "sagst", "sagt", "sagen", "sagt", "sagen"],
+      "perfekt":     ["habe gesagt", "hast gesagt", "hat gesagt", "haben gesagt", "habt gesagt", "haben gesagt"],
+      "futur":       ["werde sagen", "wirst sagen", "wird sagen", "werden sagen", "werdet sagen", "werden sagen"],
+      "imperativ":   ["sag / sage", "sagt", "sagen Sie"],
+      "praeteritum": ["sagte", "sagtest", "sagte", "sagten", "sagtet", "sagten"],
+      "konjunktiv2": ["würde sagen", "würdest sagen", "würde sagen", "würden sagen", "würdet sagen", "würden sagen"]
+    } },
+  { "id": "v-0011", "el": "βλέπω", "de": "sehen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα, e → ie: du siehst, er sieht, sieh! Αόριστος sah, μετοχή gesehen.",
+    "formen": {
+      "praesens":    ["sehe", "siehst", "sieht", "sehen", "seht", "sehen"],
+      "perfekt":     ["habe gesehen", "hast gesehen", "hat gesehen", "haben gesehen", "habt gesehen", "haben gesehen"],
+      "futur":       ["werde sehen", "wirst sehen", "wird sehen", "werden sehen", "werdet sehen", "werden sehen"],
+      "imperativ":   ["sieh", "seht", "sehen Sie"],
+      "praeteritum": ["sah", "sahst", "sah", "sahen", "saht", "sahen"],
+      "konjunktiv2": ["würde sehen", "würdest sehen", "würde sehen", "würden sehen", "würdet sehen", "würden sehen"]
+    } },
+  { "id": "v-0012", "el": "τρώω", "de": "essen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα, e → i: du isst, er isst, iss! Αόριστος aß, μετοχή gegessen.",
+    "formen": {
+      "praesens":    ["esse", "isst", "isst", "essen", "esst", "essen"],
+      "perfekt":     ["habe gegessen", "hast gegessen", "hat gegessen", "haben gegessen", "habt gegessen", "haben gegessen"],
+      "futur":       ["werde essen", "wirst essen", "wird essen", "werden essen", "werdet essen", "werden essen"],
+      "imperativ":   ["iss", "esst", "essen Sie"],
+      "praeteritum": ["aß", "aßt / aßest", "aß", "aßen", "aßt", "aßen"],
+      "konjunktiv2": ["würde essen", "würdest essen", "würde essen", "würden essen", "würdet essen", "würden essen"]
+    } },
+  { "id": "v-0013", "el": "πίνω", "de": "trinken", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα: trank, getrunken.",
+    "formen": {
+      "praesens":    ["trinke", "trinkst", "trinkt", "trinken", "trinkt", "trinken"],
+      "perfekt":     ["habe getrunken", "hast getrunken", "hat getrunken", "haben getrunken", "habt getrunken", "haben getrunken"],
+      "futur":       ["werde trinken", "wirst trinken", "wird trinken", "werden trinken", "werdet trinken", "werden trinken"],
+      "imperativ":   ["trink / trinke", "trinkt", "trinken Sie"],
+      "praeteritum": ["trank", "trankst", "trank", "tranken", "trankt", "tranken"],
+      "konjunktiv2": ["würde trinken", "würdest trinken", "würde trinken", "würden trinken", "würdet trinken", "würden trinken"]
+    } },
+  { "id": "v-0014", "el": "ξέρω", "de": "wissen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα: ich weiß, er weiß χωρίς κατάληξη. Ξέρω πρόσωπο ή τόπο = kennen. Δεν έχει προστακτική.",
+    "formen": {
+      "praesens":    ["weiß", "weißt", "weiß", "wissen", "wisst", "wissen"],
+      "perfekt":     ["habe gewusst", "hast gewusst", "hat gewusst", "haben gewusst", "habt gewusst", "haben gewusst"],
+      "futur":       ["werde wissen", "wirst wissen", "wird wissen", "werden wissen", "werdet wissen", "werden wissen"],
+      "praeteritum": ["wusste", "wusstest", "wusste", "wussten", "wusstet", "wussten"],
+      "konjunktiv2": ["wüsste", "wüsstest", "wüsste", "wüssten", "wüsstet", "wüssten"]
+    } },
+  { "id": "v-0015", "el": "παίρνω", "de": "nehmen", "stufe": "A1",
+    "hinweis": "Ανώμαλο ρήμα: du nimmst, er nimmt, nimm! Αόριστος nahm, μετοχή genommen.",
+    "formen": {
+      "praesens":    ["nehme", "nimmst", "nimmt", "nehmen", "nehmt", "nehmen"],
+      "perfekt":     ["habe genommen", "hast genommen", "hat genommen", "haben genommen", "habt genommen", "haben genommen"],
+      "futur":       ["werde nehmen", "wirst nehmen", "wird nehmen", "werden nehmen", "werdet nehmen", "werden nehmen"],
+      "imperativ":   ["nimm", "nehmt", "nehmen Sie"],
+      "praeteritum": ["nahm", "nahmst", "nahm", "nahmen", "nahmt", "nahmen"],
+      "konjunktiv2": ["würde nehmen", "würdest nehmen", "würde nehmen", "würden nehmen", "würdet nehmen", "würden nehmen"]
+    } },
+  { "id": "v-0016", "el": "δίνω", "de": "geben", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα, e → i: du gibst, er gibt, gib! Αόριστος gab, μετοχή gegeben. es gibt = υπάρχει.",
+    "formen": {
+      "praesens":    ["gebe", "gibst", "gibt", "geben", "gebt", "geben"],
+      "perfekt":     ["habe gegeben", "hast gegeben", "hat gegeben", "haben gegeben", "habt gegeben", "haben gegeben"],
+      "futur":       ["werde geben", "wirst geben", "wird geben", "werden geben", "werdet geben", "werden geben"],
+      "imperativ":   ["gib", "gebt", "geben Sie"],
+      "praeteritum": ["gab", "gabst", "gab", "gaben", "gabt", "gaben"],
+      "konjunktiv2": ["würde geben / gäbe", "würdest geben / gäbst / gäbest", "würde geben / gäbe", "würden geben / gäben", "würdet geben / gäbt / gäbet", "würden geben / gäben"]
+    } },
+  { "id": "v-0017", "el": "βάζω", "de": "legen", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα. legen = βάζω κάτι οριζόντια· όρθια = stellen· βάζω κάποιον να καθίσει = setzen.",
+    "formen": {
+      "praesens":    ["lege", "legst", "legt", "legen", "legt", "legen"],
+      "perfekt":     ["habe gelegt", "hast gelegt", "hat gelegt", "haben gelegt", "habt gelegt", "haben gelegt"],
+      "futur":       ["werde legen", "wirst legen", "wird legen", "werden legen", "werdet legen", "werden legen"],
+      "imperativ":   ["leg / lege", "legt", "legen Sie"],
+      "praeteritum": ["legte", "legtest", "legte", "legten", "legtet", "legten"],
+      "konjunktiv2": ["würde legen", "würdest legen", "würde legen", "würden legen", "würdet legen", "würden legen"]
+    } },
+  { "id": "v-0018", "el": "βρίσκω", "de": "finden", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: fand, gefunden. Το θέμα λήγει σε -d: du findest, er findet.",
+    "formen": {
+      "praesens":    ["finde", "findest", "findet", "finden", "findet", "finden"],
+      "perfekt":     ["habe gefunden", "hast gefunden", "hat gefunden", "haben gefunden", "habt gefunden", "haben gefunden"],
+      "futur":       ["werde finden", "wirst finden", "wird finden", "werden finden", "werdet finden", "werden finden"],
+      "imperativ":   ["finde", "findet", "finden Sie"],
+      "praeteritum": ["fand", "fandest / fandst", "fand", "fanden", "fandet", "fanden"],
+      "konjunktiv2": ["würde finden / fände", "würdest finden / fändest", "würde finden / fände", "würden finden / fänden", "würdet finden / fändet", "würden finden / fänden"]
+    } },
+  { "id": "v-0019", "el": "καταλαβαίνω", "de": "verstehen", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: verstand, verstanden. Το ver- δεν χωρίζεται και η μετοχή δεν παίρνει ge-.",
+    "formen": {
+      "praesens":    ["verstehe", "verstehst", "versteht", "verstehen", "versteht", "verstehen"],
+      "perfekt":     ["habe verstanden", "hast verstanden", "hat verstanden", "haben verstanden", "habt verstanden", "haben verstanden"],
+      "futur":       ["werde verstehen", "wirst verstehen", "wird verstehen", "werden verstehen", "werdet verstehen", "werden verstehen"],
+      "imperativ":   ["versteh / verstehe", "versteht", "verstehen Sie"],
+      "praeteritum": ["verstand", "verstandest / verstandst", "verstand", "verstanden", "verstandet", "verstanden"],
+      "konjunktiv2": ["würde verstehen", "würdest verstehen", "würde verstehen", "würden verstehen", "würdet verstehen", "würden verstehen"]
+    } },
+  { "id": "v-0020", "el": "αρχίζω", "de": "anfangen", "stufe": "A2",
+    "hinweis": "Χωριζόμενο ρήμα: ich fange an, ich habe angefangen. Ανώμαλο: du fängst an, fing an.",
+    "formen": {
+      "praesens":    ["fange an", "fängst an", "fängt an", "fangen an", "fangt an", "fangen an"],
+      "perfekt":     ["habe angefangen", "hast angefangen", "hat angefangen", "haben angefangen", "habt angefangen", "haben angefangen"],
+      "futur":       ["werde anfangen", "wirst anfangen", "wird anfangen", "werden anfangen", "werdet anfangen", "werden anfangen"],
+      "imperativ":   ["fang an / fange an", "fangt an", "fangen Sie an"],
+      "praeteritum": ["fing an", "fingst an", "fing an", "fingen an", "fingt an", "fingen an"],
+      "konjunktiv2": ["würde anfangen", "würdest anfangen", "würde anfangen", "würden anfangen", "würdet anfangen", "würden anfangen"]
+    } },
+  { "id": "v-0021", "el": "τελειώνω", "de": "beenden", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα. Το be- δεν χωρίζεται και η μετοχή δεν παίρνει ge-: beendet. Τελειώνω (αμετάβατο) = fertig werden.",
+    "formen": {
+      "praesens":    ["beende", "beendest", "beendet", "beenden", "beendet", "beenden"],
+      "perfekt":     ["habe beendet", "hast beendet", "hat beendet", "haben beendet", "habt beendet", "haben beendet"],
+      "futur":       ["werde beenden", "wirst beenden", "wird beenden", "werden beenden", "werdet beenden", "werden beenden"],
+      "imperativ":   ["beende", "beendet", "beenden Sie"],
+      "praeteritum": ["beendete", "beendetest", "beendete", "beendeten", "beendetet", "beendeten"],
+      "konjunktiv2": ["würde beenden", "würdest beenden", "würde beenden", "würden beenden", "würdet beenden", "würden beenden"]
+    } },
+  { "id": "v-0022", "el": "περιμένω", "de": "warten", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα, θέμα σε -t: du wartest. Περιμένω κάποιον = auf jemanden warten.",
+    "formen": {
+      "praesens":    ["warte", "wartest", "wartet", "warten", "wartet", "warten"],
+      "perfekt":     ["habe gewartet", "hast gewartet", "hat gewartet", "haben gewartet", "habt gewartet", "haben gewartet"],
+      "futur":       ["werde warten", "wirst warten", "wird warten", "werden warten", "werdet warten", "werden warten"],
+      "imperativ":   ["warte", "wartet", "warten Sie"],
+      "praeteritum": ["wartete", "wartetest", "wartete", "warteten", "wartetet", "warteten"],
+      "konjunktiv2": ["würde warten", "würdest warten", "würde warten", "würden warten", "würdet warten", "würden warten"]
+    } },
+  { "id": "v-0023", "el": "φέρνω", "de": "bringen", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: brachte, gebracht.",
+    "formen": {
+      "praesens":    ["bringe", "bringst", "bringt", "bringen", "bringt", "bringen"],
+      "perfekt":     ["habe gebracht", "hast gebracht", "hat gebracht", "haben gebracht", "habt gebracht", "haben gebracht"],
+      "futur":       ["werde bringen", "wirst bringen", "wird bringen", "werden bringen", "werdet bringen", "werden bringen"],
+      "imperativ":   ["bring / bringe", "bringt", "bringen Sie"],
+      "praeteritum": ["brachte", "brachtest", "brachte", "brachten", "brachtet", "brachten"],
+      "konjunktiv2": ["würde bringen", "würdest bringen", "würde bringen", "würden bringen", "würdet bringen", "würden bringen"]
+    } },
+  { "id": "v-0024", "el": "αφήνω", "de": "lassen", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: du lässt, er lässt. Αόριστος ließ, μετοχή gelassen.",
+    "formen": {
+      "praesens":    ["lasse", "lässt", "lässt", "lassen", "lasst", "lassen"],
+      "perfekt":     ["habe gelassen", "hast gelassen", "hat gelassen", "haben gelassen", "habt gelassen", "haben gelassen"],
+      "futur":       ["werde lassen", "wirst lassen", "wird lassen", "werden lassen", "werdet lassen", "werden lassen"],
+      "imperativ":   ["lass", "lasst", "lassen Sie"],
+      "praeteritum": ["ließ", "ließt / ließest", "ließ", "ließen", "ließt", "ließen"],
+      "konjunktiv2": ["würde lassen", "würdest lassen", "würde lassen", "würden lassen", "würdet lassen", "würden lassen"]
+    } },
+  { "id": "v-0025", "el": "ακούω", "de": "hören", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα: hörte, gehört.",
+    "formen": {
+      "praesens":    ["höre", "hörst", "hört", "hören", "hört", "hören"],
+      "perfekt":     ["habe gehört", "hast gehört", "hat gehört", "haben gehört", "habt gehört", "haben gehört"],
+      "futur":       ["werde hören", "wirst hören", "wird hören", "werden hören", "werdet hören", "werden hören"],
+      "imperativ":   ["hör / höre", "hört", "hören Sie"],
+      "praeteritum": ["hörte", "hörtest", "hörte", "hörten", "hörtet", "hörten"],
+      "konjunktiv2": ["würde hören", "würdest hören", "würde hören", "würden hören", "würdet hören", "würden hören"]
+    } },
+  { "id": "v-0026", "el": "ρωτάω", "de": "fragen", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα: fragte, gefragt.",
+    "formen": {
+      "praesens":    ["frage", "fragst", "fragt", "fragen", "fragt", "fragen"],
+      "perfekt":     ["habe gefragt", "hast gefragt", "hat gefragt", "haben gefragt", "habt gefragt", "haben gefragt"],
+      "futur":       ["werde fragen", "wirst fragen", "wird fragen", "werden fragen", "werdet fragen", "werden fragen"],
+      "imperativ":   ["frag / frage", "fragt", "fragen Sie"],
+      "praeteritum": ["fragte", "fragtest", "fragte", "fragten", "fragtet", "fragten"],
+      "konjunktiv2": ["würde fragen", "würdest fragen", "würde fragen", "würden fragen", "würdet fragen", "würden fragen"]
+    } },
+  { "id": "v-0027", "el": "γράφω", "de": "schreiben", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: schrieb, geschrieben.",
+    "formen": {
+      "praesens":    ["schreibe", "schreibst", "schreibt", "schreiben", "schreibt", "schreiben"],
+      "perfekt":     ["habe geschrieben", "hast geschrieben", "hat geschrieben", "haben geschrieben", "habt geschrieben", "haben geschrieben"],
+      "futur":       ["werde schreiben", "wirst schreiben", "wird schreiben", "werden schreiben", "werdet schreiben", "werden schreiben"],
+      "imperativ":   ["schreib / schreibe", "schreibt", "schreiben Sie"],
+      "praeteritum": ["schrieb", "schriebst", "schrieb", "schrieben", "schriebt", "schrieben"],
+      "konjunktiv2": ["würde schreiben", "würdest schreiben", "würde schreiben", "würden schreiben", "würdet schreiben", "würden schreiben"]
+    } },
+  { "id": "v-0028", "el": "διαβάζω", "de": "lesen", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα, e → ie: du liest, er liest, lies! Αόριστος las, μετοχή gelesen. Διαβάζω για το σχολείο = lernen.",
+    "formen": {
+      "praesens":    ["lese", "liest", "liest", "lesen", "lest", "lesen"],
+      "perfekt":     ["habe gelesen", "hast gelesen", "hat gelesen", "haben gelesen", "habt gelesen", "haben gelesen"],
+      "futur":       ["werde lesen", "wirst lesen", "wird lesen", "werden lesen", "werdet lesen", "werden lesen"],
+      "imperativ":   ["lies", "lest", "lesen Sie"],
+      "praeteritum": ["las", "last / lasest", "las", "lasen", "last", "lasen"],
+      "konjunktiv2": ["würde lesen", "würdest lesen", "würde lesen", "würden lesen", "würdet lesen", "würden lesen"]
+    } },
+  { "id": "v-0029", "el": "αγοράζω", "de": "kaufen", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα: kaufte, gekauft.",
+    "formen": {
+      "praesens":    ["kaufe", "kaufst", "kauft", "kaufen", "kauft", "kaufen"],
+      "perfekt":     ["habe gekauft", "hast gekauft", "hat gekauft", "haben gekauft", "habt gekauft", "haben gekauft"],
+      "futur":       ["werde kaufen", "wirst kaufen", "wird kaufen", "werden kaufen", "werdet kaufen", "werden kaufen"],
+      "imperativ":   ["kauf / kaufe", "kauft", "kaufen Sie"],
+      "praeteritum": ["kaufte", "kauftest", "kaufte", "kauften", "kauftet", "kauften"],
+      "konjunktiv2": ["würde kaufen", "würdest kaufen", "würde kaufen", "würden kaufen", "würdet kaufen", "würden kaufen"]
+    } },
+  { "id": "v-0030", "el": "πληρώνω", "de": "bezahlen", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα. Το be- δεν χωρίζεται και η μετοχή δεν παίρνει ge-: bezahlt.",
+    "formen": {
+      "praesens":    ["bezahle", "bezahlst", "bezahlt", "bezahlen", "bezahlt", "bezahlen"],
+      "perfekt":     ["habe bezahlt", "hast bezahlt", "hat bezahlt", "haben bezahlt", "habt bezahlt", "haben bezahlt"],
+      "futur":       ["werde bezahlen", "wirst bezahlen", "wird bezahlen", "werden bezahlen", "werdet bezahlen", "werden bezahlen"],
+      "imperativ":   ["bezahl / bezahle", "bezahlt", "bezahlen Sie"],
+      "praeteritum": ["bezahlte", "bezahltest", "bezahlte", "bezahlten", "bezahltet", "bezahlten"],
+      "konjunktiv2": ["würde bezahlen", "würdest bezahlen", "würde bezahlen", "würden bezahlen", "würdet bezahlen", "würden bezahlen"]
+    } },
+  { "id": "v-0031", "el": "μένω", "de": "wohnen", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα. Το μένω σημαίνει wohnen (κατοικώ) ή bleiben (παραμένω, ανώμαλο: blieb, ist geblieben). Εδώ χωρίς προστακτική.",
+    "formen": {
+      "praesens":    ["wohne", "wohnst", "wohnt", "wohnen", "wohnt", "wohnen"],
+      "perfekt":     ["habe gewohnt", "hast gewohnt", "hat gewohnt", "haben gewohnt", "habt gewohnt", "haben gewohnt"],
+      "futur":       ["werde wohnen", "wirst wohnen", "wird wohnen", "werden wohnen", "werdet wohnen", "werden wohnen"],
+      "praeteritum": ["wohnte", "wohntest", "wohnte", "wohnten", "wohntet", "wohnten"],
+      "konjunktiv2": ["würde wohnen", "würdest wohnen", "würde wohnen", "würden wohnen", "würdet wohnen", "würden wohnen"]
+    } },
+  { "id": "v-0032", "el": "φεύγω", "de": "weggehen", "stufe": "A2",
+    "hinweis": "Χωριζόμενο ρήμα: ich gehe weg. Ανώμαλο, παρακείμενος με sein: ich bin weggegangen. Φεύγω με όχημα = abfahren.",
+    "formen": {
+      "praesens":    ["gehe weg", "gehst weg", "geht weg", "gehen weg", "geht weg", "gehen weg"],
+      "perfekt":     ["bin weggegangen", "bist weggegangen", "ist weggegangen", "sind weggegangen", "seid weggegangen", "sind weggegangen"],
+      "futur":       ["werde weggehen", "wirst weggehen", "wird weggehen", "werden weggehen", "werdet weggehen", "werden weggehen"],
+      "imperativ":   ["geh weg / gehe weg", "geht weg", "gehen Sie weg"],
+      "praeteritum": ["ging weg", "gingst weg", "ging weg", "gingen weg", "gingt weg", "gingen weg"],
+      "konjunktiv2": ["würde weggehen", "würdest weggehen", "würde weggehen", "würden weggehen", "würdet weggehen", "würden weggehen"]
+    } },
+  { "id": "v-0033", "el": "κοιμάμαι", "de": "schlafen", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα, a → ä: du schläfst, er schläft. Αόριστος schlief, μετοχή geschlafen.",
+    "formen": {
+      "praesens":    ["schlafe", "schläfst", "schläft", "schlafen", "schlaft", "schlafen"],
+      "perfekt":     ["habe geschlafen", "hast geschlafen", "hat geschlafen", "haben geschlafen", "habt geschlafen", "haben geschlafen"],
+      "futur":       ["werde schlafen", "wirst schlafen", "wird schlafen", "werden schlafen", "werdet schlafen", "werden schlafen"],
+      "imperativ":   ["schlaf / schlafe", "schlaft", "schlafen Sie"],
+      "praeteritum": ["schlief", "schliefst", "schlief", "schliefen", "schlieft", "schliefen"],
+      "konjunktiv2": ["würde schlafen", "würdest schlafen", "würde schlafen", "würden schlafen", "würdet schlafen", "würden schlafen"]
+    } },
+  { "id": "v-0034", "el": "θυμάμαι", "de": "sich erinnern", "stufe": "A2",
+    "hinweis": "Αυτοπαθές ρήμα: ich erinnere mich, du erinnerst dich. Θυμάμαι κάτι = sich an etwas erinnern.",
+    "formen": {
+      "praesens":    ["erinnere mich", "erinnerst dich", "erinnert sich", "erinnern uns", "erinnert euch", "erinnern sich"],
+      "perfekt":     ["habe mich erinnert", "hast dich erinnert", "hat sich erinnert", "haben uns erinnert", "habt euch erinnert", "haben sich erinnert"],
+      "futur":       ["werde mich erinnern", "wirst dich erinnern", "wird sich erinnern", "werden uns erinnern", "werdet euch erinnern", "werden sich erinnern"],
+      "imperativ":   ["erinnere dich / erinner dich", "erinnert euch", "erinnern Sie sich"],
+      "praeteritum": ["erinnerte mich", "erinnertest dich", "erinnerte sich", "erinnerten uns", "erinnertet euch", "erinnerten sich"],
+      "konjunktiv2": ["würde mich erinnern", "würdest dich erinnern", "würde sich erinnern", "würden uns erinnern", "würdet euch erinnern", "würden sich erinnern"]
+    } },
+  { "id": "v-0035", "el": "χρειάζομαι", "de": "brauchen", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα. Δεν έχει προστακτική. Στην υποθετική λέγεται και bräuchte (προφορικά).",
+    "formen": {
+      "praesens":    ["brauche", "brauchst", "braucht", "brauchen", "braucht", "brauchen"],
+      "perfekt":     ["habe gebraucht", "hast gebraucht", "hat gebraucht", "haben gebraucht", "habt gebraucht", "haben gebraucht"],
+      "futur":       ["werde brauchen", "wirst brauchen", "wird brauchen", "werden brauchen", "werdet brauchen", "werden brauchen"],
+      "praeteritum": ["brauchte", "brauchtest", "brauchte", "brauchten", "brauchtet", "brauchten"],
+      "konjunktiv2": ["würde brauchen / bräuchte", "würdest brauchen / bräuchtest", "würde brauchen / bräuchte", "würden brauchen / bräuchten", "würdet brauchen / bräuchtet", "würden brauchen / bräuchten"]
+    } },
+  { "id": "v-0036", "el": "μαζεύω", "de": "sammeln", "stufe": "A2",
+    "hinweis": "Ομαλό ρήμα σε -eln: ich sammle. Μαζεύω τη σοδειά (π.χ. ελιές) = ernten.",
+    "formen": {
+      "praesens":    ["sammle / sammele", "sammelst", "sammelt", "sammeln", "sammelt", "sammeln"],
+      "perfekt":     ["habe gesammelt", "hast gesammelt", "hat gesammelt", "haben gesammelt", "habt gesammelt", "haben gesammelt"],
+      "futur":       ["werde sammeln", "wirst sammeln", "wird sammeln", "werden sammeln", "werdet sammeln", "werden sammeln"],
+      "imperativ":   ["sammle / sammele", "sammelt", "sammeln Sie"],
+      "praeteritum": ["sammelte", "sammeltest", "sammelte", "sammelten", "sammeltet", "sammelten"],
+      "konjunktiv2": ["würde sammeln", "würdest sammeln", "würde sammeln", "würden sammeln", "würdet sammeln", "würden sammeln"]
+    } },
+  { "id": "v-0037", "el": "κλαδεύω", "de": "beschneiden", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: beschnitt, beschnitten. Το be- δεν χωρίζεται. Για δέντρα λέμε και zurückschneiden.",
+    "formen": {
+      "praesens":    ["beschneide", "beschneidest", "beschneidet", "beschneiden", "beschneidet", "beschneiden"],
+      "perfekt":     ["habe beschnitten", "hast beschnitten", "hat beschnitten", "haben beschnitten", "habt beschnitten", "haben beschnitten"],
+      "futur":       ["werde beschneiden", "wirst beschneiden", "wird beschneiden", "werden beschneiden", "werdet beschneiden", "werden beschneiden"],
+      "imperativ":   ["beschneide", "beschneidet", "beschneiden Sie"],
+      "praeteritum": ["beschnitt", "beschnittest / beschnittst", "beschnitt", "beschnitten", "beschnittet", "beschnitten"],
+      "konjunktiv2": ["würde beschneiden", "würdest beschneiden", "würde beschneiden", "würden beschneiden", "würdet beschneiden", "würden beschneiden"]
+    } },
+  { "id": "v-0038", "el": "ποτίζω", "de": "gießen", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: goss, gegossen. Το θέμα λήγει σε -ß: du gießt.",
+    "formen": {
+      "praesens":    ["gieße", "gießt", "gießt", "gießen", "gießt", "gießen"],
+      "perfekt":     ["habe gegossen", "hast gegossen", "hat gegossen", "haben gegossen", "habt gegossen", "haben gegossen"],
+      "futur":       ["werde gießen", "wirst gießen", "wird gießen", "werden gießen", "werdet gießen", "werden gießen"],
+      "imperativ":   ["gieß / gieße", "gießt", "gießen Sie"],
+      "praeteritum": ["goss", "gossest / gosst", "goss", "gossen", "gosst", "gossen"],
+      "konjunktiv2": ["würde gießen", "würdest gießen", "würde gießen", "würden gießen", "würdet gießen", "würden gießen"]
+    } },
+  { "id": "v-0039", "el": "κόβω", "de": "schneiden", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα: schnitt, geschnitten.",
+    "formen": {
+      "praesens":    ["schneide", "schneidest", "schneidet", "schneiden", "schneidet", "schneiden"],
+      "perfekt":     ["habe geschnitten", "hast geschnitten", "hat geschnitten", "haben geschnitten", "habt geschnitten", "haben geschnitten"],
+      "futur":       ["werde schneiden", "wirst schneiden", "wird schneiden", "werden schneiden", "werdet schneiden", "werden schneiden"],
+      "imperativ":   ["schneide", "schneidet", "schneiden Sie"],
+      "praeteritum": ["schnitt", "schnittest / schnittst", "schnitt", "schnitten", "schnittet", "schnitten"],
+      "konjunktiv2": ["würde schneiden", "würdest schneiden", "würde schneiden", "würden schneiden", "würdet schneiden", "würden schneiden"]
+    } },
+  { "id": "v-0040", "el": "φορτώνω", "de": "laden", "stufe": "A2",
+    "hinweis": "Ανώμαλο ρήμα, a → ä: du lädst, er lädt. Αόριστος lud, μετοχή geladen. Φορτώνω κάτι πάνω σε κάτι = aufladen.",
+    "formen": {
+      "praesens":    ["lade", "lädst", "lädt", "laden", "ladet", "laden"],
+      "perfekt":     ["habe geladen", "hast geladen", "hat geladen", "haben geladen", "habt geladen", "haben geladen"],
+      "futur":       ["werde laden", "wirst laden", "wird laden", "werden laden", "werdet laden", "werden laden"],
+      "imperativ":   ["lade / lad", "ladet", "laden Sie"],
+      "praeteritum": ["lud", "ludst / ludest", "lud", "luden", "ludet", "luden"],
+      "konjunktiv2": ["würde laden", "würdest laden", "würde laden", "würden laden", "würdet laden", "würden laden"]
+    } }
+] }
