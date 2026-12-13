@@ -25,6 +25,12 @@ const wahl = (key, name, idForm, title, spalte, view) => ({
   validate: (data) => validateExercise(data, choiceKind(new RegExp(`^${idForm.slice(0, 2)}-\\d{4}$`), idForm), name),
 });
 
+/** Zu welchem Niveau eine Übung gehört (nur Anzeige; sichtbar sind die Übungen auf jeder Stufe). */
+export const NIVEAU = {
+  faelle: 'A1–A2', adjektive: 'A2', begleiter: 'A2', perfekt: 'A1–A2', wechsel: 'A2', pronomen: 'A1–A2',
+  komparativ: 'A2', konnektoren: 'A1–B1', verbpraep: 'A2–B1', wortstellung: 'A2–B1',
+};
+
 export const EXERCISES = [
   {
     key: 'faelle',

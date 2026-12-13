@@ -2,7 +2,7 @@
 import { app, navigate } from '../main.js';
 import { localDate } from '../scheduler.js';
 import { caseItems, caseRoundCounts } from '../faelle.js';
-import { EXERCISES } from '../grammatik.js';
+import { EXERCISES, NIVEAU } from '../grammatik.js';
 import { el, button, count } from './dom.js';
 
 export function renderGrammar(container) {
@@ -21,7 +21,7 @@ export function renderGrammar(container) {
       note = next === 0 ? 'Για σήμερα τελείωσες.' : `Επόμενος γύρος: ${count(next, 'άσκηση', 'ασκήσεις')}`;
     }
     const row = button(ex.title, 'verb-link grammar-row', () => navigate(ex.view));
-    row.append(el('span', 'verb-link-sub', note));
+    row.append(el('span', 'verb-link-sub', `${NIVEAU[ex.key]} · ${note}`));
     list.append(row);
   }
   const actions = el('div', 'actions');
