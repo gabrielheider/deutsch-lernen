@@ -11,6 +11,7 @@ import {
 import { withSpeaker, TURN_GUARD_MS } from './modes.js';
 import { stat, progress, renderSummary } from './roundparts.js';
 import { el, button, count, errorLine, ignoreEarlyTaps } from './dom.js';
+import { REGELN } from '../regeln.js';
 
 let cround = null;
 const BACK_TEXT = 'Πίσω στη γραμματική';
@@ -74,7 +75,40 @@ export function renderOverview(ex, container) {
     actions.append(el('p', 'muted center', 'Για σήμερα τελείωσες.'));
   }
   actions.append(start, button(BACK_TEXT, 'secondary big', () => navigate('grammatik')));
+  const rule = ruleBox(ex);
+  if (rule) container.append(rule);
   container.append(actions);
+}
+
+// „Ποιος είναι ο κανόνας;“: die Regel der Übung zum Aufklappen (Tabelle, Merksätze, Beispiele).
+function ruleBox(ex) {
+  const regel = REGELN[ex.key];
+  if (!regel) return null;
+  const box = el('details', 'rule');
+  box.append(el('summary', null, 'Ποιος είναι ο κανόνας;'), el('p', null, regel.kurz));
+  if (regel.tabelle) {
+    const table = el('table', 'rule-table');
+    const head = el('tr');
+    head.append(...regel.tabelle.kopf.map((text) => el('th', null, text)));
+    table.append(head);
+    for (const zeile of regel.tabelle.zeilen) {
+      const row = el('tr');
+      row.append(el('th', null, zeile[0]), ...zeile.slice(1).map((text) => el('td', null, text)));
+      table.append(row);
+    }
+    const wrap = el('div', 'rule-table-wrap');
+    wrap.append(table);
+    box.append(wrap);
+  }
+  const list = el('ul', 'rule-points');
+  list.append(...regel.punkte.map((text) => el('li', null, text)));
+  box.append(list);
+  for (const beispiel of regel.beispiele) {
+    const line = el('p', 'rule-example');
+    line.append(withLang(el('span', 'rule-example-de', beispiel.de), 'de'), el('span', 'rule-example-el', beispiel.el));
+    box.append(line);
+  }
+  return box;
 }
 
 // ---------------------------------------------------------------------------------------
