@@ -1,0 +1,3386 @@
+{
+  "saetze": [
+    {
+      "id": "f-0001",
+      "stufe": "A1",
+      "nomen": "a1-0002",
+      "de": "___ braucht Wasser und Essen.",
+      "luecke": "der Mensch",
+      "optionen": [
+        "der Mensch",
+        "den Menschen",
+        "die Menschen"
+      ],
+      "el": "Ο άνθρωπος χρειάζεται νερό και φαγητό.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0002",
+      "stufe": "A1",
+      "nomen": "a1-0002",
+      "de": "Ich sehe ___ vor dem Haus.",
+      "luecke": "den Menschen",
+      "optionen": [
+        "den Menschen",
+        "dem Menschen",
+        "der Mensch",
+        "des Menschen"
+      ],
+      "el": "Βλέπω τον άνθρωπο μπροστά από το σπίτι.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0003",
+      "stufe": "A1",
+      "nomen": "a1-0002",
+      "de": "Der Arzt hilft ___ sofort.",
+      "luecke": "dem Menschen",
+      "optionen": [
+        "dem Menschen",
+        "der Mensch",
+        "des Menschen",
+        "die Menschen"
+      ],
+      "el": "Ο γιατρός βοηθάει αμέσως τον άνθρωπο.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "f-0004",
+      "stufe": "A1",
+      "nomen": "a1-0002",
+      "de": "Ich spreche mit ___, die hier wohnen.",
+      "luecke": "den Menschen",
+      "optionen": [
+        "den Menschen",
+        "dem Menschen",
+        "der Mensch",
+        "die Menschen"
+      ],
+      "el": "Μιλάω με τους ανθρώπους που μένουν εδώ.",
+      "etikett": "Δοτική · μετά το mit, πληθυντικός"
+    },
+    {
+      "id": "f-0005",
+      "stufe": "A1",
+      "nomen": "a1-0030",
+      "de": "___ ist heute sehr laut.",
+      "luecke": "die Straße",
+      "optionen": [
+        "die Straße",
+        "der Straße",
+        "die Straßen"
+      ],
+      "el": "Ο δρόμος είναι σήμερα πολύ θορυβώδης.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0006",
+      "stufe": "A1",
+      "nomen": "a1-0030",
+      "de": "Wir gehen jetzt über ___.",
+      "luecke": "die Straße",
+      "optionen": [
+        "die Straße",
+        "der Straße",
+        "den Straßen"
+      ],
+      "el": "Τώρα περνάμε τον δρόμο.",
+      "etikett": "Αιτιατική · προς τα πού; (über)"
+    },
+    {
+      "id": "f-0007",
+      "stufe": "A1",
+      "nomen": "a1-0030",
+      "de": "Mein Haus liegt an ___ zum Bahnhof.",
+      "luecke": "der Straße",
+      "optionen": [
+        "der Straße",
+        "die Straße",
+        "den Straßen"
+      ],
+      "el": "Το σπίτι μου βρίσκεται στον δρόμο προς τον σταθμό.",
+      "etikett": "Δοτική · πού; (an)"
+    },
+    {
+      "id": "f-0008",
+      "stufe": "A1",
+      "nomen": "a1-0030",
+      "de": "In der Altstadt sind ___ oft sehr schmal.",
+      "luecke": "die Straßen",
+      "optionen": [
+        "die Straßen",
+        "die Straße",
+        "der Straße",
+        "den Straßen"
+      ],
+      "el": "Στην παλιά πόλη οι δρόμοι είναι συχνά πολύ στενοί.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0009",
+      "stufe": "A1",
+      "nomen": "a1-0070",
+      "de": "___ kommt heute zu mir.",
+      "luecke": "der Freund",
+      "optionen": [
+        "der Freund",
+        "den Freunden",
+        "die Freunde"
+      ],
+      "el": "Ο φίλος έρχεται σήμερα σπίτι μου.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0010",
+      "stufe": "A1",
+      "nomen": "a1-0070",
+      "de": "Ich besuche heute ___ in Graz.",
+      "luecke": "den Freund",
+      "optionen": [
+        "den Freund",
+        "die Freunde",
+        "den Freunden"
+      ],
+      "el": "Σήμερα επισκέπτομαι τον φίλο στο Γκρατς.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0011",
+      "stufe": "A1",
+      "nomen": "a1-0070",
+      "de": "Ich schenke ___ je ein Buch.",
+      "luecke": "den Freunden",
+      "optionen": [
+        "den Freunden",
+        "dem Freund",
+        "den Freund",
+        "die Freunde"
+      ],
+      "el": "Χαρίζω στους φίλους από ένα βιβλίο.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0012",
+      "stufe": "A1",
+      "nomen": "a1-0070",
+      "de": "Das ist das Auto ___.",
+      "luecke": "des Freundes",
+      "optionen": [
+        "des Freundes",
+        "dem Freund",
+        "den Freund"
+      ],
+      "el": "Αυτό είναι το αυτοκίνητο του φίλου.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0013",
+      "stufe": "A1",
+      "nomen": "a1-0354",
+      "de": "___ arbeitet heute in der Praxis.",
+      "luecke": "der Arzt",
+      "optionen": [
+        "der Arzt",
+        "den Arzt",
+        "des Arztes"
+      ],
+      "el": "Ο γιατρός δουλεύει σήμερα στο ιατρείο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0014",
+      "stufe": "A1",
+      "nomen": "a1-0354",
+      "de": "Ich rufe heute ___ an.",
+      "luecke": "den Arzt",
+      "optionen": [
+        "den Arzt",
+        "dem Arzt",
+        "des Arztes"
+      ],
+      "el": "Σήμερα καλώ τον γιατρό.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0015",
+      "stufe": "A1",
+      "nomen": "a1-0354",
+      "de": "Ich danke ___ für die Hilfe.",
+      "luecke": "dem Arzt",
+      "optionen": [
+        "dem Arzt",
+        "den Arzt",
+        "des Arztes"
+      ],
+      "el": "Ευχαριστώ τον γιατρό για τη βοήθεια.",
+      "etikett": "Δοτική · με το ρήμα danken"
+    },
+    {
+      "id": "f-0016",
+      "stufe": "A1",
+      "nomen": "a1-0354",
+      "de": "___ im Krankenhaus arbeiten viel.",
+      "luecke": "die Ärzte",
+      "optionen": [
+        "die Ärzte",
+        "der Arzt",
+        "den Ärzten",
+        "des Arztes"
+      ],
+      "el": "Οι γιατροί στο νοσοκομείο δουλεύουν πολύ.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0017",
+      "stufe": "A1",
+      "nomen": "a1-0316",
+      "de": "___ schläft den ganzen Tag.",
+      "luecke": "der Hund",
+      "optionen": [
+        "der Hund",
+        "den Hund",
+        "des Hundes"
+      ],
+      "el": "Ο σκύλος κοιμάται όλη μέρα.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0018",
+      "stufe": "A1",
+      "nomen": "a1-0316",
+      "de": "Ich füttere ___ jeden Morgen.",
+      "luecke": "den Hund",
+      "optionen": [
+        "den Hund",
+        "dem Hund",
+        "des Hundes"
+      ],
+      "el": "Ταΐζω τον σκύλο κάθε πρωί.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0019",
+      "stufe": "A1",
+      "nomen": "a1-0316",
+      "de": "Der rote Ball gehört ___.",
+      "luecke": "dem Hund",
+      "optionen": [
+        "dem Hund",
+        "den Hund",
+        "des Hundes"
+      ],
+      "el": "Το κόκκινο μπαλάκι ανήκει στον σκύλο.",
+      "etikett": "Δοτική · με το ρήμα gehören"
+    },
+    {
+      "id": "f-0020",
+      "stufe": "A1",
+      "nomen": "a1-0316",
+      "de": "___ im Park sind sehr klein.",
+      "luecke": "die Hunde",
+      "optionen": [
+        "die Hunde",
+        "der Hund",
+        "den Hunden",
+        "des Hundes"
+      ],
+      "el": "Οι σκύλοι στο πάρκο είναι πολύ μικροί.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0021",
+      "stufe": "A1",
+      "nomen": "a1-0240",
+      "de": "___ hinter dem Haus ist sehr groß.",
+      "luecke": "der Garten",
+      "optionen": [
+        "der Garten",
+        "den Garten",
+        "des Gartens"
+      ],
+      "el": "Ο κήπος πίσω από το σπίτι είναι πολύ μεγάλος.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0022",
+      "stufe": "A1",
+      "nomen": "a1-0240",
+      "de": "Wir sehen ___ aus dem Fenster.",
+      "luecke": "den Garten",
+      "optionen": [
+        "den Garten",
+        "dem Garten",
+        "des Gartens"
+      ],
+      "el": "Βλέπουμε τον κήπο από το παράθυρο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0023",
+      "stufe": "A1",
+      "nomen": "a1-0240",
+      "de": "Wir kommen gerade aus ___.",
+      "luecke": "dem Garten",
+      "optionen": [
+        "dem Garten",
+        "den Garten",
+        "des Gartens"
+      ],
+      "el": "Μόλις ερχόμαστε από τον κήπο.",
+      "etikett": "Δοτική · μετά το aus"
+    },
+    {
+      "id": "f-0024",
+      "stufe": "A1",
+      "nomen": "a1-0240",
+      "de": "___ in dieser Stadt sind sehr schön.",
+      "luecke": "die Gärten",
+      "optionen": [
+        "die Gärten",
+        "der Garten",
+        "den Gärten",
+        "des Gartens"
+      ],
+      "el": "Οι κήποι σε αυτή την πόλη είναι πολύ όμορφοι.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0025",
+      "stufe": "A1",
+      "nomen": "a1-0343",
+      "de": "___ erklärt uns die Wörter.",
+      "luecke": "der Lehrer",
+      "optionen": [
+        "der Lehrer",
+        "den Lehrer",
+        "des Lehrers"
+      ],
+      "el": "Ο δάσκαλος μας εξηγεί τις λέξεις.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0026",
+      "stufe": "A1",
+      "nomen": "a1-0343",
+      "de": "Ich frage ___ nach dem Wort.",
+      "luecke": "den Lehrer",
+      "optionen": [
+        "den Lehrer",
+        "dem Lehrer",
+        "des Lehrers"
+      ],
+      "el": "Ρωτάω τον δάσκαλο για τη λέξη.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0027",
+      "stufe": "A1",
+      "nomen": "a1-0343",
+      "de": "Das Kind antwortet ___ sofort.",
+      "luecke": "dem Lehrer",
+      "optionen": [
+        "dem Lehrer",
+        "den Lehrer",
+        "des Lehrers"
+      ],
+      "el": "Το παιδί απαντάει αμέσως στον δάσκαλο.",
+      "etikett": "Δοτική · με το ρήμα antworten"
+    },
+    {
+      "id": "f-0028",
+      "stufe": "A1",
+      "nomen": "a1-0343",
+      "de": "Wir bringen ___ je einen Kaffee.",
+      "luecke": "den Lehrern",
+      "optionen": [
+        "den Lehrern",
+        "dem Lehrer",
+        "die Lehrer",
+        "des Lehrers"
+      ],
+      "el": "Φέρνουμε στους δασκάλους από έναν καφέ.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0029",
+      "stufe": "A1",
+      "nomen": "a1-0325",
+      "de": "___ ist heute sehr voll.",
+      "luecke": "der Bahnhof",
+      "optionen": [
+        "der Bahnhof",
+        "den Bahnhof",
+        "des Bahnhofs"
+      ],
+      "el": "Ο σταθμός είναι σήμερα πολύ γεμάτος.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0030",
+      "stufe": "A1",
+      "nomen": "a1-0325",
+      "de": "Wir suchen ___ in der Stadt.",
+      "luecke": "den Bahnhof",
+      "optionen": [
+        "den Bahnhof",
+        "dem Bahnhof",
+        "des Bahnhofs"
+      ],
+      "el": "Ψάχνουμε τον σταθμό στην πόλη.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0031",
+      "stufe": "A1",
+      "nomen": "a1-0325",
+      "de": "Wir treffen uns vor ___.",
+      "luecke": "dem Bahnhof",
+      "optionen": [
+        "dem Bahnhof",
+        "den Bahnhof",
+        "des Bahnhofs"
+      ],
+      "el": "Συναντιόμαστε μπροστά στον σταθμό.",
+      "etikett": "Δοτική · πού; (vor)"
+    },
+    {
+      "id": "f-0032",
+      "stufe": "A1",
+      "nomen": "a1-0325",
+      "de": "In Wien sind ___ immer sehr groß.",
+      "luecke": "die Bahnhöfe",
+      "optionen": [
+        "die Bahnhöfe",
+        "der Bahnhof",
+        "den Bahnhöfen",
+        "des Bahnhofs"
+      ],
+      "el": "Στη Βιέννη οι σταθμοί είναι πάντα πολύ μεγάλοι.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0033",
+      "stufe": "A1",
+      "nomen": "a1-0061",
+      "de": "___ kocht heute für uns.",
+      "luecke": "der Vater",
+      "optionen": [
+        "der Vater",
+        "den Vater",
+        "des Vaters"
+      ],
+      "el": "Ο πατέρας μαγειρεύει σήμερα για εμάς.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0034",
+      "stufe": "A1",
+      "nomen": "a1-0061",
+      "de": "Ich besuche ___ am Sonntag.",
+      "luecke": "den Vater",
+      "optionen": [
+        "den Vater",
+        "dem Vater",
+        "des Vaters"
+      ],
+      "el": "Επισκέπτομαι τον πατέρα την Κυριακή.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0035",
+      "stufe": "A1",
+      "nomen": "a1-0061",
+      "de": "Ich helfe ___ im Garten.",
+      "luecke": "dem Vater",
+      "optionen": [
+        "dem Vater",
+        "den Vater",
+        "des Vaters"
+      ],
+      "el": "Βοηθάω τον πατέρα στον κήπο.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "f-0036",
+      "stufe": "A1",
+      "nomen": "a1-0061",
+      "de": "Am Samstag kommen ___ zum Fest.",
+      "luecke": "die Väter",
+      "optionen": [
+        "die Väter",
+        "der Vater",
+        "den Vätern",
+        "des Vaters"
+      ],
+      "el": "Το Σάββατο έρχονται οι πατέρες στη γιορτή.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0037",
+      "stufe": "A1",
+      "nomen": "a1-0379",
+      "de": "___ hat meistens dreißig Tage.",
+      "luecke": "der Monat",
+      "optionen": [
+        "der Monat",
+        "den Monat",
+        "des Monats"
+      ],
+      "el": "Ο μήνας έχει συνήθως τριάντα μέρες.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0038",
+      "stufe": "A1",
+      "nomen": "a1-0379",
+      "de": "Ich plane ___ immer gut.",
+      "luecke": "den Monat",
+      "optionen": [
+        "den Monat",
+        "dem Monat",
+        "des Monats"
+      ],
+      "el": "Σχεδιάζω πάντα καλά τον μήνα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0039",
+      "stufe": "A1",
+      "nomen": "a1-0379",
+      "de": "Nach ___ in Wien fahre ich heim.",
+      "luecke": "dem Monat",
+      "optionen": [
+        "dem Monat",
+        "den Monat",
+        "des Monats"
+      ],
+      "el": "Μετά τον μήνα στη Βιέννη γυρίζω σπίτι.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0040",
+      "stufe": "A1",
+      "nomen": "a1-0379",
+      "de": "In ___ Juli und August ist es heiß.",
+      "luecke": "den Monaten",
+      "optionen": [
+        "den Monaten",
+        "die Monate",
+        "des Monats",
+        "dem Monat"
+      ],
+      "el": "Στους μήνες Ιούλιο και Αύγουστο κάνει ζέστη.",
+      "etikett": "Δοτική · πότε; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0041",
+      "stufe": "A1",
+      "nomen": "a1-0441",
+      "de": "___ wohnen neben uns.",
+      "luecke": "die Nachbarn",
+      "optionen": [
+        "die Nachbarn",
+        "der Nachbar",
+        "den Nachbarn",
+        "des Nachbarn"
+      ],
+      "el": "Οι γείτονες μένουν δίπλα μας.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0042",
+      "stufe": "A1",
+      "nomen": "a1-0441",
+      "de": "Ich sehe ___ jeden Tag.",
+      "luecke": "den Nachbarn",
+      "optionen": [
+        "den Nachbarn",
+        "dem Nachbarn",
+        "der Nachbar",
+        "des Nachbarn"
+      ],
+      "el": "Βλέπω τον γείτονα κάθε μέρα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0043",
+      "stufe": "A1",
+      "nomen": "a1-0441",
+      "de": "Ich bringe ___ das Paket.",
+      "luecke": "dem Nachbarn",
+      "optionen": [
+        "dem Nachbarn",
+        "der Nachbar",
+        "des Nachbarn"
+      ],
+      "el": "Φέρνω το δέμα στον γείτονα.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο"
+    },
+    {
+      "id": "f-0044",
+      "stufe": "A1",
+      "nomen": "a1-0441",
+      "de": "Der Garten ___ ist sehr schön.",
+      "luecke": "des Nachbarn",
+      "optionen": [
+        "des Nachbarn",
+        "dem Nachbarn",
+        "der Nachbar"
+      ],
+      "el": "Ο κήπος του γείτονα είναι πολύ όμορφος.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0045",
+      "stufe": "A1",
+      "nomen": "a1-0363",
+      "de": "___ lernt heute viele Wörter.",
+      "luecke": "der Schüler",
+      "optionen": [
+        "der Schüler",
+        "den Schüler",
+        "des Schülers"
+      ],
+      "el": "Ο μαθητής μαθαίνει σήμερα πολλές λέξεις.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0046",
+      "stufe": "A1",
+      "nomen": "a1-0363",
+      "de": "Die Lehrerin lobt ___.",
+      "luecke": "den Schüler",
+      "optionen": [
+        "den Schüler",
+        "dem Schüler",
+        "des Schülers"
+      ],
+      "el": "Η δασκάλα επαινεί τον μαθητή.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0047",
+      "stufe": "A1",
+      "nomen": "a1-0363",
+      "de": "Die Lehrerin dankt ___ für die Hilfe.",
+      "luecke": "dem Schüler",
+      "optionen": [
+        "dem Schüler",
+        "den Schüler",
+        "des Schülers"
+      ],
+      "el": "Η δασκάλα ευχαριστεί τον μαθητή για τη βοήθεια.",
+      "etikett": "Δοτική · με το ρήμα danken"
+    },
+    {
+      "id": "f-0048",
+      "stufe": "A1",
+      "nomen": "a1-0363",
+      "de": "Der Lehrer gibt ___ je ein Heft.",
+      "luecke": "den Schülern",
+      "optionen": [
+        "den Schülern",
+        "die Schüler",
+        "dem Schüler",
+        "des Schülers"
+      ],
+      "el": "Ο δάσκαλος δίνει στους μαθητές από ένα τετράδιο.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0049",
+      "stufe": "A1",
+      "nomen": "a1-0465",
+      "de": "___ arbeitet auf dem Feld.",
+      "luecke": "der Bauer",
+      "optionen": [
+        "der Bauer",
+        "den Bauern",
+        "die Bauern",
+        "des Bauern"
+      ],
+      "el": "Ο αγρότης δουλεύει στο χωράφι.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0050",
+      "stufe": "A1",
+      "nomen": "a1-0465",
+      "de": "Wir besuchen ___ auf dem Land.",
+      "luecke": "den Bauern",
+      "optionen": [
+        "den Bauern",
+        "dem Bauern",
+        "der Bauer",
+        "des Bauern"
+      ],
+      "el": "Επισκεπτόμαστε τον αγρότη στην εξοχή.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0051",
+      "stufe": "A1",
+      "nomen": "a1-0465",
+      "de": "Der Tourist dankt ___ für das Brot.",
+      "luecke": "dem Bauern",
+      "optionen": [
+        "dem Bauern",
+        "der Bauer",
+        "des Bauern"
+      ],
+      "el": "Ο τουρίστας ευχαριστεί τον αγρότη για το ψωμί.",
+      "etikett": "Δοτική · με το ρήμα danken"
+    },
+    {
+      "id": "f-0052",
+      "stufe": "A1",
+      "nomen": "a1-0465",
+      "de": "___ bringen Milch in die Stadt.",
+      "luecke": "die Bauern",
+      "optionen": [
+        "die Bauern",
+        "der Bauer",
+        "den Bauern",
+        "des Bauern"
+      ],
+      "el": "Οι αγρότες φέρνουν γάλα στην πόλη.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0053",
+      "stufe": "A1",
+      "nomen": "a1-0021",
+      "de": "___ ist heute sehr ruhig.",
+      "luecke": "das Meer",
+      "optionen": [
+        "das Meer",
+        "dem Meer",
+        "des Meeres"
+      ],
+      "el": "Η θάλασσα είναι σήμερα πολύ ήρεμη.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0054",
+      "stufe": "A1",
+      "nomen": "a1-0021",
+      "de": "Wir sehen ___ aus dem Zimmer.",
+      "luecke": "das Meer",
+      "optionen": [
+        "das Meer",
+        "dem Meer",
+        "des Meeres"
+      ],
+      "el": "Βλέπουμε τη θάλασσα από το δωμάτιο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0055",
+      "stufe": "A1",
+      "nomen": "a1-0021",
+      "de": "Die Kinder kommen gerade aus ___.",
+      "luecke": "dem Meer",
+      "optionen": [
+        "dem Meer",
+        "das Meer",
+        "des Meeres"
+      ],
+      "el": "Τα παιδιά μόλις βγαίνουν από τη θάλασσα.",
+      "etikett": "Δοτική · μετά το aus"
+    },
+    {
+      "id": "f-0056",
+      "stufe": "A1",
+      "nomen": "a1-0021",
+      "de": "In ___ gibt es viele Fische.",
+      "luecke": "den Meeren",
+      "optionen": [
+        "den Meeren",
+        "die Meere",
+        "das Meer",
+        "des Meeres"
+      ],
+      "el": "Στις θάλασσες υπάρχουν πολλά ψάρια.",
+      "etikett": "Δοτική · πού; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0057",
+      "stufe": "A1",
+      "nomen": "a1-0026",
+      "de": "___ arbeiten heute im Büro.",
+      "luecke": "die Frauen",
+      "optionen": [
+        "die Frauen",
+        "die Frau",
+        "der Frau",
+        "den Frauen"
+      ],
+      "el": "Οι γυναίκες δουλεύουν σήμερα στο γραφείο.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0058",
+      "stufe": "A1",
+      "nomen": "a1-0026",
+      "de": "Ich kenne ___, die dort wohnt.",
+      "luecke": "die Frau",
+      "optionen": [
+        "die Frau",
+        "die Frauen",
+        "der Frau",
+        "den Frauen"
+      ],
+      "el": "Γνωρίζω τη γυναίκα που μένει εκεί.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0059",
+      "stufe": "A1",
+      "nomen": "a1-0026",
+      "de": "Er schenkt ___ eine Blume.",
+      "luecke": "der Frau",
+      "optionen": [
+        "der Frau",
+        "die Frau",
+        "die Frauen"
+      ],
+      "el": "Χαρίζει ένα λουλούδι στη γυναίκα.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο"
+    },
+    {
+      "id": "f-0060",
+      "stufe": "A1",
+      "nomen": "a1-0026",
+      "de": "Das Auto ___ ist rot.",
+      "luecke": "der Frau",
+      "optionen": [
+        "der Frau",
+        "die Frau",
+        "die Frauen"
+      ],
+      "el": "Το αυτοκίνητο της γυναίκας είναι κόκκινο.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0061",
+      "stufe": "A1",
+      "nomen": "a1-0050",
+      "de": "___ kocht heute Suppe.",
+      "luecke": "die Mutter",
+      "optionen": [
+        "die Mutter",
+        "der Mutter",
+        "die Mütter"
+      ],
+      "el": "Η μητέρα μαγειρεύει σήμερα σούπα.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0062",
+      "stufe": "A1",
+      "nomen": "a1-0050",
+      "de": "Ich besuche heute ___ im Krankenhaus.",
+      "luecke": "die Mutter",
+      "optionen": [
+        "die Mutter",
+        "der Mutter",
+        "den Müttern"
+      ],
+      "el": "Σήμερα επισκέπτομαι τη μητέρα στο νοσοκομείο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0063",
+      "stufe": "A1",
+      "nomen": "a1-0050",
+      "de": "Ich helfe ___ heute in der Küche.",
+      "luecke": "der Mutter",
+      "optionen": [
+        "die Mutter",
+        "der Mutter",
+        "die Mütter"
+      ],
+      "el": "Σήμερα βοηθάω τη μητέρα στην κουζίνα.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "f-0064",
+      "stufe": "A1",
+      "nomen": "a1-0050",
+      "de": "Wir danken ___ am Muttertag.",
+      "luecke": "den Müttern",
+      "optionen": [
+        "den Müttern",
+        "die Mütter",
+        "die Mutter"
+      ],
+      "el": "Ευχαριστούμε τις μητέρες την Ημέρα της Μητέρας.",
+      "etikett": "Δοτική · με το ρήμα danken, πληθυντικός"
+    },
+    {
+      "id": "f-0065",
+      "stufe": "A1",
+      "nomen": "a1-0204",
+      "de": "___ ist heute nicht offen.",
+      "luecke": "die Tür",
+      "optionen": [
+        "die Tür",
+        "der Tür",
+        "die Türen"
+      ],
+      "el": "Η πόρτα δεν είναι σήμερα ανοιχτή.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0066",
+      "stufe": "A1",
+      "nomen": "a1-0204",
+      "de": "Ich öffne ___ mit dem Schlüssel.",
+      "luecke": "die Tür",
+      "optionen": [
+        "die Tür",
+        "der Tür",
+        "den Türen"
+      ],
+      "el": "Ανοίγω την πόρτα με το κλειδί.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0067",
+      "stufe": "A1",
+      "nomen": "a1-0204",
+      "de": "Der Hund wartet vor ___.",
+      "luecke": "der Tür",
+      "optionen": [
+        "die Tür",
+        "der Tür",
+        "die Türen"
+      ],
+      "el": "Ο σκύλος περιμένει μπροστά στην πόρτα.",
+      "etikett": "Δοτική · πού; (vor)"
+    },
+    {
+      "id": "f-0068",
+      "stufe": "A1",
+      "nomen": "a1-0204",
+      "de": "Vor ___ liegen viele Schuhe.",
+      "luecke": "den Türen",
+      "optionen": [
+        "den Türen",
+        "die Tür",
+        "die Türen"
+      ],
+      "el": "Μπροστά στις πόρτες βρίσκονται πολλά παπούτσια.",
+      "etikett": "Δοτική · πού; (vor), πληθυντικός"
+    },
+    {
+      "id": "f-0069",
+      "stufe": "A1",
+      "nomen": "a1-0218",
+      "de": "___ ist heute sehr schwer.",
+      "luecke": "die Tasche",
+      "optionen": [
+        "die Tasche",
+        "der Tasche",
+        "die Taschen"
+      ],
+      "el": "Η τσάντα είναι σήμερα πολύ βαριά.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0070",
+      "stufe": "A1",
+      "nomen": "a1-0218",
+      "de": "Ich kaufe ___ für meine Mutter.",
+      "luecke": "die Tasche",
+      "optionen": [
+        "die Tasche",
+        "der Tasche",
+        "den Taschen"
+      ],
+      "el": "Αγοράζω την τσάντα για τη μητέρα μου.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0071",
+      "stufe": "A1",
+      "nomen": "a1-0218",
+      "de": "Mein Schlüssel ist in ___.",
+      "luecke": "der Tasche",
+      "optionen": [
+        "die Tasche",
+        "der Tasche",
+        "die Taschen"
+      ],
+      "el": "Το κλειδί μου είναι στην τσάντα.",
+      "etikett": "Δοτική · πού; (in)"
+    },
+    {
+      "id": "f-0072",
+      "stufe": "A1",
+      "nomen": "a1-0218",
+      "de": "In ___ sind viele Bücher.",
+      "luecke": "den Taschen",
+      "optionen": [
+        "den Taschen",
+        "die Tasche",
+        "die Taschen"
+      ],
+      "el": "Στις τσάντες υπάρχουν πολλά βιβλία.",
+      "etikett": "Δοτική · πού; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0073",
+      "stufe": "A1",
+      "nomen": "a1-0407",
+      "de": "___ ist am Abend voll.",
+      "luecke": "die Taverne",
+      "optionen": [
+        "die Taverne",
+        "der Taverne",
+        "die Tavernen"
+      ],
+      "el": "Η ταβέρνα είναι γεμάτη το βράδυ.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0074",
+      "stufe": "A1",
+      "nomen": "a1-0407",
+      "de": "Wir suchen ___ am Meer.",
+      "luecke": "die Taverne",
+      "optionen": [
+        "die Taverne",
+        "der Taverne",
+        "den Tavernen"
+      ],
+      "el": "Ψάχνουμε την ταβέρνα δίπλα στη θάλασσα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0075",
+      "stufe": "A1",
+      "nomen": "a1-0407",
+      "de": "Wir essen gern in ___.",
+      "luecke": "der Taverne",
+      "optionen": [
+        "die Taverne",
+        "der Taverne",
+        "die Tavernen"
+      ],
+      "el": "Τρώμε ευχαρίστως στην ταβέρνα.",
+      "etikett": "Δοτική · πού; (in)"
+    },
+    {
+      "id": "f-0076",
+      "stufe": "A1",
+      "nomen": "a1-0407",
+      "de": "In ___ am Hafen gibt es Fisch.",
+      "luecke": "den Tavernen",
+      "optionen": [
+        "den Tavernen",
+        "die Taverne",
+        "die Tavernen"
+      ],
+      "el": "Στις ταβέρνες στο λιμάνι υπάρχει ψάρι.",
+      "etikett": "Δοτική · πού; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0077",
+      "stufe": "A1",
+      "nomen": "a1-0288",
+      "de": "___ ist heute kaputt.",
+      "luecke": "der Stuhl",
+      "optionen": [
+        "der Stuhl",
+        "den Stuhl",
+        "die Stühle"
+      ],
+      "el": "Η καρέκλα είναι σήμερα χαλασμένη.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0078",
+      "stufe": "A1",
+      "nomen": "a1-0288",
+      "de": "Ich brauche ___ für den Tisch.",
+      "luecke": "den Stuhl",
+      "optionen": [
+        "den Stuhl",
+        "dem Stuhl",
+        "den Stühlen"
+      ],
+      "el": "Χρειάζομαι την καρέκλα για το τραπέζι.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0079",
+      "stufe": "A1",
+      "nomen": "a1-0288",
+      "de": "Die Katze schläft auf ___.",
+      "luecke": "dem Stuhl",
+      "optionen": [
+        "dem Stuhl",
+        "den Stuhl",
+        "die Stühle"
+      ],
+      "el": "Η γάτα κοιμάται πάνω στην καρέκλα.",
+      "etikett": "Δοτική · πού; (auf)"
+    },
+    {
+      "id": "f-0080",
+      "stufe": "A1",
+      "nomen": "a1-0288",
+      "de": "Die Kinder sitzen auf ___.",
+      "luecke": "den Stühlen",
+      "optionen": [
+        "den Stühlen",
+        "den Stuhl",
+        "die Stühle"
+      ],
+      "el": "Τα παιδιά κάθονται στις καρέκλες.",
+      "etikett": "Δοτική · πού; (auf), πληθυντικός"
+    },
+    {
+      "id": "f-0081",
+      "stufe": "A1",
+      "nomen": "a1-0328",
+      "de": "___ schläft den ganzen Tag.",
+      "luecke": "die Katze",
+      "optionen": [
+        "die Katze",
+        "der Katze",
+        "die Katzen"
+      ],
+      "el": "Η γάτα κοιμάται όλη μέρα.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0082",
+      "stufe": "A1",
+      "nomen": "a1-0328",
+      "de": "Ich sehe ___ im Garten.",
+      "luecke": "die Katze",
+      "optionen": [
+        "die Katze",
+        "der Katze",
+        "den Katzen"
+      ],
+      "el": "Βλέπω τη γάτα στον κήπο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0083",
+      "stufe": "A1",
+      "nomen": "a1-0328",
+      "de": "Ich gebe ___ etwas Fisch.",
+      "luecke": "der Katze",
+      "optionen": [
+        "die Katze",
+        "der Katze",
+        "die Katzen"
+      ],
+      "el": "Δίνω λίγο ψάρι στη γάτα.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο"
+    },
+    {
+      "id": "f-0084",
+      "stufe": "A1",
+      "nomen": "a1-0328",
+      "de": "Die Kinder spielen gern mit ___.",
+      "luecke": "den Katzen",
+      "optionen": [
+        "den Katzen",
+        "die Katze",
+        "die Katzen"
+      ],
+      "el": "Τα παιδιά παίζουν ευχαρίστως με τις γάτες.",
+      "etikett": "Δοτική · μετά το mit, πληθυντικός"
+    },
+    {
+      "id": "f-0085",
+      "stufe": "A1",
+      "nomen": "a1-0114",
+      "de": "___ hat sechzig Minuten.",
+      "luecke": "die Stunde",
+      "optionen": [
+        "die Stunde",
+        "der Stunde",
+        "die Stunden"
+      ],
+      "el": "Η ώρα έχει εξήντα λεπτά.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0086",
+      "stufe": "A1",
+      "nomen": "a1-0114",
+      "de": "Ich nutze ___ zum Lernen.",
+      "luecke": "die Stunde",
+      "optionen": [
+        "die Stunde",
+        "der Stunde",
+        "den Stunden"
+      ],
+      "el": "Χρησιμοποιώ την ώρα για διάβασμα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0087",
+      "stufe": "A1",
+      "nomen": "a1-0114",
+      "de": "Nach ___ gehen wir essen.",
+      "luecke": "der Stunde",
+      "optionen": [
+        "die Stunde",
+        "der Stunde",
+        "die Stunden"
+      ],
+      "el": "Μετά τη διδακτική ώρα πάμε να φάμε.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0088",
+      "stufe": "A1",
+      "nomen": "a1-0114",
+      "de": "In ___ lerne ich viel.",
+      "luecke": "den Stunden",
+      "optionen": [
+        "den Stunden",
+        "die Stunde",
+        "die Stunden"
+      ],
+      "el": "Στις ώρες του μαθήματος μαθαίνω πολλά.",
+      "etikett": "Δοτική · μετά το in, πληθυντικός"
+    },
+    {
+      "id": "f-0089",
+      "stufe": "A1",
+      "nomen": "a1-0006",
+      "de": "___ ist sehr groß.",
+      "luecke": "die Stadt",
+      "optionen": [
+        "die Stadt",
+        "der Stadt",
+        "die Städte"
+      ],
+      "el": "Η πόλη είναι πολύ μεγάλη.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0090",
+      "stufe": "A1",
+      "nomen": "a1-0006",
+      "de": "Wir besuchen ___ am Wochenende.",
+      "luecke": "die Stadt",
+      "optionen": [
+        "die Stadt",
+        "der Stadt",
+        "den Städten"
+      ],
+      "el": "Επισκεπτόμαστε την πόλη το Σαββατοκύριακο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0091",
+      "stufe": "A1",
+      "nomen": "a1-0006",
+      "de": "In ___ gibt es viel Verkehr.",
+      "luecke": "den Städten",
+      "optionen": [
+        "den Städten",
+        "die Stadt",
+        "die Städte"
+      ],
+      "el": "Στις πόλεις υπάρχει πολλή κυκλοφορία.",
+      "etikett": "Δοτική · πού; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0092",
+      "stufe": "A1",
+      "nomen": "a1-0006",
+      "de": "Ich wohne gern in ___.",
+      "luecke": "der Stadt",
+      "optionen": [
+        "die Stadt",
+        "der Stadt",
+        "die Städte"
+      ],
+      "el": "Μου αρέσει να μένω στην πόλη.",
+      "etikett": "Δοτική · πού; (in)"
+    },
+    {
+      "id": "f-0093",
+      "stufe": "A1",
+      "nomen": "a1-0079",
+      "de": "___ kommt heute zu mir.",
+      "luecke": "die Freundin",
+      "optionen": [
+        "die Freundin",
+        "der Freundin",
+        "die Freundinnen"
+      ],
+      "el": "Η φίλη έρχεται σήμερα σπίτι μου.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0094",
+      "stufe": "A1",
+      "nomen": "a1-0079",
+      "de": "Ich rufe ___ jeden Abend an.",
+      "luecke": "die Freundin",
+      "optionen": [
+        "die Freundin",
+        "der Freundin",
+        "den Freundinnen"
+      ],
+      "el": "Παίρνω τηλέφωνο τη φίλη κάθε βράδυ.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0095",
+      "stufe": "A1",
+      "nomen": "a1-0079",
+      "de": "Ich schenke ___ ein Buch.",
+      "luecke": "der Freundin",
+      "optionen": [
+        "die Freundin",
+        "der Freundin",
+        "die Freundinnen"
+      ],
+      "el": "Χαρίζω ένα βιβλίο στη φίλη.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο"
+    },
+    {
+      "id": "f-0096",
+      "stufe": "A1",
+      "nomen": "a1-0079",
+      "de": "Ich gehe mit ___ ins Kino.",
+      "luecke": "den Freundinnen",
+      "optionen": [
+        "den Freundinnen",
+        "die Freundin",
+        "die Freundinnen"
+      ],
+      "el": "Πηγαίνω με τις φίλες στον κινηματογράφο.",
+      "etikett": "Δοτική · μετά το mit, πληθυντικός"
+    },
+    {
+      "id": "f-0097",
+      "stufe": "A1",
+      "nomen": "a1-0113",
+      "de": "___ geht schon in die Schule.",
+      "luecke": "die Tochter",
+      "optionen": [
+        "die Tochter",
+        "der Tochter",
+        "die Töchter"
+      ],
+      "el": "Η κόρη πηγαίνει ήδη στο σχολείο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0098",
+      "stufe": "A1",
+      "nomen": "a1-0113",
+      "de": "Der Vater liebt ___ sehr.",
+      "luecke": "die Tochter",
+      "optionen": [
+        "die Tochter",
+        "der Tochter",
+        "den Töchtern"
+      ],
+      "el": "Ο πατέρας αγαπά πολύ την κόρη.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0099",
+      "stufe": "A1",
+      "nomen": "a1-0113",
+      "de": "Wir kaufen ___ ein Fahrrad.",
+      "luecke": "der Tochter",
+      "optionen": [
+        "die Tochter",
+        "der Tochter",
+        "die Töchter"
+      ],
+      "el": "Αγοράζουμε στην κόρη ένα ποδήλατο.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο"
+    },
+    {
+      "id": "f-0100",
+      "stufe": "A1",
+      "nomen": "a1-0113",
+      "de": "Wir helfen ___ bei den Hausaufgaben.",
+      "luecke": "den Töchtern",
+      "optionen": [
+        "den Töchtern",
+        "die Tochter",
+        "die Töchter"
+      ],
+      "el": "Βοηθάμε τις κόρες με τις εργασίες.",
+      "etikett": "Δοτική · με το ρήμα helfen, πληθυντικός"
+    },
+    {
+      "id": "f-0101",
+      "stufe": "A1",
+      "nomen": "a1-0394",
+      "de": "___ ist nicht schwer.",
+      "luecke": "die Frage",
+      "optionen": [
+        "die Frage",
+        "der Frage",
+        "die Fragen"
+      ],
+      "el": "Η ερώτηση δεν είναι δύσκολη.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0102",
+      "stufe": "A1",
+      "nomen": "a1-0394",
+      "de": "Ich habe ___ nicht verstanden.",
+      "luecke": "die Frage",
+      "optionen": [
+        "die Frage",
+        "der Frage",
+        "den Fragen"
+      ],
+      "el": "Δεν κατάλαβα την ερώτηση.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0103",
+      "stufe": "A1",
+      "nomen": "a1-0394",
+      "de": "Nach ___ kommt die Antwort.",
+      "luecke": "der Frage",
+      "optionen": [
+        "die Frage",
+        "der Frage",
+        "die Fragen"
+      ],
+      "el": "Μετά την ερώτηση έρχεται η απάντηση.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0104",
+      "stufe": "A1",
+      "nomen": "a1-0394",
+      "de": "Mit ___ üben wir Deutsch.",
+      "luecke": "den Fragen",
+      "optionen": [
+        "den Fragen",
+        "die Frage",
+        "die Fragen"
+      ],
+      "el": "Με τις ερωτήσεις εξασκούμαστε στα γερμανικά.",
+      "etikett": "Δοτική · μετά το mit, πληθυντικός"
+    },
+    {
+      "id": "f-0105",
+      "stufe": "A1",
+      "nomen": "a1-0376",
+      "de": "___ ist neu für mich.",
+      "luecke": "das Wort",
+      "optionen": [
+        "das Wort",
+        "dem Wort",
+        "die Wörter"
+      ],
+      "el": "Η λέξη είναι καινούργια για μένα.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0106",
+      "stufe": "A1",
+      "nomen": "a1-0376",
+      "de": "Ich verstehe ___ nicht.",
+      "luecke": "das Wort",
+      "optionen": [
+        "das Wort",
+        "dem Wort",
+        "den Wörtern"
+      ],
+      "el": "Δεν καταλαβαίνω τη λέξη.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0107",
+      "stufe": "A1",
+      "nomen": "a1-0376",
+      "de": "Der Satz endet mit ___.",
+      "luecke": "dem Wort",
+      "optionen": [
+        "dem Wort",
+        "das Wort",
+        "die Wörter"
+      ],
+      "el": "Η πρόταση τελειώνει με τη λέξη.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0108",
+      "stufe": "A1",
+      "nomen": "a1-0376",
+      "de": "Aus ___ machen wir einen Satz.",
+      "luecke": "den Wörtern",
+      "optionen": [
+        "den Wörtern",
+        "das Wort",
+        "die Wörter"
+      ],
+      "el": "Από τις λέξεις φτιάχνουμε μια πρόταση.",
+      "etikett": "Δοτική · μετά το aus, πληθυντικός"
+    },
+    {
+      "id": "f-0109",
+      "stufe": "A1",
+      "nomen": "a1-0368",
+      "de": "___ liegt auf dem Tisch.",
+      "luecke": "das Buch",
+      "optionen": [
+        "das Buch",
+        "dem Buch",
+        "die Bücher"
+      ],
+      "el": "Το βιβλίο είναι πάνω στο τραπέζι.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0110",
+      "stufe": "A1",
+      "nomen": "a1-0368",
+      "de": "Ich lese ___ am Abend.",
+      "luecke": "das Buch",
+      "optionen": [
+        "das Buch",
+        "dem Buch",
+        "den Büchern"
+      ],
+      "el": "Διαβάζω το βιβλίο το βράδυ.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0111",
+      "stufe": "A1",
+      "nomen": "a1-0368",
+      "de": "Neben ___ liegt ein Stift.",
+      "luecke": "dem Buch",
+      "optionen": [
+        "dem Buch",
+        "das Buch",
+        "die Bücher"
+      ],
+      "el": "Δίπλα στο βιβλίο βρίσκεται ένα στυλό.",
+      "etikett": "Δοτική · πού; (neben)"
+    },
+    {
+      "id": "f-0112",
+      "stufe": "A1",
+      "nomen": "a1-0368",
+      "de": "Mit ___ lerne ich Deutsch.",
+      "luecke": "den Büchern",
+      "optionen": [
+        "den Büchern",
+        "das Buch",
+        "die Bücher"
+      ],
+      "el": "Με τα βιβλία μαθαίνω γερμανικά.",
+      "etikett": "Δοτική · μετά το mit, πληθυντικός"
+    },
+    {
+      "id": "f-0113",
+      "stufe": "A1",
+      "nomen": "a1-0289",
+      "de": "___ ist neu und schnell.",
+      "luecke": "das Auto",
+      "optionen": [
+        "das Auto",
+        "dem Auto",
+        "die Autos"
+      ],
+      "el": "Το αυτοκίνητο είναι καινούργιο και γρήγορο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0114",
+      "stufe": "A1",
+      "nomen": "a1-0289",
+      "de": "Wir kaufen heute ___.",
+      "luecke": "das Auto",
+      "optionen": [
+        "das Auto",
+        "dem Auto",
+        "den Autos"
+      ],
+      "el": "Σήμερα αγοράζουμε το αυτοκίνητο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0115",
+      "stufe": "A1",
+      "nomen": "a1-0289",
+      "de": "Ich fahre mit ___ nach Wien.",
+      "luecke": "dem Auto",
+      "optionen": [
+        "dem Auto",
+        "das Auto",
+        "die Autos"
+      ],
+      "el": "Πηγαίνω με το αυτοκίνητο στη Βιέννη.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0116",
+      "stufe": "A1",
+      "nomen": "a1-0289",
+      "de": "Neben ___ stehen viele Fahrräder.",
+      "luecke": "den Autos",
+      "optionen": [
+        "den Autos",
+        "das Auto",
+        "die Autos"
+      ],
+      "el": "Δίπλα στα αυτοκίνητα στέκονται πολλά ποδήλατα.",
+      "etikett": "Δοτική · πού; (neben), πληθυντικός"
+    },
+    {
+      "id": "f-0117",
+      "stufe": "A1",
+      "nomen": "a1-0029",
+      "de": "___ ist klein, aber schön.",
+      "luecke": "das Zimmer",
+      "optionen": [
+        "das Zimmer",
+        "dem Zimmer",
+        "die Zimmer",
+        "des Zimmers"
+      ],
+      "el": "Το δωμάτιο είναι μικρό αλλά όμορφο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0118",
+      "stufe": "A1",
+      "nomen": "a1-0029",
+      "de": "Ich putze heute ___.",
+      "luecke": "das Zimmer",
+      "optionen": [
+        "das Zimmer",
+        "dem Zimmer",
+        "den Zimmern"
+      ],
+      "el": "Σήμερα καθαρίζω το δωμάτιο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0119",
+      "stufe": "A1",
+      "nomen": "a1-0029",
+      "de": "Die Tür ___ ist weiß.",
+      "luecke": "des Zimmers",
+      "optionen": [
+        "des Zimmers",
+        "dem Zimmer",
+        "die Zimmer"
+      ],
+      "el": "Η πόρτα του δωματίου είναι άσπρη.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0120",
+      "stufe": "A1",
+      "nomen": "a1-0029",
+      "de": "In ___ stehen viele Betten.",
+      "luecke": "den Zimmern",
+      "optionen": [
+        "den Zimmern",
+        "das Zimmer",
+        "die Zimmer"
+      ],
+      "el": "Στα δωμάτια βρίσκονται πολλά κρεβάτια.",
+      "etikett": "Δοτική · πού; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0121",
+      "stufe": "A1",
+      "nomen": "a1-0018",
+      "de": "___ hier sind sehr schön.",
+      "luecke": "die Dörfer",
+      "optionen": [
+        "die Dörfer",
+        "das Dorf",
+        "den Dörfern"
+      ],
+      "el": "Τα χωριά εδώ είναι πολύ όμορφα.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0122",
+      "stufe": "A1",
+      "nomen": "a1-0018",
+      "de": "Wir gehen durch ___ und sehen die Kirche.",
+      "luecke": "das Dorf",
+      "optionen": [
+        "das Dorf",
+        "dem Dorf",
+        "des Dorfes"
+      ],
+      "el": "Περνάμε μέσα από το χωριό και βλέπουμε την εκκλησία.",
+      "etikett": "Αιτιατική · μετά το durch"
+    },
+    {
+      "id": "f-0123",
+      "stufe": "A1",
+      "nomen": "a1-0018",
+      "de": "Hinter ___ beginnt der Wald.",
+      "luecke": "dem Dorf",
+      "optionen": [
+        "dem Dorf",
+        "das Dorf",
+        "des Dorfes"
+      ],
+      "el": "Πίσω από το χωριό αρχίζει το δάσος.",
+      "etikett": "Δοτική · πού; (hinter)"
+    },
+    {
+      "id": "f-0124",
+      "stufe": "A1",
+      "nomen": "a1-0018",
+      "de": "Mein Freund kommt aus ___ auf Kreta.",
+      "luecke": "dem Dorf",
+      "optionen": [
+        "dem Dorf",
+        "das Dorf",
+        "des Dorfes"
+      ],
+      "el": "Ο φίλος μου είναι από το χωριό στην Κρήτη.",
+      "etikett": "Δοτική · μετά το aus"
+    },
+    {
+      "id": "f-0125",
+      "stufe": "A1",
+      "nomen": "a1-0388",
+      "de": "___ ist heute zu.",
+      "luecke": "die Schule",
+      "optionen": [
+        "die Schule",
+        "der Schule",
+        "die Schulen"
+      ],
+      "el": "Το σχολείο είναι σήμερα κλειστό.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0126",
+      "stufe": "A1",
+      "nomen": "a1-0388",
+      "de": "___ in dieser Stadt sind sehr groß.",
+      "luecke": "die Schulen",
+      "optionen": [
+        "die Schulen",
+        "die Schule",
+        "der Schule"
+      ],
+      "el": "Τα σχολεία σε αυτή την πόλη είναι πολύ μεγάλα.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0127",
+      "stufe": "A1",
+      "nomen": "a1-0388",
+      "de": "Ich gehe jeden Tag in ___.",
+      "luecke": "die Schule",
+      "optionen": [
+        "die Schule",
+        "der Schule",
+        "den Schulen"
+      ],
+      "el": "Πηγαίνω κάθε μέρα στο σχολείο.",
+      "etikett": "Αιτιατική · προς τα πού; (in)"
+    },
+    {
+      "id": "f-0128",
+      "stufe": "A1",
+      "nomen": "a1-0388",
+      "de": "Wir warten vor ___ auf die Kinder.",
+      "luecke": "der Schule",
+      "optionen": [
+        "der Schule",
+        "die Schule",
+        "den Schulen"
+      ],
+      "el": "Περιμένουμε τα παιδιά μπροστά στο σχολείο.",
+      "etikett": "Δοτική · πού; (vor)"
+    },
+    {
+      "id": "f-0129",
+      "stufe": "A1",
+      "nomen": "a1-0256",
+      "de": "___ ist heute sehr schön.",
+      "luecke": "der Berg",
+      "optionen": [
+        "der Berg",
+        "die Berge",
+        "den Bergen"
+      ],
+      "el": "Το βουνό είναι σήμερα πολύ όμορφο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0130",
+      "stufe": "A1",
+      "nomen": "a1-0256",
+      "de": "Wir steigen heute auf ___.",
+      "luecke": "den Berg",
+      "optionen": [
+        "den Berg",
+        "des Berges",
+        "der Berg"
+      ],
+      "el": "Σήμερα ανεβαίνουμε στο βουνό.",
+      "etikett": "Αιτιατική · προς τα πού; (auf)"
+    },
+    {
+      "id": "f-0131",
+      "stufe": "A1",
+      "nomen": "a1-0256",
+      "de": "Das Dorf liegt hinter ___.",
+      "luecke": "dem Berg",
+      "optionen": [
+        "dem Berg",
+        "den Berg",
+        "des Berges"
+      ],
+      "el": "Το χωριό βρίσκεται πίσω από το βουνό.",
+      "etikett": "Δοτική · πού; (hinter)"
+    },
+    {
+      "id": "f-0132",
+      "stufe": "A1",
+      "nomen": "a1-0256",
+      "de": "___ in Österreich sind sehr hoch.",
+      "luecke": "die Berge",
+      "optionen": [
+        "die Berge",
+        "der Berg",
+        "den Bergen"
+      ],
+      "el": "Τα βουνά στην Αυστρία είναι πολύ ψηλά.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0133",
+      "stufe": "A1",
+      "nomen": "a1-0005",
+      "de": "Meine Eltern kaufen ___ am Meer.",
+      "luecke": "das Haus",
+      "optionen": [
+        "das Haus",
+        "dem Haus",
+        "des Hauses"
+      ],
+      "el": "Οι γονείς μου αγοράζουν το σπίτι δίπλα στη θάλασσα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0134",
+      "stufe": "A1",
+      "nomen": "a1-0005",
+      "de": "___ in dieser Straße sind sehr alt.",
+      "luecke": "die Häuser",
+      "optionen": [
+        "die Häuser",
+        "das Haus",
+        "den Häusern"
+      ],
+      "el": "Τα σπίτια σε αυτόν τον δρόμο είναι πολύ παλιά.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0135",
+      "stufe": "A1",
+      "nomen": "a1-0005",
+      "de": "Der Garten ist hinter ___.",
+      "luecke": "dem Haus",
+      "optionen": [
+        "dem Haus",
+        "das Haus",
+        "des Hauses"
+      ],
+      "el": "Ο κήπος είναι πίσω από το σπίτι.",
+      "etikett": "Δοτική · πού; (hinter)"
+    },
+    {
+      "id": "f-0136",
+      "stufe": "A1",
+      "nomen": "a1-0005",
+      "de": "Der Hund läuft um ___.",
+      "luecke": "das Haus",
+      "optionen": [
+        "das Haus",
+        "dem Haus",
+        "des Hauses"
+      ],
+      "el": "Ο σκύλος τρέχει γύρω από το σπίτι.",
+      "etikett": "Αιτιατική · μετά το um"
+    },
+    {
+      "id": "f-0137",
+      "stufe": "A1",
+      "nomen": "a1-0038",
+      "de": "___ spielt im Garten.",
+      "luecke": "das Kind",
+      "optionen": [
+        "das Kind",
+        "die Kinder",
+        "dem Kind"
+      ],
+      "el": "Το παιδί παίζει στον κήπο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0138",
+      "stufe": "A1",
+      "nomen": "a1-0038",
+      "de": "Ich sehe ___ vor der Tür.",
+      "luecke": "das Kind",
+      "optionen": [
+        "das Kind",
+        "dem Kind",
+        "des Kindes"
+      ],
+      "el": "Βλέπω το παιδί μπροστά στην πόρτα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0139",
+      "stufe": "A1",
+      "nomen": "a1-0038",
+      "de": "Die Lehrerin hilft ___.",
+      "luecke": "den Kindern",
+      "optionen": [
+        "den Kindern",
+        "die Kinder",
+        "das Kind"
+      ],
+      "el": "Η δασκάλα βοηθάει τα παιδιά.",
+      "etikett": "Δοτική · με το ρήμα helfen, πληθυντικός"
+    },
+    {
+      "id": "f-0140",
+      "stufe": "A1",
+      "nomen": "a1-0038",
+      "de": "Ich gebe ___ einen Apfel.",
+      "luecke": "dem Kind",
+      "optionen": [
+        "dem Kind",
+        "das Kind",
+        "des Kindes"
+      ],
+      "el": "Δίνω στο παιδί ένα μήλο.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο"
+    },
+    {
+      "id": "f-0141",
+      "stufe": "A1",
+      "nomen": "a1-0268",
+      "de": "___ ist sehr klein, aber schön.",
+      "luecke": "die Insel",
+      "optionen": [
+        "die Insel",
+        "der Insel",
+        "die Inseln"
+      ],
+      "el": "Το νησί είναι πολύ μικρό αλλά όμορφο.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0142",
+      "stufe": "A1",
+      "nomen": "a1-0268",
+      "de": "Im Sommer besuchen wir ___.",
+      "luecke": "die Insel",
+      "optionen": [
+        "die Insel",
+        "der Insel",
+        "den Inseln"
+      ],
+      "el": "Το καλοκαίρι επισκεπτόμαστε το νησί.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0143",
+      "stufe": "A1",
+      "nomen": "a1-0268",
+      "de": "Wir wohnen gern auf ___.",
+      "luecke": "der Insel",
+      "optionen": [
+        "der Insel",
+        "die Insel",
+        "den Inseln"
+      ],
+      "el": "Μας αρέσει να μένουμε στο νησί.",
+      "etikett": "Δοτική · πού; (auf)"
+    },
+    {
+      "id": "f-0144",
+      "stufe": "A1",
+      "nomen": "a1-0268",
+      "de": "___ in Griechenland sind sehr schön.",
+      "luecke": "die Inseln",
+      "optionen": [
+        "die Inseln",
+        "die Insel",
+        "der Insel"
+      ],
+      "el": "Τα νησιά στην Ελλάδα είναι πολύ όμορφα.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0145",
+      "stufe": "A1",
+      "nomen": "a1-0276",
+      "de": "___ in der Küche sind neu.",
+      "luecke": "die Tische",
+      "optionen": [
+        "die Tische",
+        "der Tisch",
+        "den Tischen"
+      ],
+      "el": "Τα τραπέζια στην κουζίνα είναι καινούργια.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0146",
+      "stufe": "A1",
+      "nomen": "a1-0276",
+      "de": "Wir brauchen ___ für die Küche.",
+      "luecke": "den Tisch",
+      "optionen": [
+        "den Tisch",
+        "dem Tisch",
+        "des Tisches"
+      ],
+      "el": "Χρειαζόμαστε το τραπέζι για την κουζίνα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0147",
+      "stufe": "A1",
+      "nomen": "a1-0276",
+      "de": "Das Buch liegt auf ___.",
+      "luecke": "dem Tisch",
+      "optionen": [
+        "dem Tisch",
+        "den Tisch",
+        "des Tisches"
+      ],
+      "el": "Το βιβλίο είναι πάνω στο τραπέζι.",
+      "etikett": "Δοτική · πού; (auf)"
+    },
+    {
+      "id": "f-0148",
+      "stufe": "A1",
+      "nomen": "a1-0276",
+      "de": "Ich stelle den Stuhl neben ___.",
+      "luecke": "den Tisch",
+      "optionen": [
+        "den Tisch",
+        "des Tisches",
+        "der Tisch"
+      ],
+      "el": "Βάζω την καρέκλα δίπλα στο τραπέζι.",
+      "etikett": "Αιτιατική · προς τα πού; (neben)"
+    },
+    {
+      "id": "f-0149",
+      "stufe": "A1",
+      "nomen": "a1-0119",
+      "de": "___ auf der Liste sind lang.",
+      "luecke": "die Namen",
+      "optionen": [
+        "die Namen",
+        "der Name",
+        "den Namen"
+      ],
+      "el": "Τα ονόματα στη λίστα είναι μεγάλα.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0150",
+      "stufe": "A1",
+      "nomen": "a1-0119",
+      "de": "Ich kenne ___ nicht.",
+      "luecke": "den Namen",
+      "optionen": [
+        "den Namen",
+        "dem Namen",
+        "des Namens"
+      ],
+      "el": "Δεν ξέρω το όνομα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0151",
+      "stufe": "A1",
+      "nomen": "a1-0119",
+      "de": "Neben ___ steht die Nummer.",
+      "luecke": "dem Namen",
+      "optionen": [
+        "dem Namen",
+        "des Namens",
+        "der Name"
+      ],
+      "el": "Δίπλα στο όνομα είναι ο αριθμός.",
+      "etikett": "Δοτική · πού; (neben)"
+    },
+    {
+      "id": "f-0152",
+      "stufe": "A1",
+      "nomen": "a1-0119",
+      "de": "Der erste Buchstabe ___ ist M.",
+      "luecke": "des Namens",
+      "optionen": [
+        "des Namens",
+        "dem Namen",
+        "der Name"
+      ],
+      "el": "Το πρώτο γράμμα του ονόματος είναι Μ.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0153",
+      "stufe": "A1",
+      "nomen": "a1-0389",
+      "de": "___ beginnt um acht Uhr.",
+      "luecke": "der Unterricht",
+      "optionen": [
+        "der Unterricht",
+        "den Unterricht",
+        "des Unterrichts"
+      ],
+      "el": "Το μάθημα αρχίζει στις οκτώ.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0154",
+      "stufe": "A1",
+      "nomen": "a1-0389",
+      "de": "Ich besuche ___ jeden Tag.",
+      "luecke": "den Unterricht",
+      "optionen": [
+        "den Unterricht",
+        "dem Unterricht",
+        "des Unterrichts"
+      ],
+      "el": "Παρακολουθώ το μάθημα κάθε μέρα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0155",
+      "stufe": "A1",
+      "nomen": "a1-0389",
+      "de": "Nach ___ gehe ich nach Hause.",
+      "luecke": "dem Unterricht",
+      "optionen": [
+        "dem Unterricht",
+        "den Unterricht",
+        "des Unterrichts"
+      ],
+      "el": "Μετά το μάθημα πηγαίνω σπίτι.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0156",
+      "stufe": "A1",
+      "nomen": "a1-0389",
+      "de": "Das Ende ___ ist um zwölf.",
+      "luecke": "des Unterrichts",
+      "optionen": [
+        "des Unterrichts",
+        "dem Unterricht",
+        "der Unterricht"
+      ],
+      "el": "Το τέλος του μαθήματος είναι στις δώδεκα.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0157",
+      "stufe": "A1",
+      "nomen": "a1-0017",
+      "de": "___ ist hell und nicht teuer.",
+      "luecke": "die Wohnung",
+      "optionen": [
+        "die Wohnung",
+        "der Wohnung",
+        "die Wohnungen"
+      ],
+      "el": "Το διαμέρισμα είναι φωτεινό και όχι ακριβό.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0158",
+      "stufe": "A1",
+      "nomen": "a1-0017",
+      "de": "Ich putze heute ___.",
+      "luecke": "die Wohnung",
+      "optionen": [
+        "die Wohnung",
+        "der Wohnung",
+        "den Wohnungen"
+      ],
+      "el": "Σήμερα καθαρίζω το διαμέρισμα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0159",
+      "stufe": "A1",
+      "nomen": "a1-0017",
+      "de": "Sie bleibt heute in ___.",
+      "luecke": "der Wohnung",
+      "optionen": [
+        "der Wohnung",
+        "die Wohnung",
+        "den Wohnungen"
+      ],
+      "el": "Μένει σήμερα στο διαμέρισμα.",
+      "etikett": "Δοτική · πού; (in)"
+    },
+    {
+      "id": "f-0160",
+      "stufe": "A1",
+      "nomen": "a1-0017",
+      "de": "___ in diesem Haus sind klein.",
+      "luecke": "die Wohnungen",
+      "optionen": [
+        "die Wohnungen",
+        "die Wohnung",
+        "der Wohnung"
+      ],
+      "el": "Τα διαμερίσματα σε αυτό το σπίτι είναι μικρά.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0161",
+      "stufe": "A2",
+      "nomen": "a2-0025",
+      "de": "___ sind heute alle hier.",
+      "luecke": "die Kollegen",
+      "optionen": [
+        "die Kollegen",
+        "der Kollege",
+        "den Kollegen"
+      ],
+      "el": "Οι συνάδελφοι είναι σήμερα όλοι εδώ.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0162",
+      "stufe": "A2",
+      "nomen": "a2-0025",
+      "de": "Ich kenne ___ nicht.",
+      "luecke": "den Kollegen",
+      "optionen": [
+        "den Kollegen",
+        "dem Kollegen",
+        "der Kollege"
+      ],
+      "el": "Δεν γνωρίζω τον συνάδελφο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0163",
+      "stufe": "A2",
+      "nomen": "a2-0025",
+      "de": "Ich danke ___ für die Hilfe.",
+      "luecke": "dem Kollegen",
+      "optionen": [
+        "dem Kollegen",
+        "der Kollege",
+        "des Kollegen"
+      ],
+      "el": "Ευχαριστώ τον συνάδελφο για τη βοήθεια.",
+      "etikett": "Δοτική · με το ρήμα danken"
+    },
+    {
+      "id": "f-0164",
+      "stufe": "A2",
+      "nomen": "a2-0025",
+      "de": "Das ist das Auto ___.",
+      "luecke": "des Kollegen",
+      "optionen": [
+        "des Kollegen",
+        "dem Kollegen",
+        "der Kollege"
+      ],
+      "el": "Αυτό είναι το αυτοκίνητο του συναδέλφου.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0165",
+      "stufe": "A2",
+      "nomen": "a2-0006",
+      "de": "___ in meinem Zimmer sind weiß.",
+      "luecke": "die Wände",
+      "optionen": [
+        "die Wände",
+        "die Wand",
+        "der Wand"
+      ],
+      "el": "Οι τοίχοι στο δωμάτιό μου είναι λευκοί.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0166",
+      "stufe": "A2",
+      "nomen": "a2-0006",
+      "de": "Wir stellen den Tisch an ___.",
+      "luecke": "die Wand",
+      "optionen": [
+        "die Wand",
+        "der Wand",
+        "den Wänden"
+      ],
+      "el": "Βάζουμε το τραπέζι κολλητά στον τοίχο.",
+      "etikett": "Αιτιατική · προς τα πού; (an)"
+    },
+    {
+      "id": "f-0167",
+      "stufe": "A2",
+      "nomen": "a2-0006",
+      "de": "Die Uhr hängt an ___.",
+      "luecke": "der Wand",
+      "optionen": [
+        "der Wand",
+        "die Wand",
+        "den Wänden"
+      ],
+      "el": "Το ρολόι κρέμεται στον τοίχο.",
+      "etikett": "Δοτική · πού; (an)"
+    },
+    {
+      "id": "f-0168",
+      "stufe": "A2",
+      "nomen": "a2-0006",
+      "de": "Die Farbe ___ ist grün.",
+      "luecke": "der Wand",
+      "optionen": [
+        "der Wand",
+        "die Wand",
+        "den Wänden"
+      ],
+      "el": "Το χρώμα του τοίχου είναι πράσινο.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0169",
+      "stufe": "A2",
+      "nomen": "a2-0008",
+      "de": "___ in Griechenland sind sehr groß.",
+      "luecke": "die Hochzeiten",
+      "optionen": [
+        "die Hochzeiten",
+        "die Hochzeit",
+        "der Hochzeit"
+      ],
+      "el": "Οι γάμοι στην Ελλάδα είναι πολύ μεγάλοι.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0170",
+      "stufe": "A2",
+      "nomen": "a2-0008",
+      "de": "Wir feiern ___ im Sommer.",
+      "luecke": "die Hochzeit",
+      "optionen": [
+        "die Hochzeit",
+        "der Hochzeit",
+        "den Hochzeiten"
+      ],
+      "el": "Γιορτάζουμε τον γάμο το καλοκαίρι.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0171",
+      "stufe": "A2",
+      "nomen": "a2-0008",
+      "de": "Nach ___ fahren sie nach Kreta.",
+      "luecke": "der Hochzeit",
+      "optionen": [
+        "der Hochzeit",
+        "die Hochzeit",
+        "den Hochzeiten"
+      ],
+      "el": "Μετά τον γάμο πηγαίνουν στην Κρήτη.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0172",
+      "stufe": "A2",
+      "nomen": "a2-0008",
+      "de": "Die Gäste ___ kommen aus Kreta.",
+      "luecke": "der Hochzeit",
+      "optionen": [
+        "der Hochzeit",
+        "die Hochzeit",
+        "den Hochzeiten"
+      ],
+      "el": "Οι καλεσμένοι του γάμου έρχονται από την Κρήτη.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0173",
+      "stufe": "A2",
+      "nomen": "a2-0060",
+      "de": "___ auf dem Zettel sind lang.",
+      "luecke": "die Nummern",
+      "optionen": [
+        "die Nummern",
+        "die Nummer",
+        "der Nummer"
+      ],
+      "el": "Οι αριθμοί στο χαρτάκι είναι μεγάλοι.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0174",
+      "stufe": "A2",
+      "nomen": "a2-0060",
+      "de": "Ich brauche ___ von Maria.",
+      "luecke": "die Nummer",
+      "optionen": [
+        "die Nummer",
+        "der Nummer",
+        "den Nummern"
+      ],
+      "el": "Χρειάζομαι τον αριθμό της Μαρίας.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0175",
+      "stufe": "A2",
+      "nomen": "a2-0060",
+      "de": "Neben ___ steht ein Name.",
+      "luecke": "der Nummer",
+      "optionen": [
+        "der Nummer",
+        "die Nummer",
+        "den Nummern"
+      ],
+      "el": "Δίπλα στον αριθμό υπάρχει ένα όνομα.",
+      "etikett": "Δοτική · πού; (neben)"
+    },
+    {
+      "id": "f-0176",
+      "stufe": "A2",
+      "nomen": "a2-0060",
+      "de": "Die letzte Zahl ___ ist eine Drei.",
+      "luecke": "der Nummer",
+      "optionen": [
+        "der Nummer",
+        "die Nummer",
+        "den Nummern"
+      ],
+      "el": "Το τελευταίο ψηφίο του αριθμού είναι το τρία.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0177",
+      "stufe": "A2",
+      "nomen": "a2-0039",
+      "de": "___ kommt morgen um neun Uhr.",
+      "luecke": "der Handwerker",
+      "optionen": [
+        "der Handwerker",
+        "die Handwerker",
+        "den Handwerkern"
+      ],
+      "el": "Ο μάστορας έρχεται αύριο στις εννιά.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0178",
+      "stufe": "A2",
+      "nomen": "a2-0039",
+      "de": "Wir brauchen ___ für das Bad.",
+      "luecke": "den Handwerker",
+      "optionen": [
+        "den Handwerker",
+        "dem Handwerker",
+        "des Handwerkers"
+      ],
+      "el": "Χρειαζόμαστε τον μάστορα για το μπάνιο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0179",
+      "stufe": "A2",
+      "nomen": "a2-0039",
+      "de": "Wir helfen ___ im Haus.",
+      "luecke": "den Handwerkern",
+      "optionen": [
+        "den Handwerkern",
+        "die Handwerker",
+        "der Handwerker"
+      ],
+      "el": "Βοηθάμε τους μάστορες στο σπίτι.",
+      "etikett": "Δοτική · με το ρήμα helfen, πληθυντικός"
+    },
+    {
+      "id": "f-0180",
+      "stufe": "A2",
+      "nomen": "a2-0039",
+      "de": "Das Auto ___ steht vor dem Haus.",
+      "luecke": "des Handwerkers",
+      "optionen": [
+        "des Handwerkers",
+        "dem Handwerker",
+        "die Handwerker"
+      ],
+      "el": "Το αυτοκίνητο του μάστορα είναι έξω από το σπίτι.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0181",
+      "stufe": "A2",
+      "nomen": "a2-0068",
+      "de": "Bei Giraffen sind ___ sehr lang.",
+      "luecke": "die Hälse",
+      "optionen": [
+        "die Hälse",
+        "der Hals",
+        "den Hals"
+      ],
+      "el": "Στις καμηλοπαρδάλεις οι λαιμοί είναι πολύ μακριοί.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0182",
+      "stufe": "A2",
+      "nomen": "a2-0068",
+      "de": "Ich lege mir einen Schal um ___.",
+      "luecke": "den Hals",
+      "optionen": [
+        "den Hals",
+        "dem Hals",
+        "des Halses"
+      ],
+      "el": "Τυλίγω ένα κασκόλ γύρω από τον λαιμό μου.",
+      "etikett": "Αιτιατική · μετά το um"
+    },
+    {
+      "id": "f-0183",
+      "stufe": "A2",
+      "nomen": "a2-0068",
+      "de": "Ich habe Probleme mit ___.",
+      "luecke": "dem Hals",
+      "optionen": [
+        "dem Hals",
+        "den Hals",
+        "des Halses"
+      ],
+      "el": "Έχω πρόβλημα με τον λαιμό μου.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0184",
+      "stufe": "A2",
+      "nomen": "a2-0068",
+      "de": "Die Haut ___ ist sehr dünn.",
+      "luecke": "des Halses",
+      "optionen": [
+        "des Halses",
+        "dem Hals",
+        "den Hals"
+      ],
+      "el": "Το δέρμα του λαιμού είναι πολύ λεπτό.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0185",
+      "stufe": "A2",
+      "nomen": "a2-0023",
+      "de": "___ ist sehr schwer.",
+      "luecke": "der Koffer",
+      "optionen": [
+        "der Koffer",
+        "die Koffer",
+        "des Koffers"
+      ],
+      "el": "Η βαλίτσα είναι πολύ βαριά.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0186",
+      "stufe": "A2",
+      "nomen": "a2-0023",
+      "de": "Ich packe ___ heute Abend.",
+      "luecke": "den Koffer",
+      "optionen": [
+        "den Koffer",
+        "dem Koffer",
+        "des Koffers"
+      ],
+      "el": "Φτιάχνω τη βαλίτσα απόψε.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0187",
+      "stufe": "A2",
+      "nomen": "a2-0023",
+      "de": "Mit ___ kommst du nicht in den Bus.",
+      "luecke": "den Koffern",
+      "optionen": [
+        "den Koffern",
+        "den Koffer",
+        "der Koffer"
+      ],
+      "el": "Με τις βαλίτσες δεν χωράς στο λεωφορείο.",
+      "etikett": "Δοτική · μετά το mit, πληθυντικός"
+    },
+    {
+      "id": "f-0188",
+      "stufe": "A2",
+      "nomen": "a2-0023",
+      "de": "Der Griff ___ ist kaputt.",
+      "luecke": "des Koffers",
+      "optionen": [
+        "des Koffers",
+        "dem Koffer",
+        "den Koffer"
+      ],
+      "el": "Η λαβή της βαλίτσας είναι χαλασμένη.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0189",
+      "stufe": "A2",
+      "nomen": "a2-0021",
+      "de": "Dort liegen ___ nah beieinander.",
+      "luecke": "die Seen",
+      "optionen": [
+        "die Seen",
+        "der See",
+        "den See"
+      ],
+      "el": "Εκεί οι λίμνες βρίσκονται κοντά η μία στην άλλη.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0190",
+      "stufe": "A2",
+      "nomen": "a2-0021",
+      "de": "Wir laufen heute um ___.",
+      "luecke": "den See",
+      "optionen": [
+        "den See",
+        "dem See",
+        "des Sees"
+      ],
+      "el": "Σήμερα τρέχουμε γύρω από τη λίμνη.",
+      "etikett": "Αιτιατική · μετά το um"
+    },
+    {
+      "id": "f-0191",
+      "stufe": "A2",
+      "nomen": "a2-0021",
+      "de": "Hinter ___ beginnt der Wald.",
+      "luecke": "dem See",
+      "optionen": [
+        "dem See",
+        "den See",
+        "des Sees"
+      ],
+      "el": "Πίσω από τη λίμνη αρχίζει το δάσος.",
+      "etikett": "Δοτική · πού; (hinter)"
+    },
+    {
+      "id": "f-0192",
+      "stufe": "A2",
+      "nomen": "a2-0021",
+      "de": "Das Wasser ___ ist sehr kalt.",
+      "luecke": "des Sees",
+      "optionen": [
+        "des Sees",
+        "dem See",
+        "die Seen"
+      ],
+      "el": "Το νερό της λίμνης είναι πολύ κρύο.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0193",
+      "stufe": "A2",
+      "nomen": "a2-0091",
+      "de": "___ sind oft zu lang.",
+      "luecke": "die Treffen",
+      "optionen": [
+        "die Treffen",
+        "das Treffen",
+        "des Treffens"
+      ],
+      "el": "Οι συναντήσεις είναι συχνά πολύ μεγάλες.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0194",
+      "stufe": "A2",
+      "nomen": "a2-0091",
+      "de": "Wir verschieben ___ auf Montag.",
+      "luecke": "das Treffen",
+      "optionen": [
+        "das Treffen",
+        "dem Treffen",
+        "des Treffens"
+      ],
+      "el": "Μεταθέτουμε τη συνάντηση για τη Δευτέρα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0195",
+      "stufe": "A2",
+      "nomen": "a2-0091",
+      "de": "Nach ___ gehen wir essen.",
+      "luecke": "dem Treffen",
+      "optionen": [
+        "dem Treffen",
+        "das Treffen",
+        "des Treffens"
+      ],
+      "el": "Μετά τη συνάντηση πάμε να φάμε.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0196",
+      "stufe": "A2",
+      "nomen": "a2-0091",
+      "de": "Der Ort ___ ist neu.",
+      "luecke": "des Treffens",
+      "optionen": [
+        "des Treffens",
+        "dem Treffen",
+        "das Treffen"
+      ],
+      "el": "Ο χώρος της συνάντησης είναι καινούριος.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0197",
+      "stufe": "A2",
+      "nomen": "a2-0073",
+      "de": "___ liegen im Auto.",
+      "luecke": "die Regenschirme",
+      "optionen": [
+        "die Regenschirme",
+        "der Regenschirm",
+        "des Regenschirms"
+      ],
+      "el": "Οι ομπρέλες είναι στο αυτοκίνητο.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0198",
+      "stufe": "A2",
+      "nomen": "a2-0073",
+      "de": "Ich brauche heute ___.",
+      "luecke": "den Regenschirm",
+      "optionen": [
+        "den Regenschirm",
+        "dem Regenschirm",
+        "des Regenschirms"
+      ],
+      "el": "Σήμερα χρειάζομαι την ομπρέλα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0199",
+      "stufe": "A2",
+      "nomen": "a2-0073",
+      "de": "Mit ___ bleibst du trocken.",
+      "luecke": "dem Regenschirm",
+      "optionen": [
+        "dem Regenschirm",
+        "den Regenschirm",
+        "des Regenschirms"
+      ],
+      "el": "Με την ομπρέλα δεν βρέχεσαι.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0200",
+      "stufe": "A2",
+      "nomen": "a2-0073",
+      "de": "Der Griff ___ ist kaputt.",
+      "luecke": "des Regenschirms",
+      "optionen": [
+        "des Regenschirms",
+        "dem Regenschirm",
+        "den Regenschirm"
+      ],
+      "el": "Η λαβή της ομπρέλας είναι χαλασμένη.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0201",
+      "stufe": "A2",
+      "nomen": "a2-0047",
+      "de": "___ in dieser Straße sind sehr groß.",
+      "luecke": "die Firmen",
+      "optionen": [
+        "die Firmen",
+        "die Firma",
+        "der Firma"
+      ],
+      "el": "Οι εταιρείες σε αυτόν τον δρόμο είναι πολύ μεγάλες.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0202",
+      "stufe": "A2",
+      "nomen": "a2-0047",
+      "de": "Ich arbeite schon zehn Jahre für ___.",
+      "luecke": "die Firma",
+      "optionen": [
+        "die Firma",
+        "der Firma",
+        "den Firmen"
+      ],
+      "el": "Δουλεύω για την εταιρεία εδώ και δέκα χρόνια.",
+      "etikett": "Αιτιατική · μετά το für"
+    },
+    {
+      "id": "f-0203",
+      "stufe": "A2",
+      "nomen": "a2-0047",
+      "de": "Das Auto gehört ___, nicht mir.",
+      "luecke": "der Firma",
+      "optionen": [
+        "der Firma",
+        "die Firma",
+        "den Firmen"
+      ],
+      "el": "Το αυτοκίνητο ανήκει στην εταιρεία, όχι σε μένα.",
+      "etikett": "Δοτική · με το ρήμα gehören"
+    },
+    {
+      "id": "f-0204",
+      "stufe": "A2",
+      "nomen": "a2-0047",
+      "de": "Der Name ___ ist kurz.",
+      "luecke": "der Firma",
+      "optionen": [
+        "der Firma",
+        "der Firmen",
+        "die Firma"
+      ],
+      "el": "Το όνομα της εταιρείας είναι σύντομο.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0205",
+      "stufe": "A2",
+      "nomen": "a2-0076",
+      "de": "___ legt jeden Tag ein Ei.",
+      "luecke": "das Huhn",
+      "optionen": [
+        "das Huhn",
+        "die Hühner",
+        "dem Huhn"
+      ],
+      "el": "Η κότα γεννάει ένα αυγό κάθε μέρα.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0206",
+      "stufe": "A2",
+      "nomen": "a2-0076",
+      "de": "Der Bauer füttert ___ jeden Morgen.",
+      "luecke": "die Hühner",
+      "optionen": [
+        "die Hühner",
+        "der Hühner",
+        "des Huhns"
+      ],
+      "el": "Ο αγρότης ταΐζει τις κότες κάθε πρωί.",
+      "etikett": "Αιτιατική · αντικείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0207",
+      "stufe": "A2",
+      "nomen": "a2-0076",
+      "de": "Das Kind gibt ___ viel Mais.",
+      "luecke": "den Hühnern",
+      "optionen": [
+        "den Hühnern",
+        "das Huhn",
+        "des Huhns"
+      ],
+      "el": "Το παιδί δίνει στις κότες πολύ καλαμπόκι.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0208",
+      "stufe": "A2",
+      "nomen": "a2-0076",
+      "de": "Die Eier ___ sind klein.",
+      "luecke": "des Huhns",
+      "optionen": [
+        "des Huhns",
+        "die Hühner",
+        "den Hühnern"
+      ],
+      "el": "Τα αυγά της κότας είναι μικρά.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0209",
+      "stufe": "A2",
+      "nomen": "a2-0291",
+      "de": "___ sind meistens sehr schön.",
+      "luecke": "die Ausflüge",
+      "optionen": [
+        "die Ausflüge",
+        "der Ausflug",
+        "den Ausflug"
+      ],
+      "el": "Οι εκδρομές είναι συνήθως πολύ ωραίες.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0210",
+      "stufe": "A2",
+      "nomen": "a2-0291",
+      "de": "Wir planen ___ für Samstag.",
+      "luecke": "den Ausflug",
+      "optionen": [
+        "den Ausflug",
+        "der Ausflug",
+        "des Ausflugs"
+      ],
+      "el": "Σχεδιάζουμε την εκδρομή για το Σάββατο.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0211",
+      "stufe": "A2",
+      "nomen": "a2-0291",
+      "de": "Nach ___ sind wir müde.",
+      "luecke": "dem Ausflug",
+      "optionen": [
+        "dem Ausflug",
+        "der Ausflug",
+        "des Ausflugs"
+      ],
+      "el": "Μετά την εκδρομή είμαστε κουρασμένοι.",
+      "etikett": "Δοτική · μετά το nach"
+    },
+    {
+      "id": "f-0212",
+      "stufe": "A2",
+      "nomen": "a2-0291",
+      "de": "Das Ziel ___ ist ein See.",
+      "luecke": "des Ausflugs",
+      "optionen": [
+        "des Ausflugs",
+        "dem Ausflug",
+        "der Ausflug"
+      ],
+      "el": "Ο προορισμός της εκδρομής είναι μια λίμνη.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0213",
+      "stufe": "A2",
+      "nomen": "a2-0001",
+      "de": "___ nach Italien sind oft teuer.",
+      "luecke": "die Reisen",
+      "optionen": [
+        "die Reisen",
+        "die Reise",
+        "der Reise"
+      ],
+      "el": "Τα ταξίδια στην Ιταλία είναι συχνά ακριβά.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0214",
+      "stufe": "A2",
+      "nomen": "a2-0001",
+      "de": "Morgen buchen wir ___ nach Kreta.",
+      "luecke": "die Reise",
+      "optionen": [
+        "die Reise",
+        "der Reise",
+        "den Reisen"
+      ],
+      "el": "Αύριο κλείνουμε το ταξίδι για την Κρήτη.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0215",
+      "stufe": "A2",
+      "nomen": "a2-0001",
+      "de": "Ich bin noch müde von ___.",
+      "luecke": "der Reise",
+      "optionen": [
+        "der Reise",
+        "die Reise",
+        "den Reisen"
+      ],
+      "el": "Είμαι ακόμα κουρασμένη από το ταξίδι.",
+      "etikett": "Δοτική · μετά το von"
+    },
+    {
+      "id": "f-0216",
+      "stufe": "A2",
+      "nomen": "a2-0001",
+      "de": "Das Ziel ___ ist Kreta.",
+      "luecke": "der Reise",
+      "optionen": [
+        "der Reise",
+        "der Reisen",
+        "die Reise"
+      ],
+      "el": "Ο προορισμός του ταξιδιού είναι η Κρήτη.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0217",
+      "stufe": "A2",
+      "nomen": "a2-0030",
+      "de": "___ liegen unter dem Baum.",
+      "luecke": "die Geschenke",
+      "optionen": [
+        "die Geschenke",
+        "das Geschenk",
+        "dem Geschenk"
+      ],
+      "el": "Τα δώρα είναι κάτω από το δέντρο.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0218",
+      "stufe": "A2",
+      "nomen": "a2-0030",
+      "de": "Ich kaufe heute ___ für Mama.",
+      "luecke": "das Geschenk",
+      "optionen": [
+        "das Geschenk",
+        "dem Geschenk",
+        "des Geschenks"
+      ],
+      "el": "Σήμερα αγοράζω το δώρο για τη μαμά.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0219",
+      "stufe": "A2",
+      "nomen": "a2-0030",
+      "de": "Das Kind spielt mit ___.",
+      "luecke": "dem Geschenk",
+      "optionen": [
+        "dem Geschenk",
+        "das Geschenk",
+        "des Geschenks"
+      ],
+      "el": "Το παιδί παίζει με το δώρο.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0220",
+      "stufe": "A2",
+      "nomen": "a2-0030",
+      "de": "Der Preis ___ ist egal.",
+      "luecke": "des Geschenks",
+      "optionen": [
+        "des Geschenks",
+        "dem Geschenk",
+        "das Geschenk"
+      ],
+      "el": "Η τιμή του δώρου δεν έχει σημασία.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0221",
+      "stufe": "A2",
+      "nomen": "a2-0027",
+      "de": "___ auf meinem Handy sind neu.",
+      "luecke": "die Nachrichten",
+      "optionen": [
+        "die Nachrichten",
+        "die Nachricht",
+        "der Nachricht"
+      ],
+      "el": "Τα μηνύματα στο κινητό μου είναι καινούρια.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0222",
+      "stufe": "A2",
+      "nomen": "a2-0027",
+      "de": "Ich lese ___ von Anna.",
+      "luecke": "die Nachricht",
+      "optionen": [
+        "die Nachricht",
+        "der Nachricht",
+        "den Nachrichten"
+      ],
+      "el": "Διαβάζω το μήνυμα της Άννας.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0223",
+      "stufe": "A2",
+      "nomen": "a2-0027",
+      "de": "In ___ steht die Adresse.",
+      "luecke": "der Nachricht",
+      "optionen": [
+        "der Nachricht",
+        "die Nachricht",
+        "den Nachrichten"
+      ],
+      "el": "Η διεύθυνση είναι μέσα στο μήνυμα.",
+      "etikett": "Δοτική · πού; (in)"
+    },
+    {
+      "id": "f-0224",
+      "stufe": "A2",
+      "nomen": "a2-0027",
+      "de": "Der Text ___ ist kurz.",
+      "luecke": "der Nachricht",
+      "optionen": [
+        "der Nachricht",
+        "der Nachrichten",
+        "die Nachricht"
+      ],
+      "el": "Το κείμενο του μηνύματος είναι σύντομο.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0225",
+      "stufe": "A2",
+      "nomen": "a2-0032",
+      "de": "___ ist hier sehr dunkel.",
+      "luecke": "der Wald",
+      "optionen": [
+        "der Wald",
+        "die Wälder",
+        "den Wald"
+      ],
+      "el": "Το δάσος είναι εδώ πολύ σκοτεινό.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0226",
+      "stufe": "A2",
+      "nomen": "a2-0032",
+      "de": "Wir gehen heute durch ___.",
+      "luecke": "den Wald",
+      "optionen": [
+        "den Wald",
+        "dem Wald",
+        "des Waldes"
+      ],
+      "el": "Σήμερα περπατάμε μέσα από το δάσος.",
+      "etikett": "Αιτιατική · μετά το durch"
+    },
+    {
+      "id": "f-0227",
+      "stufe": "A2",
+      "nomen": "a2-0032",
+      "de": "Tiere leben in ___.",
+      "luecke": "den Wäldern",
+      "optionen": [
+        "den Wäldern",
+        "den Wald",
+        "des Waldes"
+      ],
+      "el": "Τα ζώα ζουν στα δάση.",
+      "etikett": "Δοτική · πού; (in), πληθυντικός"
+    },
+    {
+      "id": "f-0228",
+      "stufe": "A2",
+      "nomen": "a2-0032",
+      "de": "Die Bäume ___ sind alt.",
+      "luecke": "des Waldes",
+      "optionen": [
+        "des Waldes",
+        "den Wald",
+        "der Wald"
+      ],
+      "el": "Τα δέντρα του δάσους είναι παλιά.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0229",
+      "stufe": "A2",
+      "nomen": "a2-0182",
+      "de": "___ frisst gern Äpfel.",
+      "luecke": "das Pferd",
+      "optionen": [
+        "das Pferd",
+        "die Pferde",
+        "dem Pferd"
+      ],
+      "el": "Στο άλογο αρέσει να τρώει μήλα.",
+      "etikett": "Ονομαστική · υποκείμενο"
+    },
+    {
+      "id": "f-0230",
+      "stufe": "A2",
+      "nomen": "a2-0182",
+      "de": "Ich sehe ___ auf der Wiese.",
+      "luecke": "das Pferd",
+      "optionen": [
+        "das Pferd",
+        "dem Pferd",
+        "des Pferdes"
+      ],
+      "el": "Βλέπω το άλογο στο λιβάδι.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0231",
+      "stufe": "A2",
+      "nomen": "a2-0182",
+      "de": "Das Mädchen gibt ___ viele Äpfel.",
+      "luecke": "den Pferden",
+      "optionen": [
+        "den Pferden",
+        "das Pferd",
+        "des Pferdes"
+      ],
+      "el": "Το κορίτσι δίνει στα άλογα πολλά μήλα.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0232",
+      "stufe": "A2",
+      "nomen": "a2-0182",
+      "de": "Der Name ___ ist Max.",
+      "luecke": "des Pferdes",
+      "optionen": [
+        "des Pferdes",
+        "das Pferd",
+        "den Pferden"
+      ],
+      "el": "Το όνομα του αλόγου είναι Μαξ.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0233",
+      "stufe": "A2",
+      "nomen": "a2-0056",
+      "de": "___ im Hafen sind sehr groß.",
+      "luecke": "die Schiffe",
+      "optionen": [
+        "die Schiffe",
+        "das Schiff",
+        "dem Schiff"
+      ],
+      "el": "Τα καράβια στο λιμάνι είναι πολύ μεγάλα.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0234",
+      "stufe": "A2",
+      "nomen": "a2-0056",
+      "de": "Wir sehen ___ auf dem Meer.",
+      "luecke": "das Schiff",
+      "optionen": [
+        "das Schiff",
+        "dem Schiff",
+        "des Schiffes"
+      ],
+      "el": "Βλέπουμε το καράβι στη θάλασσα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0235",
+      "stufe": "A2",
+      "nomen": "a2-0056",
+      "de": "Wir fahren mit ___ nach Kreta.",
+      "luecke": "dem Schiff",
+      "optionen": [
+        "dem Schiff",
+        "das Schiff",
+        "des Schiffes"
+      ],
+      "el": "Πηγαίνουμε με το καράβι στην Κρήτη.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0236",
+      "stufe": "A2",
+      "nomen": "a2-0056",
+      "de": "Der Kapitän ___ ist nett.",
+      "luecke": "des Schiffes",
+      "optionen": [
+        "des Schiffes",
+        "dem Schiff",
+        "das Schiff"
+      ],
+      "el": "Ο καπετάνιος του καραβιού είναι ευγενικός.",
+      "etikett": "Γενική · κτήση"
+    },
+    {
+      "id": "f-0237",
+      "stufe": "A2",
+      "nomen": "a2-0058",
+      "de": "___ im Krankenhaus sind sehr wichtig.",
+      "luecke": "die Berufe",
+      "optionen": [
+        "die Berufe",
+        "der Beruf",
+        "den Beruf"
+      ],
+      "el": "Τα επαγγέλματα στο νοσοκομείο είναι πολύ σημαντικά.",
+      "etikett": "Ονομαστική · υποκείμενο, πληθυντικός"
+    },
+    {
+      "id": "f-0238",
+      "stufe": "A2",
+      "nomen": "a2-0058",
+      "de": "Mein Bruder wechselt ___.",
+      "luecke": "den Beruf",
+      "optionen": [
+        "den Beruf",
+        "dem Beruf",
+        "des Berufs"
+      ],
+      "el": "Ο αδερφός μου αλλάζει επάγγελμα.",
+      "etikett": "Αιτιατική · αντικείμενο"
+    },
+    {
+      "id": "f-0239",
+      "stufe": "A2",
+      "nomen": "a2-0058",
+      "de": "Er ist mit ___ nicht zufrieden.",
+      "luecke": "dem Beruf",
+      "optionen": [
+        "dem Beruf",
+        "den Beruf",
+        "des Berufs"
+      ],
+      "el": "Δεν είναι ικανοποιημένος με το επάγγελμα.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "f-0240",
+      "stufe": "A2",
+      "nomen": "a2-0058",
+      "de": "Der Vorteil ___ ist das Geld.",
+      "luecke": "des Berufs",
+      "optionen": [
+        "des Berufs",
+        "dem Beruf",
+        "den Beruf"
+      ],
+      "el": "Το πλεονέκτημα του επαγγέλματος είναι τα χρήματα.",
+      "etikett": "Γενική · κτήση"
+    }
+  ]
+}

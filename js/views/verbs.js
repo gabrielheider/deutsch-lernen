@@ -113,6 +113,7 @@ export function renderVerbs(container) {
     actions.append(el('p', 'muted center', 'Για σήμερα τελείωσες.'));
   }
   actions.append(start, button('Όλοι οι πίνακες σε λίστα', 'secondary big', () => navigate('verblist')));
+  if (app.faelle.length > 0 || app.faelleFehler.length > 0) actions.append(button('Εξάσκηση στις πτώσεις', 'secondary big', () => navigate('faelle')));
   container.append(actions);
 }
 
