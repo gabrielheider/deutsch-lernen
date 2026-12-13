@@ -626,6 +626,7 @@ button.big { min-height: 50px; font-size: 17px; }
 .case-label p { margin: 0; font-size: 15px; }
 .case-label p.case-label-de { font-size: max(20px, 1em); }
 .case-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+.case-cols.single { grid-template-columns: 1fr; }
 .case-col { display: flex; flex-direction: column; gap: 6px; }
 .case-col-title { margin: 0; color: var(--muted); font-size: 14px; }
 .case-col .choice { text-align: center; }

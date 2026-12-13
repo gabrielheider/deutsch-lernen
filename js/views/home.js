@@ -76,6 +76,13 @@ export function renderHome(container) {
     container.append(caseLink);
   }
 
+  if (app.adjektive.length > 0) {
+    const { next, due, moreDue } = caseRoundCounts(app.adjektive, state, today);
+    const adjectiveLink = button(`Επίθετα – Επόμενος γύρος: ${count(next, 'άσκηση', 'ασκήσεις')}`, 'verb-link faelle-link', () => navigate('adjektive'));
+    if (moreDue) adjectiveLink.append(el('span', 'verb-link-sub', `${due} συνολικά για επανάληψη`));
+    container.append(adjectiveLink);
+  }
+
   const decksBox = el('section', 'decks');
   decksBox.append(el('h2', null, 'Πρόοδος ανά ομάδα καρτών'));
   for (const deck of decks) decksBox.append(deckBar(deck, state));

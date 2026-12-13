@@ -7,6 +7,8 @@ export const GAP = '___';
 
 const REQUIRED_CASES = ['Ονομαστική', 'Αιτιατική', 'Δοτική'];
 const ID_PATTERN = /^f-\d{4}$/;
+const ADJ_ID_PATTERN = /^j-\d{4}$/;
+export const DECLENSIONS = ['schwach', 'gemischt', 'stark'];
 
 const isFilled = (v) => typeof v === 'string' && v.trim() !== '';
 const countGaps = (text) => text.split(GAP).length - 1;
@@ -18,17 +20,21 @@ export function caseOf(etikett) {
   return CASES.includes(first) ? first : null;
 }
 
-function validateSatz(satz, index, seenIds) {
+// Gemeinsame Prüfung; `kind` beschreibt die Eigenheiten (Fälle oder Adjektive).
+const CASE_KIND = { idPattern: ID_PATTERN, idForm: 'f-0001', ref: 'nomen' };
+const ADJ_KIND = { idPattern: ADJ_ID_PATTERN, idForm: 'j-0001', ref: 'karte', adjective: true };
+
+function validateSatz(satz, index, seenIds, kind = CASE_KIND) {
   if (satz === null || typeof satz !== 'object' || Array.isArray(satz)) {
     return [`Satz Nr. ${index + 1}: ist kein Objekt.`];
   }
   const label = isFilled(satz.id) ? satz.id : `Satz Nr. ${index + 1}`;
   const errors = [];
-  for (const field of ['id', 'nomen', 'de', 'luecke', 'el', 'etikett', 'stufe']) {
+  for (const field of ['id', kind.ref, 'de', 'luecke', 'el', 'etikett', 'stufe']) {
     if (!isFilled(satz[field])) errors.push(`${label}: Pflichtfeld "${field}" fehlt oder ist leer.`);
   }
   if (isFilled(satz.id)) {
-    if (!ID_PATTERN.test(satz.id)) errors.push(`${label}: Id muss die Form f-0001 haben.`);
+    if (!kind.idPattern.test(satz.id)) errors.push(`${label}: Id muss die Form ${kind.idForm} haben.`);
     if (seenIds.has(satz.id)) errors.push(`${label}: Id kommt mehrfach vor.`);
     seenIds.add(satz.id);
   }
@@ -38,6 +44,9 @@ function validateSatz(satz, index, seenIds) {
   if (isFilled(satz.de) && countGaps(satz.de) !== 1) {
     errors.push(`${label}: "de" muss genau eine Lücke "${GAP}" enthalten.`);
   }
+  if (kind.adjective && !DECLENSIONS.includes(satz.deklination)) {
+    errors.push(`${label}: deklination muss ${DECLENSIONS.join(', ')} sein.`);
+  }
   if (isFilled(satz.etikett) && !caseOf(satz.etikett)) {
     errors.push(`${label}: etikett muss mit einem Fall beginnen (${CASES.join(', ')}).`);
   }
@@ -45,8 +54,11 @@ function validateSatz(satz, index, seenIds) {
     errors.push(`${label}: "optionen" fehlt oder ist keine Liste.`);
     return errors;
   }
-  if (satz.optionen.length < 3 || satz.optionen.length > 4) {
-    errors.push(`${label}: "optionen" braucht 3 oder 4 Einträge.`);
+  if (kind.adjective ? satz.optionen.length !== 4 : satz.optionen.length < 3 || satz.optionen.length > 4) {
+    errors.push(`${label}: "optionen" braucht ${kind.adjective ? 'genau 4' : '3 oder 4'} Einträge.`);
+  }
+  if (kind.adjective && [satz.luecke, ...satz.optionen].some((v) => typeof v === 'string' && /\s/.test(v.trim()))) {
+    errors.push(`${label}: "luecke" und jede Option müssen ein einzelnes Wort sein.`);
   }
   if (!satz.optionen.every(isFilled)) {
     errors.push(`${label}: "optionen" enthält einen leeren Eintrag.`);
@@ -72,6 +84,16 @@ export function validateCases(data) {
   if (!Array.isArray(data.saetze)) return ['Fälle: "saetze" fehlt oder ist keine Liste.'];
   const seenIds = new Set();
   return data.saetze.flatMap((satz, index) => validateSatz(satz, index, seenIds));
+}
+
+/** Prüft adjektive.json (Lückensätze für Adjektivendungen). Deutsche Fehlertexte; leer heißt gültig. */
+export function validateAdjectives(data) {
+  if (data === null || typeof data !== 'object' || Array.isArray(data)) {
+    return ['Adjektive: Datei ist kein Objekt.'];
+  }
+  if (!Array.isArray(data.saetze)) return ['Adjektive: "saetze" fehlt oder ist keine Liste.'];
+  const seenIds = new Set();
+  return data.saetze.flatMap((satz, index) => validateSatz(satz, index, seenIds, ADJ_KIND));
 }
 
 /**
@@ -104,18 +126,55 @@ export function checkCaseReferences(saetze, cards) {
   return errors;
 }
 
-/** Lädt daten/faelle.json. Fehler landen in `fehler`, `saetze` ist dann leer. */
-export async function loadCases(fetchJson) {
+/**
+ * Prüft die Bezüge der Adjektivsätze zu den Stapelkarten: Karte vorhanden, art "adjektiv",
+ * Stufe nicht unter der der Karte; je Karte kommen alle drei Deklinationen vor.
+ */
+export function checkAdjectiveReferences(saetze, cards) {
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  const errors = [];
+  const covered = new Map();
+  for (const satz of saetze) {
+    const card = byId.get(satz.karte);
+    if (!card) {
+      errors.push(`${satz.id}: Karte "${satz.karte}" gibt es in keinem Stapel.`);
+      continue;
+    }
+    if (card.art !== 'adjektiv') errors.push(`${satz.id}: "${satz.karte}" ist kein Adjektiv (art "${card.art}").`);
+    if (LEVELS.indexOf(satz.stufe) < LEVELS.indexOf(card.stufe)) {
+      errors.push(`${satz.id}: Stufe ${satz.stufe} liegt unter der Stufe ${card.stufe} der Karte ${satz.karte}.`);
+    }
+    if (!covered.has(satz.karte)) covered.set(satz.karte, new Set());
+    covered.get(satz.karte).add(satz.deklination);
+  }
+  for (const [karte, set] of covered) {
+    for (const deklination of DECLENSIONS) {
+      if (!set.has(deklination)) errors.push(`${karte}: Es fehlt ein Satz mit Deklination ${deklination}.`);
+    }
+  }
+  return errors;
+}
+
+async function loadSentences(fetchJson, datei, validate) {
   try {
-    const data = await fetchJson('daten/faelle.json');
-    const problems = validateCases(data);
-    if (problems.length > 0) return { saetze: [], fehler: [{ datei: 'faelle.json', grund: problems.join(' ') }] };
+    const data = await fetchJson(`daten/${datei}`);
+    const problems = validate(data);
+    if (problems.length > 0) return { saetze: [], fehler: [{ datei, grund: problems.join(' ') }] };
     return { saetze: data.saetze, fehler: [] };
   } catch (error) {
     const grund = error instanceof Error ? error.message : String(error);
-    return { saetze: [], fehler: [{ datei: 'faelle.json', grund }] };
+    return { saetze: [], fehler: [{ datei, grund }] };
   }
 }
+
+/** Lädt daten/faelle.json. Fehler landen in `fehler`, `saetze` ist dann leer. */
+export const loadCases = (fetchJson) => loadSentences(fetchJson, 'faelle.json', validateCases);
+
+/** Lädt daten/adjektive.json. Fehler landen in `fehler`, `saetze` ist dann leer. */
+export const loadAdjectives = (fetchJson) => loadSentences(fetchJson, 'adjektive.json', validateAdjectives);
+
+/** Wovon es je Runde nur eine neue Aufgabe gibt: die Karte (Adjektive) oder das Nomen (Fälle). */
+const subjectOf = (satz) => satz.karte ?? satz.nomen;
 
 /** Alle angebotenen Sätze bis zur eingestellten Stufe, in Dateireihenfolge. */
 export function caseItems(saetze, state) {
@@ -127,7 +186,7 @@ export function caseItems(saetze, state) {
 
 /**
  * Fällige Sätze zuerst (älteste zuerst, höchstens maxDue), dann neue (höchstens maxNew,
- * höchstens einer je Nomen). Die Runde ist deterministisch.
+ * höchstens einer je Karte bzw. Nomen). Die Runde ist deterministisch.
  */
 export function buildCaseRound(saetze, state, today, { maxNew = 4, maxDue = 12 } = {}) {
   const cards = state?.cards ?? {};
@@ -140,8 +199,8 @@ export function buildCaseRound(saetze, state, today, { maxNew = 4, maxDue = 12 }
   const usedNouns = new Set();
   for (const it of items) {
     if (fresh.length >= maxNew) break;
-    if (cards[it.key] || usedNouns.has(it.satz.nomen)) continue;
-    usedNouns.add(it.satz.nomen);
+    if (cards[it.key] || usedNouns.has(subjectOf(it.satz))) continue;
+    usedNouns.add(subjectOf(it.satz));
     fresh.push(it);
   }
   return [...due, ...fresh];

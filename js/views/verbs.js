@@ -114,6 +114,7 @@ export function renderVerbs(container) {
   }
   actions.append(start, button('Όλοι οι πίνακες σε λίστα', 'secondary big', () => navigate('verblist')));
   if (app.faelle.length > 0 || app.faelleFehler.length > 0) actions.append(button('Εξάσκηση στις πτώσεις', 'secondary big', () => navigate('faelle')));
+  if (app.adjektive.length > 0 || app.adjektivFehler.length > 0) actions.append(button('Εξάσκηση στα επίθετα', 'secondary big', () => navigate('adjektive')));
   container.append(actions);
 }
 

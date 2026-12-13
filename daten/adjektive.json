@@ -1,0 +1,2884 @@
+{
+  "saetze": [
+    {
+      "id": "j-0001",
+      "karte": "a1-0011",
+      "stufe": "A1",
+      "de": "Ich sehe den ___ Hund.",
+      "luecke": "großen",
+      "optionen": [
+        "großen",
+        "große",
+        "großer",
+        "großes"
+      ],
+      "el": "Βλέπω τον μεγάλο σκύλο.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0002",
+      "karte": "a1-0011",
+      "stufe": "A1",
+      "de": "Das ist eine ___ Stadt.",
+      "luecke": "große",
+      "optionen": [
+        "großen",
+        "großer",
+        "großes",
+        "große"
+      ],
+      "el": "Αυτή είναι μια μεγάλη πόλη.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0003",
+      "karte": "a1-0011",
+      "stufe": "A1",
+      "de": "Sie arbeitet mit ___ Freude.",
+      "luecke": "großer",
+      "optionen": [
+        "großen",
+        "großes",
+        "großer",
+        "große"
+      ],
+      "el": "Δουλεύει με μεγάλη χαρά.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0004",
+      "karte": "a1-0011",
+      "stufe": "A1",
+      "de": "Das ___ Haus ist teuer.",
+      "luecke": "große",
+      "optionen": [
+        "großes",
+        "große",
+        "großen",
+        "großer"
+      ],
+      "el": "Το μεγάλο σπίτι είναι ακριβό.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0005",
+      "karte": "a1-0023",
+      "stufe": "A1",
+      "de": "Wir wohnen in der ___ Stadt.",
+      "luecke": "kleinen",
+      "optionen": [
+        "kleinen",
+        "kleine",
+        "kleiner",
+        "kleines"
+      ],
+      "el": "Μένουμε στη μικρή πόλη.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0006",
+      "karte": "a1-0023",
+      "stufe": "A1",
+      "de": "Sie hat ein ___ Kind.",
+      "luecke": "kleines",
+      "optionen": [
+        "kleine",
+        "kleinen",
+        "kleiner",
+        "kleines"
+      ],
+      "el": "Έχει ένα μικρό παιδί.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0007",
+      "karte": "a1-0023",
+      "stufe": "A1",
+      "de": "___ Kinder spielen gern im Garten.",
+      "luecke": "kleine",
+      "optionen": [
+        "kleiner",
+        "kleines",
+        "kleine",
+        "kleinen"
+      ],
+      "el": "Στα μικρά παιδιά αρέσει να παίζουν στον κήπο.",
+      "etikett": "Ονομαστική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0008",
+      "karte": "a1-0023",
+      "stufe": "A1",
+      "de": "Mein ___ Bruder ist zehn.",
+      "luecke": "kleiner",
+      "optionen": [
+        "kleines",
+        "kleiner",
+        "kleine",
+        "kleinen"
+      ],
+      "el": "Ο μικρός μου αδελφός είναι δέκα χρονών.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0009",
+      "karte": "a1-0035",
+      "stufe": "A1",
+      "de": "Der ___ Freund hilft mir.",
+      "luecke": "gute",
+      "optionen": [
+        "gute",
+        "guten",
+        "guter",
+        "gutes"
+      ],
+      "el": "Ο καλός φίλος με βοηθάει.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0010",
+      "karte": "a1-0035",
+      "stufe": "A1",
+      "de": "Ich habe keine ___ Idee.",
+      "luecke": "gute",
+      "optionen": [
+        "guten",
+        "guter",
+        "gutes",
+        "gute"
+      ],
+      "el": "Δεν έχω καμία καλή ιδέα.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0011",
+      "karte": "a1-0035",
+      "stufe": "A1",
+      "de": "Wir kaufen ___ Brot.",
+      "luecke": "gutes",
+      "optionen": [
+        "guten",
+        "guter",
+        "gutes",
+        "gute"
+      ],
+      "el": "Αγοράζουμε καλό ψωμί.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0012",
+      "karte": "a1-0035",
+      "stufe": "A1",
+      "de": "Ich spreche mit meinem ___ Lehrer.",
+      "luecke": "guten",
+      "optionen": [
+        "gutes",
+        "guten",
+        "gute",
+        "guter"
+      ],
+      "el": "Μιλάω με τον καλό μου δάσκαλο.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0013",
+      "karte": "a1-0058",
+      "stufe": "A1",
+      "de": "Sie kauft die ___ Jacke.",
+      "luecke": "schöne",
+      "optionen": [
+        "schöne",
+        "schönen",
+        "schöner",
+        "schönes"
+      ],
+      "el": "Αγοράζει το όμορφο μπουφάν.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0014",
+      "karte": "a1-0058",
+      "stufe": "A1",
+      "de": "Wir wohnen in einem ___ Haus.",
+      "luecke": "schönen",
+      "optionen": [
+        "schöne",
+        "schöner",
+        "schönes",
+        "schönen"
+      ],
+      "el": "Μένουμε σε ένα όμορφο σπίτι.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0015",
+      "karte": "a1-0058",
+      "stufe": "A1",
+      "de": "___ Wetter macht mich glücklich.",
+      "luecke": "schönes",
+      "optionen": [
+        "schönen",
+        "schöner",
+        "schönes",
+        "schöne"
+      ],
+      "el": "Ο καλός καιρός με κάνει ευτυχισμένη.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0016",
+      "karte": "a1-0058",
+      "stufe": "A1",
+      "de": "Die ___ Blumen sind für dich.",
+      "luecke": "schönen",
+      "optionen": [
+        "schönes",
+        "schönen",
+        "schöne",
+        "schöner"
+      ],
+      "el": "Τα όμορφα λουλούδια είναι για σένα.",
+      "etikett": "Ονομαστική · πληθυντικός",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0017",
+      "karte": "a1-0090",
+      "stufe": "A1",
+      "de": "Die ___ Frau ist Lehrerin.",
+      "luecke": "junge",
+      "optionen": [
+        "junge",
+        "jungen",
+        "junger",
+        "junges"
+      ],
+      "el": "Η νεαρή γυναίκα είναι δασκάλα.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0018",
+      "karte": "a1-0090",
+      "stufe": "A1",
+      "de": "Ich helfe meinem ___ Nachbarn.",
+      "luecke": "jungen",
+      "optionen": [
+        "junge",
+        "junger",
+        "junges",
+        "jungen"
+      ],
+      "el": "Βοηθάω τον νεαρό γείτονά μου.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0019",
+      "karte": "a1-0090",
+      "stufe": "A1",
+      "de": "Er hat drei ___ Hunde.",
+      "luecke": "junge",
+      "optionen": [
+        "junger",
+        "junges",
+        "junge",
+        "jungen"
+      ],
+      "el": "Έχει τρία νεαρά σκυλιά.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0020",
+      "karte": "a1-0090",
+      "stufe": "A1",
+      "de": "Ein ___ Mädchen wartet vor der Tür.",
+      "luecke": "junges",
+      "optionen": [
+        "junger",
+        "junges",
+        "junge",
+        "jungen"
+      ],
+      "el": "Ένα νεαρό κορίτσι περιμένει μπροστά στην πόρτα.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0021",
+      "karte": "a1-0104",
+      "stufe": "A1",
+      "de": "Ich nehme das ___ Hemd.",
+      "luecke": "weiße",
+      "optionen": [
+        "weiße",
+        "weißen",
+        "weißer",
+        "weißes"
+      ],
+      "el": "Παίρνω το άσπρο πουκάμισο.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0022",
+      "karte": "a1-0104",
+      "stufe": "A1",
+      "de": "Mein ___ Hund heißt Max.",
+      "luecke": "weißer",
+      "optionen": [
+        "weiße",
+        "weißen",
+        "weißes",
+        "weißer"
+      ],
+      "el": "Ο άσπρος σκύλος μου λέγεται Μαξ.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0023",
+      "karte": "a1-0104",
+      "stufe": "A1",
+      "de": "Sie trinkt gern ___ Wein.",
+      "luecke": "weißen",
+      "optionen": [
+        "weißer",
+        "weißes",
+        "weißen",
+        "weiße"
+      ],
+      "el": "Της αρέσει να πίνει λευκό κρασί.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0024",
+      "karte": "a1-0104",
+      "stufe": "A1",
+      "de": "Wir sitzen auf der ___ Couch.",
+      "luecke": "weißen",
+      "optionen": [
+        "weißes",
+        "weißen",
+        "weiße",
+        "weißer"
+      ],
+      "el": "Καθόμαστε στον άσπρο καναπέ.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0025",
+      "karte": "a1-0110",
+      "stufe": "A1",
+      "de": "Der Kaffee steht auf dem ___ Tisch.",
+      "luecke": "schwarzen",
+      "optionen": [
+        "schwarzen",
+        "schwarze",
+        "schwarzer",
+        "schwarzes"
+      ],
+      "el": "Ο καφές είναι πάνω στο μαύρο τραπέζι.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0026",
+      "karte": "a1-0110",
+      "stufe": "A1",
+      "de": "Sie trägt eine ___ Hose.",
+      "luecke": "schwarze",
+      "optionen": [
+        "schwarzen",
+        "schwarzer",
+        "schwarzes",
+        "schwarze"
+      ],
+      "el": "Φοράει ένα μαύρο παντελόνι.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0027",
+      "karte": "a1-0110",
+      "stufe": "A1",
+      "de": "___ Kaffee schmeckt mir nicht.",
+      "luecke": "schwarzer",
+      "optionen": [
+        "schwarzer",
+        "schwarzes",
+        "schwarze",
+        "schwarzen"
+      ],
+      "el": "Ο μαύρος καφές δεν μου αρέσει.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0028",
+      "karte": "a1-0110",
+      "stufe": "A1",
+      "de": "Dein ___ Auto ist schnell.",
+      "luecke": "schwarzes",
+      "optionen": [
+        "schwarzer",
+        "schwarzes",
+        "schwarze",
+        "schwarzen"
+      ],
+      "el": "Το μαύρο αυτοκίνητό σου είναι γρήγορο.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0029",
+      "karte": "a1-0116",
+      "stufe": "A1",
+      "de": "Die ___ Tasche gehört mir.",
+      "luecke": "rote",
+      "optionen": [
+        "rote",
+        "roten",
+        "roter",
+        "rotes"
+      ],
+      "el": "Η κόκκινη τσάντα είναι δική μου.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0030",
+      "karte": "a1-0116",
+      "stufe": "A1",
+      "de": "Er trägt einen ___ Pullover.",
+      "luecke": "roten",
+      "optionen": [
+        "rote",
+        "roter",
+        "rotes",
+        "roten"
+      ],
+      "el": "Φοράει ένα κόκκινο πουλόβερ.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0031",
+      "karte": "a1-0116",
+      "stufe": "A1",
+      "de": "Er kommt mit ___ Rosen.",
+      "luecke": "roten",
+      "optionen": [
+        "roter",
+        "rotes",
+        "roten",
+        "rote"
+      ],
+      "el": "Έρχεται με κόκκινα τριαντάφυλλα.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0032",
+      "karte": "a1-0116",
+      "stufe": "A1",
+      "de": "Wir fahren mit dem ___ Auto.",
+      "luecke": "roten",
+      "optionen": [
+        "rotes",
+        "roten",
+        "rote",
+        "roter"
+      ],
+      "el": "Πηγαίνουμε με το κόκκινο αυτοκίνητο.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0033",
+      "karte": "a1-0150",
+      "stufe": "A1",
+      "de": "Der ___ Apfel ist sauer.",
+      "luecke": "grüne",
+      "optionen": [
+        "grüne",
+        "grünen",
+        "grüner",
+        "grünes"
+      ],
+      "el": "Το πράσινο μήλο είναι ξινό.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0034",
+      "karte": "a1-0150",
+      "stufe": "A1",
+      "de": "Wir wohnen in einer ___ Stadt.",
+      "luecke": "grünen",
+      "optionen": [
+        "grüne",
+        "grüner",
+        "grünes",
+        "grünen"
+      ],
+      "el": "Μένουμε σε μια πράσινη πόλη.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0035",
+      "karte": "a1-0150",
+      "stufe": "A1",
+      "de": "Ich mache Eistee aus ___ Tee.",
+      "luecke": "grünem",
+      "optionen": [
+        "grüner",
+        "grünem",
+        "grüne",
+        "grünen"
+      ],
+      "el": "Φτιάχνω παγωμένο τσάι από πράσινο τσάι.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0036",
+      "karte": "a1-0150",
+      "stufe": "A1",
+      "de": "Sie hat ein ___ Kleid.",
+      "luecke": "grünes",
+      "optionen": [
+        "grüner",
+        "grünes",
+        "grüne",
+        "grünen"
+      ],
+      "el": "Έχει ένα πράσινο φόρεμα.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0037",
+      "karte": "a1-0162",
+      "stufe": "A1",
+      "de": "Ich kaufe die ___ Blume.",
+      "luecke": "gelbe",
+      "optionen": [
+        "gelbe",
+        "gelben",
+        "gelber",
+        "gelbes"
+      ],
+      "el": "Αγοράζω το κίτρινο λουλούδι.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0038",
+      "karte": "a1-0162",
+      "stufe": "A1",
+      "de": "Sein ___ Rucksack ist neu.",
+      "luecke": "gelber",
+      "optionen": [
+        "gelbe",
+        "gelben",
+        "gelbes",
+        "gelber"
+      ],
+      "el": "Το κίτρινο σακίδιό του είναι καινούργιο.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0039",
+      "karte": "a1-0162",
+      "stufe": "A1",
+      "de": "Er malt mit ___ Farbe.",
+      "luecke": "gelber",
+      "optionen": [
+        "gelber",
+        "gelbes",
+        "gelbe",
+        "gelben"
+      ],
+      "el": "Ζωγραφίζει με κίτρινο χρώμα.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0040",
+      "karte": "a1-0162",
+      "stufe": "A1",
+      "de": "Wir wohnen im ___ Haus.",
+      "luecke": "gelben",
+      "optionen": [
+        "gelbes",
+        "gelben",
+        "gelbe",
+        "gelber"
+      ],
+      "el": "Μένουμε στο κίτρινο σπίτι.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0041",
+      "karte": "a1-0174",
+      "stufe": "A1",
+      "de": "Das ___ Meer ist ruhig.",
+      "luecke": "blaue",
+      "optionen": [
+        "blaue",
+        "blauen",
+        "blauer",
+        "blaues"
+      ],
+      "el": "Η γαλάζια θάλασσα είναι ήρεμη.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0042",
+      "karte": "a1-0174",
+      "stufe": "A1",
+      "de": "Er hat einen ___ Koffer.",
+      "luecke": "blauen",
+      "optionen": [
+        "blaue",
+        "blauer",
+        "blaues",
+        "blauen"
+      ],
+      "el": "Έχει μια μπλε βαλίτσα.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0043",
+      "karte": "a1-0174",
+      "stufe": "A1",
+      "de": "Bei ___ Himmel gehen wir spazieren.",
+      "luecke": "blauem",
+      "optionen": [
+        "blauer",
+        "blaues",
+        "blauem",
+        "blauen"
+      ],
+      "el": "Με γαλάζιο ουρανό πάμε βόλτα.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0044",
+      "karte": "a1-0174",
+      "stufe": "A1",
+      "de": "Sie kommt mit ihrer ___ Tasche.",
+      "luecke": "blauen",
+      "optionen": [
+        "blaues",
+        "blauen",
+        "blaue",
+        "blauer"
+      ],
+      "el": "Έρχεται με την μπλε τσάντα της.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0045",
+      "karte": "a1-0198",
+      "stufe": "A1",
+      "de": "Der ___ Mantel ist warm.",
+      "luecke": "graue",
+      "optionen": [
+        "graue",
+        "grauen",
+        "grauer",
+        "graues"
+      ],
+      "el": "Το γκρι παλτό είναι ζεστό.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0046",
+      "karte": "a1-0198",
+      "stufe": "A1",
+      "de": "Wir haben keine ___ Katzen.",
+      "luecke": "grauen",
+      "optionen": [
+        "graue",
+        "grauer",
+        "graues",
+        "grauen"
+      ],
+      "el": "Δεν έχουμε γκρι γάτες.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0047",
+      "karte": "a1-0198",
+      "stufe": "A1",
+      "de": "Bei ___ Wetter bleibe ich zu Hause.",
+      "luecke": "grauem",
+      "optionen": [
+        "grauen",
+        "grauer",
+        "grauem",
+        "graue"
+      ],
+      "el": "Όταν ο καιρός είναι γκρίζος, μένω σπίτι.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0048",
+      "karte": "a1-0198",
+      "stufe": "A1",
+      "de": "Ich suche das ___ Hemd.",
+      "luecke": "graue",
+      "optionen": [
+        "graues",
+        "graue",
+        "grauen",
+        "grauer"
+      ],
+      "el": "Ψάχνω το γκρι πουκάμισο.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0049",
+      "karte": "a1-0210",
+      "stufe": "A1",
+      "de": "Er sitzt auf der ___ Bank.",
+      "luecke": "braunen",
+      "optionen": [
+        "braunen",
+        "braune",
+        "brauner",
+        "braunes"
+      ],
+      "el": "Κάθεται στο καφέ παγκάκι.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0050",
+      "karte": "a1-0210",
+      "stufe": "A1",
+      "de": "Mein ___ Tisch ist alt.",
+      "luecke": "brauner",
+      "optionen": [
+        "braune",
+        "braunen",
+        "braunes",
+        "brauner"
+      ],
+      "el": "Το καφέ τραπέζι μου είναι παλιό.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0051",
+      "karte": "a1-0210",
+      "stufe": "A1",
+      "de": "Er hat ___ Augen.",
+      "luecke": "braune",
+      "optionen": [
+        "brauner",
+        "braunes",
+        "braune",
+        "braunen"
+      ],
+      "el": "Έχει καφέ μάτια.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0052",
+      "karte": "a1-0210",
+      "stufe": "A1",
+      "de": "Die ___ Schuhe sind billig.",
+      "luecke": "braunen",
+      "optionen": [
+        "braunes",
+        "braunen",
+        "braune",
+        "brauner"
+      ],
+      "el": "Τα καφέ παπούτσια είναι φθηνά.",
+      "etikett": "Ονομαστική · πληθυντικός",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0053",
+      "karte": "a1-0294",
+      "stufe": "A1",
+      "de": "Das ___ Auto gehört meinem Vater.",
+      "luecke": "schnelle",
+      "optionen": [
+        "schnelle",
+        "schnellen",
+        "schneller",
+        "schnelles"
+      ],
+      "el": "Το γρήγορο αυτοκίνητο ανήκει στον πατέρα μου.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0054",
+      "karte": "a1-0294",
+      "stufe": "A1",
+      "de": "Ich brauche einen ___ Computer.",
+      "luecke": "schnellen",
+      "optionen": [
+        "schnelle",
+        "schneller",
+        "schnelles",
+        "schnellen"
+      ],
+      "el": "Χρειάζομαι έναν γρήγορο υπολογιστή.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0055",
+      "karte": "a1-0294",
+      "stufe": "A1",
+      "de": "___ Hilfe ist sehr wichtig.",
+      "luecke": "schnelle",
+      "optionen": [
+        "schneller",
+        "schnelles",
+        "schnelle",
+        "schnellen"
+      ],
+      "el": "Η γρήγορη βοήθεια είναι πολύ σημαντική.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0056",
+      "karte": "a1-0294",
+      "stufe": "A1",
+      "de": "Wir fahren mit der ___ Bahn.",
+      "luecke": "schnellen",
+      "optionen": [
+        "schnelles",
+        "schnellen",
+        "schnelle",
+        "schneller"
+      ],
+      "el": "Πηγαίνουμε με το γρήγορο τρένο.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0057",
+      "karte": "a1-0306",
+      "stufe": "A1",
+      "de": "Ich fahre mit dem ___ Bus.",
+      "luecke": "langsamen",
+      "optionen": [
+        "langsamen",
+        "langsame",
+        "langsamer",
+        "langsames"
+      ],
+      "el": "Πηγαίνω με το αργό λεωφορείο.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0058",
+      "karte": "a1-0306",
+      "stufe": "A1",
+      "de": "Unsere ___ Katze schläft den ganzen Tag.",
+      "luecke": "langsame",
+      "optionen": [
+        "langsamen",
+        "langsamer",
+        "langsames",
+        "langsame"
+      ],
+      "el": "Η αργή γάτα μας κοιμάται όλη μέρα.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0059",
+      "karte": "a1-0306",
+      "stufe": "A1",
+      "de": "Ich höre gern ___ Musik.",
+      "luecke": "langsame",
+      "optionen": [
+        "langsamer",
+        "langsames",
+        "langsame",
+        "langsamen"
+      ],
+      "el": "Μου αρέσει να ακούω αργή μουσική.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0060",
+      "karte": "a1-0306",
+      "stufe": "A1",
+      "de": "Das ist ein ___ Spiel.",
+      "luecke": "langsames",
+      "optionen": [
+        "langsamer",
+        "langsames",
+        "langsame",
+        "langsamen"
+      ],
+      "el": "Αυτό είναι ένα αργό παιχνίδι.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0061",
+      "karte": "a1-0339",
+      "stufe": "A1",
+      "de": "Der ___ Tee schmeckt gut.",
+      "luecke": "warme",
+      "optionen": [
+        "warme",
+        "warmen",
+        "warmer",
+        "warmes"
+      ],
+      "el": "Το ζεστό τσάι είναι νόστιμο.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0062",
+      "karte": "a1-0339",
+      "stufe": "A1",
+      "de": "Ich brauche eine ___ Jacke.",
+      "luecke": "warme",
+      "optionen": [
+        "warme",
+        "warmen",
+        "warmer",
+        "warmes"
+      ],
+      "el": "Χρειάζομαι ένα ζεστό μπουφάν.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0063",
+      "karte": "a1-0339",
+      "stufe": "A1",
+      "de": "Bei ___ Wetter schwimmen wir gern.",
+      "luecke": "warmem",
+      "optionen": [
+        "warmem",
+        "warme",
+        "warmen",
+        "warmer"
+      ],
+      "el": "Όταν ο καιρός είναι ζεστός, μας αρέσει να κολυμπάμε.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0064",
+      "karte": "a1-0339",
+      "stufe": "A1",
+      "de": "Ich liebe die ___ Tage im Sommer.",
+      "luecke": "warmen",
+      "optionen": [
+        "warmen",
+        "warme",
+        "warmer",
+        "warmes"
+      ],
+      "el": "Αγαπώ τις ζεστές μέρες του καλοκαιριού.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0065",
+      "karte": "a1-0350",
+      "stufe": "A1",
+      "de": "Ich trinke gern ___ Wasser.",
+      "luecke": "kaltes",
+      "optionen": [
+        "kaltes",
+        "kalte",
+        "kalten",
+        "kalter"
+      ],
+      "el": "Μου αρέσει να πίνω κρύο νερό.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0066",
+      "karte": "a1-0350",
+      "stufe": "A1",
+      "de": "Ich sitze in der ___ Küche.",
+      "luecke": "kalten",
+      "optionen": [
+        "kalten",
+        "kalte",
+        "kalter",
+        "kaltes"
+      ],
+      "el": "Κάθομαι στην κρύα κουζίνα.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0067",
+      "karte": "a1-0350",
+      "stufe": "A1",
+      "de": "Mein ___ Kaffee schmeckt nicht.",
+      "luecke": "kalter",
+      "optionen": [
+        "kalter",
+        "kalte",
+        "kalten",
+        "kaltes"
+      ],
+      "el": "Ο κρύος καφές μου δεν είναι νόστιμος.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0068",
+      "karte": "a1-0350",
+      "stufe": "A1",
+      "de": "Die ___ Milch steht im Kühlschrank.",
+      "luecke": "kalte",
+      "optionen": [
+        "kalte",
+        "kalten",
+        "kalter",
+        "kaltes"
+      ],
+      "el": "Το κρύο γάλα είναι στο ψυγείο.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0069",
+      "karte": "a1-0359",
+      "stufe": "A1",
+      "de": "Er kauft einen ___ Mantel.",
+      "luecke": "teuren",
+      "optionen": [
+        "teuren",
+        "teure",
+        "teurer",
+        "teures"
+      ],
+      "el": "Αγοράζει ένα ακριβό παλτό.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0070",
+      "karte": "a1-0359",
+      "stufe": "A1",
+      "de": "Das ___ Auto gehört meinem Chef.",
+      "luecke": "teure",
+      "optionen": [
+        "teure",
+        "teuren",
+        "teurer",
+        "teures"
+      ],
+      "el": "Το ακριβό αυτοκίνητο ανήκει στον προϊστάμενό μου.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0071",
+      "karte": "a1-0359",
+      "stufe": "A1",
+      "de": "___ Wein ist nicht immer gut.",
+      "luecke": "teurer",
+      "optionen": [
+        "teure",
+        "teuren",
+        "teurer",
+        "teures"
+      ],
+      "el": "Το ακριβό κρασί δεν είναι πάντα καλό.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0072",
+      "karte": "a1-0359",
+      "stufe": "A1",
+      "de": "In diesem ___ Restaurant essen wir selten.",
+      "luecke": "teuren",
+      "optionen": [
+        "teuren",
+        "teure",
+        "teurer",
+        "teures"
+      ],
+      "el": "Σε αυτό το ακριβό εστιατόριο τρώμε σπάνια.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0073",
+      "karte": "a1-0367",
+      "stufe": "A1",
+      "de": "Ich nehme die ___ Tasche.",
+      "luecke": "billige",
+      "optionen": [
+        "billige",
+        "billigen",
+        "billiger",
+        "billiges"
+      ],
+      "el": "Παίρνω τη φθηνή τσάντα.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0074",
+      "karte": "a1-0367",
+      "stufe": "A1",
+      "de": "Das ist kein ___ Hotel.",
+      "luecke": "billiges",
+      "optionen": [
+        "billiges",
+        "billige",
+        "billigen",
+        "billiger"
+      ],
+      "el": "Αυτό δεν είναι φθηνό ξενοδοχείο.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0075",
+      "karte": "a1-0367",
+      "stufe": "A1",
+      "de": "Sie kauft gern in ___ Läden ein.",
+      "luecke": "billigen",
+      "optionen": [
+        "billigen",
+        "billige",
+        "billiger",
+        "billiges"
+      ],
+      "el": "Της αρέσει να ψωνίζει σε φθηνά μαγαζιά.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0076",
+      "karte": "a1-0367",
+      "stufe": "A1",
+      "de": "Sein ___ Fernseher ist kaputt.",
+      "luecke": "billiger",
+      "optionen": [
+        "billiger",
+        "billige",
+        "billigen",
+        "billiges"
+      ],
+      "el": "Η φθηνή τηλεόρασή του είναι χαλασμένη.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0077",
+      "karte": "a1-0375",
+      "stufe": "A1",
+      "de": "Ich mag den ___ Lehrer.",
+      "luecke": "neuen",
+      "optionen": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neues"
+      ],
+      "el": "Μου αρέσει ο νέος δάσκαλος.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0078",
+      "karte": "a1-0375",
+      "stufe": "A1",
+      "de": "Meine ___ Wohnung ist schön.",
+      "luecke": "neue",
+      "optionen": [
+        "neue",
+        "neuen",
+        "neuer",
+        "neues"
+      ],
+      "el": "Το καινούργιο διαμέρισμά μου είναι ωραίο.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0079",
+      "karte": "a1-0375",
+      "stufe": "A1",
+      "de": "Ich brauche ___ Schuhe.",
+      "luecke": "neue",
+      "optionen": [
+        "neue",
+        "neuen",
+        "neuer",
+        "neues"
+      ],
+      "el": "Χρειάζομαι καινούργια παπούτσια.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0080",
+      "karte": "a1-0375",
+      "stufe": "A1",
+      "de": "Ich spiele mit dem ___ Handy.",
+      "luecke": "neuen",
+      "optionen": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neues"
+      ],
+      "el": "Παίζω με το καινούργιο κινητό.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0081",
+      "karte": "a1-0382",
+      "stufe": "A1",
+      "de": "Wir wohnen im ___ Haus.",
+      "luecke": "alten",
+      "optionen": [
+        "alten",
+        "alte",
+        "alter",
+        "altes"
+      ],
+      "el": "Μένουμε στο παλιό σπίτι.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0082",
+      "karte": "a1-0382",
+      "stufe": "A1",
+      "de": "Er hat einen ___ Hund.",
+      "luecke": "alten",
+      "optionen": [
+        "alten",
+        "alte",
+        "alter",
+        "altes"
+      ],
+      "el": "Έχει έναν γέρικο σκύλο.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0083",
+      "karte": "a1-0382",
+      "stufe": "A1",
+      "de": "Viele ___ Menschen wohnen hier.",
+      "luecke": "alte",
+      "optionen": [
+        "alte",
+        "alten",
+        "alter",
+        "altes"
+      ],
+      "el": "Πολλοί ηλικιωμένοι άνθρωποι μένουν εδώ.",
+      "etikett": "Ονομαστική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0084",
+      "karte": "a1-0382",
+      "stufe": "A1",
+      "de": "Die ___ Brücke ist sehr schön.",
+      "luecke": "alte",
+      "optionen": [
+        "alte",
+        "alten",
+        "alter",
+        "altes"
+      ],
+      "el": "Η παλιά γέφυρα είναι πολύ όμορφη.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0085",
+      "karte": "a1-0424",
+      "stufe": "A1",
+      "de": "Wir essen heute ___ Brot.",
+      "luecke": "leckeres",
+      "optionen": [
+        "leckeres",
+        "leckere",
+        "leckeren",
+        "leckerer"
+      ],
+      "el": "Σήμερα τρώμε νόστιμο ψωμί.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0086",
+      "karte": "a1-0424",
+      "stufe": "A1",
+      "de": "Der ___ Kuchen ist von Oma.",
+      "luecke": "leckere",
+      "optionen": [
+        "leckere",
+        "leckeren",
+        "leckerer",
+        "leckeres"
+      ],
+      "el": "Το νόστιμο κέικ είναι της γιαγιάς.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0087",
+      "karte": "a1-0424",
+      "stufe": "A1",
+      "de": "Sie kommt mit einer ___ Torte.",
+      "luecke": "leckeren",
+      "optionen": [
+        "leckeren",
+        "leckere",
+        "leckerer",
+        "leckeres"
+      ],
+      "el": "Έρχεται με μια νόστιμη τούρτα.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0088",
+      "karte": "a1-0424",
+      "stufe": "A1",
+      "de": "Ich mag die ___ Kekse.",
+      "luecke": "leckeren",
+      "optionen": [
+        "leckeren",
+        "leckere",
+        "leckerer",
+        "leckeres"
+      ],
+      "el": "Μου αρέσουν τα νόστιμα μπισκότα.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0089",
+      "karte": "a1-0450",
+      "stufe": "A1",
+      "de": "Mein ___ Koffer ist im Auto.",
+      "luecke": "schwerer",
+      "optionen": [
+        "schwerer",
+        "schwere",
+        "schweren",
+        "schweres"
+      ],
+      "el": "Η βαριά βαλίτσα μου είναι στο αυτοκίνητο.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0090",
+      "karte": "a1-0450",
+      "stufe": "A1",
+      "de": "Er trägt die ___ Tasche.",
+      "luecke": "schwere",
+      "optionen": [
+        "schwere",
+        "schweren",
+        "schwerer",
+        "schweres"
+      ],
+      "el": "Κουβαλάει τη βαριά τσάντα.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0091",
+      "karte": "a1-0450",
+      "stufe": "A1",
+      "de": "___ Arbeit macht mich müde.",
+      "luecke": "schwere",
+      "optionen": [
+        "schwere",
+        "schweren",
+        "schwerer",
+        "schweres"
+      ],
+      "el": "Η βαριά δουλειά με κουράζει.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0092",
+      "karte": "a1-0450",
+      "stufe": "A1",
+      "de": "Ich helfe ihr mit dem ___ Paket.",
+      "luecke": "schweren",
+      "optionen": [
+        "schweren",
+        "schwere",
+        "schwerer",
+        "schweres"
+      ],
+      "el": "Τη βοηθάω με το βαρύ δέμα.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0093",
+      "karte": "a1-0461",
+      "stufe": "A1",
+      "de": "Ich höre gern ___ Musik.",
+      "luecke": "ruhige",
+      "optionen": [
+        "ruhige",
+        "ruhigen",
+        "ruhiger",
+        "ruhiges"
+      ],
+      "el": "Μου αρέσει να ακούω ήσυχη μουσική.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0094",
+      "karte": "a1-0461",
+      "stufe": "A1",
+      "de": "Die ___ Straße ist schön.",
+      "luecke": "ruhige",
+      "optionen": [
+        "ruhige",
+        "ruhigen",
+        "ruhiger",
+        "ruhiges"
+      ],
+      "el": "Ο ήσυχος δρόμος είναι ωραίος.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0095",
+      "karte": "a1-0461",
+      "stufe": "A1",
+      "de": "Ich wohne in einem ___ Stadtteil.",
+      "luecke": "ruhigen",
+      "optionen": [
+        "ruhigen",
+        "ruhige",
+        "ruhiger",
+        "ruhiges"
+      ],
+      "el": "Μένω σε μια ήσυχη συνοικία.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0096",
+      "karte": "a1-0461",
+      "stufe": "A1",
+      "de": "Ich möchte ein ___ Zimmer.",
+      "luecke": "ruhiges",
+      "optionen": [
+        "ruhiges",
+        "ruhige",
+        "ruhigen",
+        "ruhiger"
+      ],
+      "el": "Θα ήθελα ένα ήσυχο δωμάτιο.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0097",
+      "karte": "a1-0462",
+      "stufe": "A1",
+      "de": "Das ___ Glas steht auf dem Tisch.",
+      "luecke": "volle",
+      "optionen": [
+        "volle",
+        "vollen",
+        "voller",
+        "volles"
+      ],
+      "el": "Το γεμάτο ποτήρι είναι πάνω στο τραπέζι.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0098",
+      "karte": "a1-0462",
+      "stufe": "A1",
+      "de": "Er hat einen ___ Rucksack.",
+      "luecke": "vollen",
+      "optionen": [
+        "vollen",
+        "volle",
+        "voller",
+        "volles"
+      ],
+      "el": "Έχει ένα γεμάτο σακίδιο.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0099",
+      "karte": "a1-0462",
+      "stufe": "A1",
+      "de": "Sie kommt mit ___ Taschen nach Hause.",
+      "luecke": "vollen",
+      "optionen": [
+        "vollen",
+        "volle",
+        "voller",
+        "volles"
+      ],
+      "el": "Έρχεται σπίτι με γεμάτες τσάντες.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0100",
+      "karte": "a1-0462",
+      "stufe": "A1",
+      "de": "Ich sitze in der ___ Bahn.",
+      "luecke": "vollen",
+      "optionen": [
+        "vollen",
+        "volle",
+        "voller",
+        "volles"
+      ],
+      "el": "Κάθομαι στο γεμάτο τρένο.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0101",
+      "karte": "a1-0474",
+      "stufe": "A1",
+      "de": "Ein ___ Glas steht auf dem Tisch.",
+      "luecke": "leeres",
+      "optionen": [
+        "leeres",
+        "leere",
+        "leeren",
+        "leerer"
+      ],
+      "el": "Ένα άδειο ποτήρι είναι πάνω στο τραπέζι.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0102",
+      "karte": "a1-0474",
+      "stufe": "A1",
+      "de": "Ich werfe die ___ Flasche weg.",
+      "luecke": "leere",
+      "optionen": [
+        "leere",
+        "leeren",
+        "leerer",
+        "leeres"
+      ],
+      "el": "Πετάω το άδειο μπουκάλι.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0103",
+      "karte": "a1-0474",
+      "stufe": "A1",
+      "de": "Mit ___ Magen kann ich nicht lernen.",
+      "luecke": "leerem",
+      "optionen": [
+        "leerem",
+        "leere",
+        "leeren",
+        "leerer"
+      ],
+      "el": "Με άδειο στομάχι δεν μπορώ να διαβάσω.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0104",
+      "karte": "a1-0474",
+      "stufe": "A1",
+      "de": "Er sitzt im ___ Zimmer.",
+      "luecke": "leeren",
+      "optionen": [
+        "leeren",
+        "leere",
+        "leerer",
+        "leeres"
+      ],
+      "el": "Κάθεται στο άδειο δωμάτιο.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0105",
+      "karte": "a1-0498",
+      "stufe": "A1",
+      "de": "Ich trinke gern ___ Tee.",
+      "luecke": "süßen",
+      "optionen": [
+        "süßen",
+        "süße",
+        "süßer",
+        "süßes"
+      ],
+      "el": "Μου αρέσει να πίνω γλυκό τσάι.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0106",
+      "karte": "a1-0498",
+      "stufe": "A1",
+      "de": "Die ___ Torte ist für dich.",
+      "luecke": "süße",
+      "optionen": [
+        "süße",
+        "süßen",
+        "süßer",
+        "süßes"
+      ],
+      "el": "Η γλυκιά τούρτα είναι για σένα.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0107",
+      "karte": "a1-0498",
+      "stufe": "A1",
+      "de": "Sie spielt mit ihrer ___ Katze.",
+      "luecke": "süßen",
+      "optionen": [
+        "süßen",
+        "süße",
+        "süßer",
+        "süßes"
+      ],
+      "el": "Παίζει με τη γλυκιά γάτα της.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0108",
+      "karte": "a1-0498",
+      "stufe": "A1",
+      "de": "Die ___ Kekse sind vom Bäcker.",
+      "luecke": "süßen",
+      "optionen": [
+        "süßen",
+        "süße",
+        "süßer",
+        "süßes"
+      ],
+      "el": "Τα γλυκά μπισκότα είναι από τον φούρνο.",
+      "etikett": "Ονομαστική · πληθυντικός",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0109",
+      "karte": "a1-0502",
+      "stufe": "A1",
+      "de": "Ich lese das ___ Buch.",
+      "luecke": "interessante",
+      "optionen": [
+        "interessante",
+        "interessanten",
+        "interessanter",
+        "interessantes"
+      ],
+      "el": "Διαβάζω το ενδιαφέρον βιβλίο.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0110",
+      "karte": "a1-0502",
+      "stufe": "A1",
+      "de": "Das ist ein ___ Film.",
+      "luecke": "interessanter",
+      "optionen": [
+        "interessanter",
+        "interessante",
+        "interessanten",
+        "interessantes"
+      ],
+      "el": "Αυτή είναι μια ενδιαφέρουσα ταινία.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0111",
+      "karte": "a1-0502",
+      "stufe": "A1",
+      "de": "Er erzählt uns ___ Geschichten.",
+      "luecke": "interessante",
+      "optionen": [
+        "interessante",
+        "interessanten",
+        "interessanter",
+        "interessantes"
+      ],
+      "el": "Μας λέει ενδιαφέρουσες ιστορίες.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0112",
+      "karte": "a1-0502",
+      "stufe": "A1",
+      "de": "Ich spreche mit der ___ Lehrerin.",
+      "luecke": "interessanten",
+      "optionen": [
+        "interessanten",
+        "interessante",
+        "interessanter",
+        "interessantes"
+      ],
+      "el": "Μιλάω με την ενδιαφέρουσα δασκάλα.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0113",
+      "karte": "a1-0505",
+      "stufe": "A1",
+      "de": "Sie kauft jeden Tag ___ Obst.",
+      "luecke": "frisches",
+      "optionen": [
+        "frisches",
+        "frische",
+        "frischen",
+        "frischer"
+      ],
+      "el": "Αγοράζει φρέσκα φρούτα κάθε μέρα.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0114",
+      "karte": "a1-0505",
+      "stufe": "A1",
+      "de": "Die ___ Luft tut gut.",
+      "luecke": "frische",
+      "optionen": [
+        "frische",
+        "frischen",
+        "frischer",
+        "frisches"
+      ],
+      "el": "Ο φρέσκος αέρας κάνει καλό.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0115",
+      "karte": "a1-0505",
+      "stufe": "A1",
+      "de": "Ich esse einen ___ Apfel.",
+      "luecke": "frischen",
+      "optionen": [
+        "frischen",
+        "frische",
+        "frischer",
+        "frisches"
+      ],
+      "el": "Τρώω ένα φρέσκο μήλο.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0116",
+      "karte": "a1-0505",
+      "stufe": "A1",
+      "de": "Ich mache den Salat mit ___ Tomaten.",
+      "luecke": "frischen",
+      "optionen": [
+        "frischen",
+        "frische",
+        "frischer",
+        "frisches"
+      ],
+      "el": "Φτιάχνω τη σαλάτα με φρέσκες ντομάτες.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0117",
+      "karte": "a1-0506",
+      "stufe": "A1",
+      "de": "Das ___ Zimmer gefällt mir.",
+      "luecke": "saubere",
+      "optionen": [
+        "saubere",
+        "sauberen",
+        "sauberer",
+        "sauberes"
+      ],
+      "el": "Μου αρέσει το καθαρό δωμάτιο.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0118",
+      "karte": "a1-0506",
+      "stufe": "A1",
+      "de": "Ich brauche eine ___ Tasse.",
+      "luecke": "saubere",
+      "optionen": [
+        "saubere",
+        "sauberen",
+        "sauberer",
+        "sauberes"
+      ],
+      "el": "Χρειάζομαι ένα καθαρό φλιτζάνι.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0119",
+      "karte": "a1-0506",
+      "stufe": "A1",
+      "de": "Wir brauchen ___ Wasser.",
+      "luecke": "sauberes",
+      "optionen": [
+        "sauberes",
+        "saubere",
+        "sauberen",
+        "sauberer"
+      ],
+      "el": "Χρειαζόμαστε καθαρό νερό.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0120",
+      "karte": "a1-0506",
+      "stufe": "A1",
+      "de": "Der Hund liegt auf dem ___ Boden.",
+      "luecke": "sauberen",
+      "optionen": [
+        "sauberen",
+        "saubere",
+        "sauberer",
+        "sauberes"
+      ],
+      "el": "Ο σκύλος είναι ξαπλωμένος στο καθαρό πάτωμα.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0121",
+      "karte": "a2-0072",
+      "stufe": "A2",
+      "de": "Die ___ Uhr hängt an der Wand.",
+      "luecke": "kaputte",
+      "optionen": [
+        "kaputte",
+        "kaputten",
+        "kaputter",
+        "kaputtes"
+      ],
+      "el": "Το χαλασμένο ρολόι κρέμεται στον τοίχο.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0122",
+      "karte": "a2-0072",
+      "stufe": "A2",
+      "de": "Er repariert seinen ___ Computer.",
+      "luecke": "kaputten",
+      "optionen": [
+        "kaputte",
+        "kaputten",
+        "kaputter",
+        "kaputtes"
+      ],
+      "el": "Επισκευάζει τον χαλασμένο υπολογιστή του.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0123",
+      "karte": "a2-0072",
+      "stufe": "A2",
+      "de": "Im Keller stehen viele ___ Stühle.",
+      "luecke": "kaputte",
+      "optionen": [
+        "kaputten",
+        "kaputter",
+        "kaputtes",
+        "kaputte"
+      ],
+      "el": "Στο υπόγειο υπάρχουν πολλές χαλασμένες καρέκλες.",
+      "etikett": "Ονομαστική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0124",
+      "karte": "a2-0072",
+      "stufe": "A2",
+      "de": "Im ___ Auto sitzt niemand.",
+      "luecke": "kaputten",
+      "optionen": [
+        "kaputte",
+        "kaputten",
+        "kaputter",
+        "kaputtes"
+      ],
+      "el": "Στο χαλασμένο αυτοκίνητο δεν κάθεται κανείς.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0125",
+      "karte": "a2-0082",
+      "stufe": "A2",
+      "de": "Ist hier ein ___ Platz?",
+      "luecke": "freier",
+      "optionen": [
+        "freie",
+        "freier",
+        "freien",
+        "freies"
+      ],
+      "el": "Υπάρχει εδώ μια ελεύθερη θέση;",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0126",
+      "karte": "a2-0082",
+      "stufe": "A2",
+      "de": "Ich mag die ___ Zeit am Wochenende.",
+      "luecke": "freie",
+      "optionen": [
+        "freie",
+        "freien",
+        "freier",
+        "freies"
+      ],
+      "el": "Μου αρέσει ο ελεύθερος χρόνος το Σαββατοκύριακο.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0127",
+      "karte": "a2-0082",
+      "stufe": "A2",
+      "de": "Wir haben noch drei ___ Plätze.",
+      "luecke": "freie",
+      "optionen": [
+        "freie",
+        "freien",
+        "freier",
+        "freies"
+      ],
+      "el": "Έχουμε ακόμα τρεις ελεύθερες θέσεις.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0128",
+      "karte": "a2-0082",
+      "stufe": "A2",
+      "de": "Am ___ Tag gehe ich schwimmen.",
+      "luecke": "freien",
+      "optionen": [
+        "freien",
+        "freier",
+        "freie",
+        "freies"
+      ],
+      "el": "Την ελεύθερη μέρα πηγαίνω για κολύμπι.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0129",
+      "karte": "a2-0086",
+      "stufe": "A2",
+      "de": "Der ___ Vater tanzt mit dem Baby.",
+      "luecke": "glückliche",
+      "optionen": [
+        "glückliche",
+        "glücklichen",
+        "glücklicher",
+        "glückliches"
+      ],
+      "el": "Ο ευτυχισμένος πατέρας χορεύει με το μωρό.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0130",
+      "karte": "a2-0086",
+      "stufe": "A2",
+      "de": "Sie wohnt mit ihrer ___ Familie in Berlin.",
+      "luecke": "glücklichen",
+      "optionen": [
+        "glückliche",
+        "glücklichen",
+        "glücklicher",
+        "glückliches"
+      ],
+      "el": "Μένει με την ευτυχισμένη οικογένειά της στο Βερολίνο.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0131",
+      "karte": "a2-0086",
+      "stufe": "A2",
+      "de": "Auf dem Foto sehe ich ___ Kinder.",
+      "luecke": "glückliche",
+      "optionen": [
+        "glückliche",
+        "glücklichen",
+        "glücklicher",
+        "glückliches"
+      ],
+      "el": "Στη φωτογραφία βλέπω ευτυχισμένα παιδιά.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0132",
+      "karte": "a2-0086",
+      "stufe": "A2",
+      "de": "Das Lachen des ___ Kindes ist schön.",
+      "luecke": "glücklichen",
+      "optionen": [
+        "glückliche",
+        "glücklichen",
+        "glücklicher",
+        "glückliches"
+      ],
+      "el": "Το γέλιο του ευτυχισμένου παιδιού είναι όμορφο.",
+      "etikett": "Γενική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0133",
+      "karte": "a2-0106",
+      "stufe": "A2",
+      "de": "Ich trage heute die ___ Hose.",
+      "luecke": "enge",
+      "optionen": [
+        "enge",
+        "engen",
+        "enger",
+        "enges"
+      ],
+      "el": "Σήμερα φοράω το στενό παντελόνι.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0134",
+      "karte": "a2-0106",
+      "stufe": "A2",
+      "de": "Das ist ein ___ Hemd.",
+      "luecke": "enges",
+      "optionen": [
+        "enge",
+        "enges",
+        "engen",
+        "enger"
+      ],
+      "el": "Αυτό είναι ένα στενό πουκάμισο.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0135",
+      "karte": "a2-0106",
+      "stufe": "A2",
+      "de": "Wir wohnen zu viert auf ___ Raum.",
+      "luecke": "engem",
+      "optionen": [
+        "engem",
+        "enge",
+        "engen",
+        "enger"
+      ],
+      "el": "Μένουμε τέσσερα άτομα σε στενό χώρο.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0136",
+      "karte": "a2-0106",
+      "stufe": "A2",
+      "de": "Im ___ Aufzug ist es heiß.",
+      "luecke": "engen",
+      "optionen": [
+        "enge",
+        "engen",
+        "enger",
+        "enges"
+      ],
+      "el": "Στο στενό ασανσέρ κάνει ζέστη.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0137",
+      "karte": "a2-0119",
+      "stufe": "A2",
+      "de": "Der ___ Film dauert zwei Stunden.",
+      "luecke": "langweilige",
+      "optionen": [
+        "langweiligen",
+        "langweiliger",
+        "langweiliges",
+        "langweilige"
+      ],
+      "el": "Η βαρετή ταινία διαρκεί δύο ώρες.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0138",
+      "karte": "a2-0119",
+      "stufe": "A2",
+      "de": "Gestern habe ich ein ___ Buch gelesen.",
+      "luecke": "langweiliges",
+      "optionen": [
+        "langweilige",
+        "langweiligen",
+        "langweiliger",
+        "langweiliges"
+      ],
+      "el": "Χθες διάβασα ένα βαρετό βιβλίο.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0139",
+      "karte": "a2-0119",
+      "stufe": "A2",
+      "de": "Mit ___ Leuten spreche ich nicht gern.",
+      "luecke": "langweiligen",
+      "optionen": [
+        "langweilige",
+        "langweiligen",
+        "langweiliger",
+        "langweiliges"
+      ],
+      "el": "Δεν μου αρέσει να μιλάω με βαρετούς ανθρώπους.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0140",
+      "karte": "a2-0119",
+      "stufe": "A2",
+      "de": "In einer ___ Stunde schlafe ich ein.",
+      "luecke": "langweiligen",
+      "optionen": [
+        "langweiligen",
+        "langweiliger",
+        "langweiliges",
+        "langweilige"
+      ],
+      "el": "Σε ένα βαρετό μάθημα με παίρνει ο ύπνος.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0141",
+      "karte": "a2-0150",
+      "stufe": "A2",
+      "de": "Nach dem ___ Tag bin ich müde.",
+      "luecke": "langen",
+      "optionen": [
+        "langen",
+        "langer",
+        "lange",
+        "langes"
+      ],
+      "el": "Μετά τη μεγάλη μέρα είμαι κουρασμένη.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0142",
+      "karte": "a2-0150",
+      "stufe": "A2",
+      "de": "Sie trägt ein ___ Kleid.",
+      "luecke": "langes",
+      "optionen": [
+        "langen",
+        "langer",
+        "lange",
+        "langes"
+      ],
+      "el": "Φοράει ένα μακρύ φόρεμα.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0143",
+      "karte": "a2-0150",
+      "stufe": "A2",
+      "de": "Nach ___ Zeit sehe ich meine Familie wieder.",
+      "luecke": "langer",
+      "optionen": [
+        "langer",
+        "lange",
+        "langen",
+        "langem"
+      ],
+      "el": "Μετά από πολύ καιρό ξαναβλέπω την οικογένειά μου.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0144",
+      "karte": "a2-0150",
+      "stufe": "A2",
+      "de": "Das war eine ___ Reise.",
+      "luecke": "lange",
+      "optionen": [
+        "lange",
+        "langen",
+        "langer",
+        "langes"
+      ],
+      "el": "Ήταν ένα μακρύ ταξίδι.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0145",
+      "karte": "a2-0213",
+      "stufe": "A2",
+      "de": "Das Baby schläft auf der ___ Decke.",
+      "luecke": "weichen",
+      "optionen": [
+        "weichen",
+        "weicher",
+        "weiche",
+        "weiches"
+      ],
+      "el": "Το μωρό κοιμάται πάνω στη μαλακή κουβέρτα.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0146",
+      "karte": "a2-0213",
+      "stufe": "A2",
+      "de": "Dein ___ Schal ist schön.",
+      "luecke": "weicher",
+      "optionen": [
+        "weiche",
+        "weicher",
+        "weichen",
+        "weiches"
+      ],
+      "el": "Το μαλακό κασκόλ σου είναι ωραίο.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0147",
+      "karte": "a2-0213",
+      "stufe": "A2",
+      "de": "Ich esse gern ___ Brot.",
+      "luecke": "weiches",
+      "optionen": [
+        "weichen",
+        "weicher",
+        "weiches",
+        "weiche"
+      ],
+      "el": "Μου αρέσει να τρώω μαλακό ψωμί.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0148",
+      "karte": "a2-0213",
+      "stufe": "A2",
+      "de": "___ Käse schmeckt mir gut.",
+      "luecke": "weicher",
+      "optionen": [
+        "weicher",
+        "weiche",
+        "weichen",
+        "weiches"
+      ],
+      "el": "Μου αρέσει το μαλακό τυρί.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0149",
+      "karte": "a2-0234",
+      "stufe": "A2",
+      "de": "Das ___ Brot schmeckt nicht.",
+      "luecke": "harte",
+      "optionen": [
+        "harte",
+        "harten",
+        "harter",
+        "hartes"
+      ],
+      "el": "Το σκληρό ψωμί δεν είναι νόστιμο.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0150",
+      "karte": "a2-0234",
+      "stufe": "A2",
+      "de": "Ich hatte einen ___ Tag.",
+      "luecke": "harten",
+      "optionen": [
+        "harten",
+        "harter",
+        "harte",
+        "hartes"
+      ],
+      "el": "Είχα μια σκληρή μέρα.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0151",
+      "karte": "a2-0234",
+      "stufe": "A2",
+      "de": "Wir arbeiten mit ___ Holz.",
+      "luecke": "hartem",
+      "optionen": [
+        "harte",
+        "hartem",
+        "harten",
+        "harter"
+      ],
+      "el": "Δουλεύουμε με σκληρό ξύλο.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0152",
+      "karte": "a2-0234",
+      "stufe": "A2",
+      "de": "Auf einer ___ Matratze schlafe ich schlecht.",
+      "luecke": "harten",
+      "optionen": [
+        "harte",
+        "harten",
+        "harter",
+        "hartes"
+      ],
+      "el": "Σε ένα σκληρό στρώμα κοιμάμαι άσχημα.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0153",
+      "karte": "a2-0324",
+      "stufe": "A2",
+      "de": "Das ___ Wetter bleibt bis Montag.",
+      "luecke": "wunderbare",
+      "optionen": [
+        "wunderbare",
+        "wunderbaren",
+        "wunderbarer",
+        "wunderbares"
+      ],
+      "el": "Ο υπέροχος καιρός μένει μέχρι τη Δευτέρα.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0154",
+      "karte": "a2-0324",
+      "stufe": "A2",
+      "de": "Wir sitzen in einem ___ Garten.",
+      "luecke": "wunderbaren",
+      "optionen": [
+        "wunderbaren",
+        "wunderbarer",
+        "wunderbare",
+        "wunderbares"
+      ],
+      "el": "Καθόμαστε σε έναν υπέροχο κήπο.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0155",
+      "karte": "a2-0324",
+      "stufe": "A2",
+      "de": "Ich höre gern ___ Musik.",
+      "luecke": "wunderbare",
+      "optionen": [
+        "wunderbare",
+        "wunderbaren",
+        "wunderbarer",
+        "wunderbares"
+      ],
+      "el": "Μου αρέσει να ακούω υπέροχη μουσική.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0156",
+      "karte": "a2-0324",
+      "stufe": "A2",
+      "de": "Ich mag den Duft des ___ Kaffees.",
+      "luecke": "wunderbaren",
+      "optionen": [
+        "wunderbare",
+        "wunderbaren",
+        "wunderbarer",
+        "wunderbares"
+      ],
+      "el": "Μου αρέσει η μυρωδιά του υπέροχου καφέ.",
+      "etikett": "Γενική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0157",
+      "karte": "a2-0335",
+      "stufe": "A2",
+      "de": "Ich kaufe das ___ Wörterbuch.",
+      "luecke": "nützliche",
+      "optionen": [
+        "nützlichen",
+        "nützlicher",
+        "nützliches",
+        "nützliche"
+      ],
+      "el": "Αγοράζω το χρήσιμο λεξικό.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0158",
+      "karte": "a2-0335",
+      "stufe": "A2",
+      "de": "Hast du eine ___ App?",
+      "luecke": "nützliche",
+      "optionen": [
+        "nützliche",
+        "nützlichen",
+        "nützlicher",
+        "nützliches"
+      ],
+      "el": "Έχεις μια χρήσιμη εφαρμογή;",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0159",
+      "karte": "a2-0335",
+      "stufe": "A2",
+      "de": "Mit ___ Tipps lernst du schneller.",
+      "luecke": "nützlichen",
+      "optionen": [
+        "nützliche",
+        "nützlichen",
+        "nützlicher",
+        "nützliches"
+      ],
+      "el": "Με χρήσιμες συμβουλές μαθαίνεις πιο γρήγορα.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0160",
+      "karte": "a2-0335",
+      "stufe": "A2",
+      "de": "Das ist ein ___ Tipp.",
+      "luecke": "nützlicher",
+      "optionen": [
+        "nützliche",
+        "nützlicher",
+        "nützlichen",
+        "nützliches"
+      ],
+      "el": "Αυτή είναι μια χρήσιμη συμβουλή.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0161",
+      "karte": "a2-0352",
+      "stufe": "A2",
+      "de": "Ich wasche den ___ Pullover.",
+      "luecke": "schmutzigen",
+      "optionen": [
+        "schmutzigen",
+        "schmutziger",
+        "schmutzige",
+        "schmutziges"
+      ],
+      "el": "Πλένω το βρόμικο πουλόβερ.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0162",
+      "karte": "a2-0352",
+      "stufe": "A2",
+      "de": "Meine ___ Hose liegt auf dem Boden.",
+      "luecke": "schmutzige",
+      "optionen": [
+        "schmutzige",
+        "schmutzigen",
+        "schmutziger",
+        "schmutziges"
+      ],
+      "el": "Το βρόμικο παντελόνι μου είναι στο πάτωμα.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0163",
+      "karte": "a2-0352",
+      "stufe": "A2",
+      "de": "Auf der Straße liegt ___ Schnee.",
+      "luecke": "schmutziger",
+      "optionen": [
+        "schmutziger",
+        "schmutzige",
+        "schmutzigen",
+        "schmutziges"
+      ],
+      "el": "Στον δρόμο υπάρχει βρόμικο χιόνι.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0164",
+      "karte": "a2-0352",
+      "stufe": "A2",
+      "de": "Ich trinke nicht aus dem ___ Glas.",
+      "luecke": "schmutzigen",
+      "optionen": [
+        "schmutzigen",
+        "schmutziger",
+        "schmutzige",
+        "schmutziges"
+      ],
+      "el": "Δεν πίνω από το βρόμικο ποτήρι.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0165",
+      "karte": "a2-0355",
+      "stufe": "A2",
+      "de": "Das ___ Tier lebt im Wald.",
+      "luecke": "wilde",
+      "optionen": [
+        "wilde",
+        "wilden",
+        "wilder",
+        "wildes"
+      ],
+      "el": "Το άγριο ζώο ζει στο δάσος.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0166",
+      "karte": "a2-0355",
+      "stufe": "A2",
+      "de": "Wir sehen einen ___ Wolf im Film.",
+      "luecke": "wilden",
+      "optionen": [
+        "wilden",
+        "wilder",
+        "wildes",
+        "wilde"
+      ],
+      "el": "Βλέπουμε έναν άγριο λύκο στην ταινία.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0167",
+      "karte": "a2-0355",
+      "stufe": "A2",
+      "de": "Wir sammeln ___ Beeren im Wald.",
+      "luecke": "wilde",
+      "optionen": [
+        "wilde",
+        "wilden",
+        "wilder",
+        "wildes"
+      ],
+      "el": "Μαζεύουμε άγρια μούρα στο δάσος.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0168",
+      "karte": "a2-0355",
+      "stufe": "A2",
+      "de": "Er wohnt in einer ___ Gegend.",
+      "luecke": "wilden",
+      "optionen": [
+        "wilde",
+        "wilden",
+        "wilder",
+        "wildes"
+      ],
+      "el": "Μένει σε μια άγρια περιοχή.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0169",
+      "karte": "a2-0360",
+      "stufe": "A2",
+      "de": "Die ___ Suppe schmeckt nicht gut.",
+      "luecke": "salzige",
+      "optionen": [
+        "salzige",
+        "salzigen",
+        "salziger",
+        "salziges"
+      ],
+      "el": "Η αλμυρή σούπα δεν είναι νόστιμη.",
+      "etikett": "Ονομαστική · θηλυκό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0170",
+      "karte": "a2-0360",
+      "stufe": "A2",
+      "de": "Ich möchte kein ___ Essen.",
+      "luecke": "salziges",
+      "optionen": [
+        "salzige",
+        "salzigen",
+        "salziger",
+        "salziges"
+      ],
+      "el": "Δεν θέλω αλμυρό φαγητό.",
+      "etikett": "Αιτιατική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0171",
+      "karte": "a2-0360",
+      "stufe": "A2",
+      "de": "Sie kocht Kartoffeln in ___ Wasser.",
+      "luecke": "salzigem",
+      "optionen": [
+        "salzige",
+        "salzigen",
+        "salziger",
+        "salzigem"
+      ],
+      "el": "Βράζει τις πατάτες σε αλμυρό νερό.",
+      "etikett": "Δοτική · ουδέτερο",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0172",
+      "karte": "a2-0360",
+      "stufe": "A2",
+      "de": "Ich mag den Geschmack des ___ Käses.",
+      "luecke": "salzigen",
+      "optionen": [
+        "salzige",
+        "salzigen",
+        "salziger",
+        "salziges"
+      ],
+      "el": "Μου αρέσει η γεύση του αλμυρού τυριού.",
+      "etikett": "Γενική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0173",
+      "karte": "a2-0363",
+      "stufe": "A2",
+      "de": "Ich nehme den ___ Sessel.",
+      "luecke": "bequemen",
+      "optionen": [
+        "bequemen",
+        "bequemer",
+        "bequemes",
+        "bequeme"
+      ],
+      "el": "Παίρνω την άνετη πολυθρόνα.",
+      "etikett": "Αιτιατική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0174",
+      "karte": "a2-0363",
+      "stufe": "A2",
+      "de": "Das ist ein ___ Sofa.",
+      "luecke": "bequemes",
+      "optionen": [
+        "bequeme",
+        "bequemen",
+        "bequemer",
+        "bequemes"
+      ],
+      "el": "Αυτός είναι ένας άνετος καναπές.",
+      "etikett": "Ονομαστική · ουδέτερο",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0175",
+      "karte": "a2-0363",
+      "stufe": "A2",
+      "de": "Zum Laufen brauche ich ___ Schuhe.",
+      "luecke": "bequeme",
+      "optionen": [
+        "bequemen",
+        "bequemer",
+        "bequemes",
+        "bequeme"
+      ],
+      "el": "Για το τρέξιμο χρειάζομαι άνετα παπούτσια.",
+      "etikett": "Αιτιατική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0176",
+      "karte": "a2-0363",
+      "stufe": "A2",
+      "de": "Wir sitzen auf einer ___ Bank.",
+      "luecke": "bequemen",
+      "optionen": [
+        "bequeme",
+        "bequemen",
+        "bequemer",
+        "bequemes"
+      ],
+      "el": "Καθόμαστε σε ένα άνετο παγκάκι.",
+      "etikett": "Δοτική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0177",
+      "karte": "a2-0380",
+      "stufe": "A2",
+      "de": "Der ___ Mantel hängt im Schrank.",
+      "luecke": "dicke",
+      "optionen": [
+        "dicke",
+        "dicken",
+        "dicker",
+        "dickes"
+      ],
+      "el": "Το χοντρό παλτό κρέμεται στη ντουλάπα.",
+      "etikett": "Ονομαστική · αρσενικό",
+      "deklination": "schwach"
+    },
+    {
+      "id": "j-0178",
+      "karte": "a2-0380",
+      "stufe": "A2",
+      "de": "Im Winter trage ich eine ___ Jacke.",
+      "luecke": "dicke",
+      "optionen": [
+        "dicke",
+        "dicken",
+        "dicker",
+        "dickes"
+      ],
+      "el": "Τον χειμώνα φοράω ένα χοντρό μπουφάν.",
+      "etikett": "Αιτιατική · θηλυκό",
+      "deklination": "gemischt"
+    },
+    {
+      "id": "j-0179",
+      "karte": "a2-0380",
+      "stufe": "A2",
+      "de": "Mit ___ Socken ist mir warm.",
+      "luecke": "dicken",
+      "optionen": [
+        "dicke",
+        "dicken",
+        "dicker",
+        "dickes"
+      ],
+      "el": "Με χοντρές κάλτσες ζεσταίνομαι.",
+      "etikett": "Δοτική · πληθυντικός",
+      "deklination": "stark"
+    },
+    {
+      "id": "j-0180",
+      "karte": "a2-0380",
+      "stufe": "A2",
+      "de": "Im ___ Nebel sehe ich nichts.",
+      "luecke": "dicken",
+      "optionen": [
+        "dicke",
+        "dicken",
+        "dicker",
+        "dickes"
+      ],
+      "el": "Στην πυκνή ομίχλη δεν βλέπω τίποτα.",
+      "etikett": "Δοτική · αρσενικό",
+      "deklination": "schwach"
+    }
+  ]
+}

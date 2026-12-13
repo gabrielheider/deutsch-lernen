@@ -1,4 +1,5 @@
-// Fälle: Lückensätze, Übersicht und Runde. Satzdaten werden nur mit textContent geschrieben.
+// Lückensatz-Übungen (Fälle, Adjektive): Übersicht und Runde. Satzdaten werden nur mit textContent geschrieben.
+// Beide Übungen nutzen dieselbe Ansicht; ein Beschreibungsobjekt legt Titel, Daten und Ansichtsnamen fest.
 import { app, commit, navigate, onLeave } from '../main.js';
 import { localDate, rate } from '../scheduler.js';
 import { touchDay } from '../store.js';
@@ -11,10 +12,35 @@ import { el, button, count, errorLine, ignoreEarlyTaps } from './dom.js';
 
 let cround = null;
 
-export function caseLoadError() {
-  const [first] = app.faelleFehler;
-  return first ? errorLine('Οι ασκήσεις για τις πτώσεις δεν φορτώθηκαν.', first.grund) : null;
+const CASES_EXERCISE = {
+  title: 'Πτώσεις',
+  loadErrorText: 'Οι ασκήσεις για τις πτώσεις δεν φορτώθηκαν.',
+  sentences: () => app.faelle,
+  errors: () => app.faelleFehler,
+  view: 'faelle',
+  roundView: 'faelleround',
+};
+
+const ADJECTIVES_EXERCISE = {
+  title: 'Επίθετα',
+  loadErrorText: 'Οι ασκήσεις για τα επίθετα δεν φορτώθηκαν.',
+  sentences: () => app.adjektive,
+  errors: () => app.adjektivFehler,
+  view: 'adjektive',
+  roundView: 'adjektivround',
+};
+
+function loadError(ex) {
+  const [first] = ex.errors();
+  return first ? errorLine(ex.loadErrorText, first.grund) : null;
 }
+
+// Erklärung der Deklination (Griechisch, die deutschen Begriffe in Klammern).
+const DECLENSION_TEXT = {
+  schwach: 'Ασθενής κλίση (schwach): μετά από der/die/das',
+  gemischt: 'Μικτή κλίση (gemischt): μετά από ein/kein/mein',
+  stark: 'Ισχυρή κλίση (stark): χωρίς άρθρο',
+};
 
 function shuffle(list) {
   const out = [...list];
@@ -30,10 +56,15 @@ function withLang(node, lang) {
   return node;
 }
 
-/** Startseite der Fälle. */
-export function renderCases(container) {
-  container.append(el('h1', null, 'Πτώσεις'));
-  const error = caseLoadError();
+export const renderCases = (container) => renderOverview(CASES_EXERCISE, container);
+export const renderCaseRound = (container) => renderRound(CASES_EXERCISE, container);
+export const renderAdjectives = (container) => renderOverview(ADJECTIVES_EXERCISE, container);
+export const renderAdjectiveRound = (container) => renderRound(ADJECTIVES_EXERCISE, container);
+
+/** Startseite einer Übung. */
+function renderOverview(ex, container) {
+  container.append(el('h1', null, ex.title));
+  const error = loadError(ex);
   if (error) {
     container.append(
       error,
@@ -42,15 +73,16 @@ export function renderCases(container) {
     return;
   }
   const today = localDate(new Date());
-  const items = caseItems(app.faelle, app.state);
-  const { next, fresh, due, moreDue } = caseRoundCounts(app.faelle, app.state, today);
+  const sentences = ex.sentences();
+  const items = caseItems(sentences, app.state);
+  const { next, fresh, due, moreDue } = caseRoundCounts(sentences, app.state, today);
   const stats = el('div', 'stats verb-stats');
   stats.append(stat(next - fresh, 'για επανάληψη'), stat(fresh, fresh === 1 ? 'νέα' : 'νέες'));
   container.append(el('p', 'verb-next', `Επόμενος γύρος: ${count(next, 'άσκηση', 'ασκήσεις')}`), stats);
   if (moreDue) container.append(el('p', 'muted verb-due-total', `${due} συνολικά για επανάληψη`));
 
   const actions = el('div', 'actions');
-  const start = button('Ξεκίνα τον γύρο', 'primary big', () => navigate('faelleround'));
+  const start = button('Ξεκίνα τον γύρο', 'primary big', () => navigate(ex.roundView));
   if (items.length === 0) {
     start.disabled = true;
     actions.append(el('p', 'muted center', 'Δεν υπάρχουν προτάσεις για αυτό το επίπεδο.'));
@@ -65,19 +97,20 @@ export function renderCases(container) {
 // ---------------------------------------------------------------------------------------
 // Runde
 
-export function renderCaseRound(container) {
+function renderRound(ex, container) {
   const today = localDate(new Date());
-  const tasks = caseLoadError() ? [] : buildCaseRound(app.faelle, app.state, today);
+  const tasks = loadError(ex) ? [] : buildCaseRound(ex.sentences(), app.state, today);
   if (tasks.length === 0) {
     cround = null;
     container.append(
       el('p', 'placeholder', 'Σήμερα δεν έχεις προτάσεις για επανάληψη και δεν υπάρχουν άλλες νέες.'),
-      button('Πίσω', 'primary big', () => navigate('faelle')),
+      button('Πίσω', 'primary big', () => navigate(ex.view)),
     );
     return;
   }
   if (!commit(touchDay(app.state, today))) return; // another tab saved: home is shown
   cround = {
+    ex,
     container,
     tasks,
     index: 0,
@@ -141,8 +174,8 @@ function showSummary(r) {
       ['Δεν τις ήξερες', counts.nicht],
     ],
     actions: [
-      button('Άλλος ένας γύρος', 'secondary big', () => navigate('faelleround')),
-      button('Τέλος', 'primary big', () => navigate('faelle')),
+      button('Άλλος ένας γύρος', 'secondary big', () => navigate(r.ex.roundView)),
+      button('Τέλος', 'primary big', () => navigate(r.ex.view)),
     ],
   });
   cround = null;
@@ -160,7 +193,7 @@ function sentenceNode(satz, gapContent, filled) {
   return { line, gap };
 }
 
-// One column of buttons (articles or noun forms); one of them can be picked, and changed.
+// One column of buttons (articles, noun forms or adjective forms); one of them can be picked, and changed.
 function pickColumn(title, values, onChange) {
   const col = el('div', 'case-col');
   col.append(el('p', 'case-col-title', title));
@@ -206,33 +239,36 @@ function renderCaseTask(container, satz, done) {
   sentenceBox.append(open.line);
   body.append(sentenceBox, withLang(el('p', 'case-el', satz.el), 'el'));
 
-  const parts = optionParts(satz);
-  const solution = splitOption(satz.luecke);
+  // Options of one word (adjective forms): one column. Otherwise article and noun in two columns.
+  const single = satz.optionen.every((o) => !/\s/.test(o.trim()));
+  const parts = single ? null : optionParts(satz);
+  const solutions = single ? [satz.luecke] : Object.values(splitOption(satz.luecke));
   let checked = false;
   const check = button('Έλεγχος', 'primary', evaluate);
   check.disabled = true;
   const update = () => {
-    open.gap.textContent = [artikel.picked(), nomen.picked()].filter(Boolean).join(' ');
-    check.disabled = !(artikel.picked() && nomen.picked());
+    open.gap.textContent = columns.map((c) => c.picked()).filter(Boolean).join(' ');
+    check.disabled = !columns.every((c) => c.picked());
   };
-  const artikel = pickColumn('Άρθρο', shuffle(parts.artikel), update);
-  const nomen = pickColumn('Ουσιαστικό', shuffle(parts.nomen), update);
-  const grid = el('div', 'case-cols');
-  grid.append(artikel.col, nomen.col);
+  const columns = single
+    ? [pickColumn('Επίθετο', shuffle(satz.optionen), update)]
+    : [pickColumn('Άρθρο', shuffle(parts.artikel), update), pickColumn('Ουσιαστικό', shuffle(parts.nomen), update)];
+  const grid = el('div', single ? 'case-cols single' : 'case-cols');
+  grid.append(...columns.map((c) => c.col));
   answers.append(grid, check);
 
   function evaluate() {
-    if (checked || !artikel.picked() || !nomen.picked()) return;
+    if (checked || !columns.every((c) => c.picked())) return;
     checked = true;
-    const right = artikel.picked() === solution.artikel && nomen.picked() === solution.nomen;
-    artikel.resolve(solution.artikel);
-    nomen.resolve(solution.nomen);
+    const right = columns.every((c, i) => c.picked() === solutions[i]);
+    columns.forEach((c, i) => c.resolve(solutions[i]));
     sentenceBox.replaceChildren(withSpeaker(sentenceNode(satz, gapText(satz), true).line, fullSentence(satz)));
     // The case in Greek and, on its own line, in German (German text keeps its larger size).
     const label = el('div', 'case-label');
     label.append(withLang(el('p', 'muted', satz.etikett), 'el'));
     const german = germanCaseName(satz.etikett);
     if (german) label.append(withLang(el('p', 'muted case-label-de', german), 'de'));
+    if (DECLENSION_TEXT[satz.deklination]) label.append(withLang(el('p', 'muted', DECLENSION_TEXT[satz.deklination]), 'el'));
     const verdict = el('p', `feedback-title ${right ? 'good' : 'bad'}`, right ? 'Σωστό' : 'Λάθος');
     verdict.setAttribute('role', 'status');
     body.append(verdict, label);
