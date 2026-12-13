@@ -1,0 +1,904 @@
+{
+  "saetze": [
+    {
+      "id": "vp-0001",
+      "stufe": "A1",
+      "gruppe": "warten auf",
+      "de": "Ich warte ___ den Bus.",
+      "luecke": "auf",
+      "optionen": [
+        "für",
+        "auf",
+        "an",
+        "nach"
+      ],
+      "el": "Περιμένω το λεωφορείο.",
+      "etikett": "warten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0002",
+      "stufe": "A1",
+      "gruppe": "warten auf",
+      "de": "Wir warten ___ unsere Freunde.",
+      "luecke": "auf",
+      "optionen": [
+        "auf",
+        "für",
+        "zu",
+        "bei"
+      ],
+      "el": "Περιμένουμε τους φίλους μας.",
+      "etikett": "warten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0003",
+      "stufe": "A1",
+      "gruppe": "denken an",
+      "de": "Ich denke oft ___ meine Oma.",
+      "luecke": "an",
+      "optionen": [
+        "auf",
+        "an",
+        "mit",
+        "zu"
+      ],
+      "el": "Σκέφτομαι συχνά τη γιαγιά μου.",
+      "etikett": "denken an + Αιτιατική"
+    },
+    {
+      "id": "vp-0004",
+      "stufe": "A1",
+      "gruppe": "denken an",
+      "de": "Denkst du ___ den Geburtstag von Paul?",
+      "luecke": "an",
+      "optionen": [
+        "zu",
+        "bei",
+        "an",
+        "von"
+      ],
+      "el": "Θα θυμηθείς τα γενέθλια του Πάουλ;",
+      "etikett": "denken an + Αιτιατική"
+    },
+    {
+      "id": "vp-0005",
+      "stufe": "A1",
+      "gruppe": "sich freuen auf",
+      "de": "Die Kinder freuen sich ___ die Ferien.",
+      "luecke": "auf",
+      "optionen": [
+        "an",
+        "mit",
+        "auf",
+        "von"
+      ],
+      "el": "Τα παιδιά ανυπομονούν για τις διακοπές.",
+      "etikett": "sich freuen auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0006",
+      "stufe": "A1",
+      "gruppe": "sich freuen über",
+      "de": "Ich freue mich sehr ___ dein Geschenk.",
+      "luecke": "über",
+      "optionen": [
+        "an",
+        "über",
+        "mit",
+        "zu"
+      ],
+      "el": "Χαίρομαι πολύ για το δώρο σου.",
+      "etikett": "sich freuen über + Αιτιατική"
+    },
+    {
+      "id": "vp-0007",
+      "stufe": "A1",
+      "gruppe": "sich interessieren für",
+      "de": "Er interessiert sich ___ die Geschichte der Stadt.",
+      "luecke": "für",
+      "optionen": [
+        "an",
+        "auf",
+        "für",
+        "um"
+      ],
+      "el": "Ενδιαφέρεται για την ιστορία της πόλης.",
+      "etikett": "sich interessieren für + Αιτιατική"
+    },
+    {
+      "id": "vp-0008",
+      "stufe": "A1",
+      "gruppe": "sich interessieren für",
+      "de": "Interessierst du dich ___ die neue Musik?",
+      "luecke": "für",
+      "optionen": [
+        "über",
+        "zu",
+        "für",
+        "an"
+      ],
+      "el": "Ενδιαφέρεσαι για τη νέα μουσική;",
+      "etikett": "sich interessieren für + Αιτιατική"
+    },
+    {
+      "id": "vp-0009",
+      "stufe": "A1",
+      "gruppe": "sprechen mit",
+      "de": "Ich spreche gern ___ meiner Nachbarin.",
+      "luecke": "mit",
+      "optionen": [
+        "bei",
+        "nach",
+        "mit",
+        "an"
+      ],
+      "el": "Μου αρέσει να μιλάω με τη γειτόνισσά μου.",
+      "etikett": "sprechen mit + Δοτική"
+    },
+    {
+      "id": "vp-0010",
+      "stufe": "A1",
+      "gruppe": "sprechen über",
+      "de": "Wir sprechen oft ___ das Wetter.",
+      "luecke": "über",
+      "optionen": [
+        "bei",
+        "über",
+        "nach",
+        "an"
+      ],
+      "el": "Μιλάμε συχνά για τον καιρό.",
+      "etikett": "sprechen über + Αιτιατική"
+    },
+    {
+      "id": "vp-0011",
+      "stufe": "A1",
+      "gruppe": "träumen von",
+      "de": "Sie träumt ___ einem eigenen Haus.",
+      "luecke": "von",
+      "optionen": [
+        "für",
+        "nach",
+        "von",
+        "bei"
+      ],
+      "el": "Ονειρεύεται ένα δικό της σπίτι.",
+      "etikett": "träumen von + Δοτική"
+    },
+    {
+      "id": "vp-0012",
+      "stufe": "A1",
+      "gruppe": "träumen von",
+      "de": "Ich träume ___ einer Reise nach Italien.",
+      "luecke": "von",
+      "optionen": [
+        "von",
+        "für",
+        "zu",
+        "nach"
+      ],
+      "el": "Ονειρεύομαι ένα ταξίδι στην Ιταλία.",
+      "etikett": "träumen von + Δοτική"
+    },
+    {
+      "id": "vp-0013",
+      "stufe": "A1",
+      "gruppe": "Angst haben vor",
+      "de": "Hast du Angst ___ dem Hund?",
+      "luecke": "vor",
+      "optionen": [
+        "von",
+        "vor",
+        "für",
+        "nach"
+      ],
+      "el": "Φοβάσαι τον σκύλο;",
+      "etikett": "Angst haben vor + Δοτική"
+    },
+    {
+      "id": "vp-0014",
+      "stufe": "A1",
+      "gruppe": "Angst haben vor",
+      "de": "Mein Bruder hat Angst ___ dem Zahnarzt.",
+      "luecke": "vor",
+      "optionen": [
+        "für",
+        "vor",
+        "von",
+        "zu"
+      ],
+      "el": "Ο αδελφός μου φοβάται τον οδοντίατρο.",
+      "etikett": "Angst haben vor + Δοτική"
+    },
+    {
+      "id": "vp-0015",
+      "stufe": "A1",
+      "gruppe": "sich ärgern über",
+      "de": "Ich ärgere mich ___ den Lärm.",
+      "luecke": "über",
+      "optionen": [
+        "auf",
+        "an",
+        "über",
+        "um"
+      ],
+      "el": "Εκνευρίζομαι με τον θόρυβο.",
+      "etikett": "sich ärgern über + Αιτιατική"
+    },
+    {
+      "id": "vp-0016",
+      "stufe": "A1",
+      "gruppe": "sich ärgern über",
+      "de": "Er ärgert sich ___ die vielen Hausaufgaben.",
+      "luecke": "über",
+      "optionen": [
+        "über",
+        "zu",
+        "um",
+        "an"
+      ],
+      "el": "Θυμώνει με τις πολλές εργασίες.",
+      "etikett": "sich ärgern über + Αιτιατική"
+    },
+    {
+      "id": "vp-0017",
+      "stufe": "A1",
+      "gruppe": "teilnehmen an",
+      "de": "Nimmst du ___ diesem Kurs teil?",
+      "luecke": "an",
+      "optionen": [
+        "zu",
+        "mit",
+        "an",
+        "für"
+      ],
+      "el": "Συμμετέχεις σε αυτό το μάθημα;",
+      "etikett": "teilnehmen an + Δοτική"
+    },
+    {
+      "id": "vp-0018",
+      "stufe": "A1",
+      "gruppe": "teilnehmen an",
+      "de": "Viele Kinder nehmen ___ diesem Wettbewerb teil.",
+      "luecke": "an",
+      "optionen": [
+        "von",
+        "für",
+        "an",
+        "zu"
+      ],
+      "el": "Πολλά παιδιά συμμετέχουν σε αυτόν τον διαγωνισμό.",
+      "etikett": "teilnehmen an + Δοτική"
+    },
+    {
+      "id": "vp-0019",
+      "stufe": "A1",
+      "gruppe": "sich kümmern um",
+      "de": "Ich kümmere mich ___ meine kranke Mutter.",
+      "luecke": "um",
+      "optionen": [
+        "für",
+        "um",
+        "an",
+        "auf"
+      ],
+      "el": "Φροντίζω την άρρωστη μητέρα μου.",
+      "etikett": "sich kümmern um + Αιτιατική"
+    },
+    {
+      "id": "vp-0020",
+      "stufe": "A1",
+      "gruppe": "sich kümmern um",
+      "de": "Wer kümmert sich ___ den Hund?",
+      "luecke": "um",
+      "optionen": [
+        "um",
+        "für",
+        "zu",
+        "an"
+      ],
+      "el": "Ποιος φροντίζει τον σκύλο;",
+      "etikett": "sich kümmern um + Αιτιατική"
+    },
+    {
+      "id": "vp-0021",
+      "stufe": "A1",
+      "gruppe": "bitten um",
+      "de": "Darf ich dich ___ einen Gefallen bitten?",
+      "luecke": "um",
+      "optionen": [
+        "nach",
+        "an",
+        "um",
+        "auf"
+      ],
+      "el": "Μπορώ να σου ζητήσω μια χάρη;",
+      "etikett": "bitten um + Αιτιατική"
+    },
+    {
+      "id": "vp-0022",
+      "stufe": "A1",
+      "gruppe": "bitten um",
+      "de": "Sie bittet den Kellner ___ ein Glas Wasser.",
+      "luecke": "um",
+      "optionen": [
+        "um",
+        "nach",
+        "an",
+        "auf"
+      ],
+      "el": "Ζητάει από τον σερβιτόρο ένα ποτήρι νερό.",
+      "etikett": "bitten um + Αιτιατική"
+    },
+    {
+      "id": "vp-0023",
+      "stufe": "A1",
+      "gruppe": "sich erinnern an",
+      "de": "Erinnerst du dich ___ unseren Urlaub?",
+      "luecke": "an",
+      "optionen": [
+        "auf",
+        "über",
+        "an",
+        "von"
+      ],
+      "el": "Θυμάσαι τις διακοπές μας;",
+      "etikett": "sich erinnern an + Αιτιατική"
+    },
+    {
+      "id": "vp-0024",
+      "stufe": "A1",
+      "gruppe": "sich erinnern an",
+      "de": "Ich erinnere mich nicht ___ seinen Namen.",
+      "luecke": "an",
+      "optionen": [
+        "an",
+        "über",
+        "von",
+        "zu"
+      ],
+      "el": "Δεν θυμάμαι το όνομά του.",
+      "etikett": "sich erinnern an + Αιτιατική"
+    },
+    {
+      "id": "vp-0025",
+      "stufe": "A1",
+      "gruppe": "sich gewöhnen an",
+      "de": "Ich gewöhne mich langsam ___ das kalte Wetter.",
+      "luecke": "an",
+      "optionen": [
+        "auf",
+        "an",
+        "mit",
+        "zu"
+      ],
+      "el": "Συνηθίζω σιγά σιγά τον κρύο καιρό.",
+      "etikett": "sich gewöhnen an + Αιτιατική"
+    },
+    {
+      "id": "vp-0026",
+      "stufe": "A1",
+      "gruppe": "sich gewöhnen an",
+      "de": "Die Kinder gewöhnen sich schnell ___ die neue Schule.",
+      "luecke": "an",
+      "optionen": [
+        "zu",
+        "mit",
+        "an",
+        "für"
+      ],
+      "el": "Τα παιδιά συνηθίζουν γρήγορα το νέο σχολείο.",
+      "etikett": "sich gewöhnen an + Αιτιατική"
+    },
+    {
+      "id": "vp-0027",
+      "stufe": "A1",
+      "gruppe": "gehören zu",
+      "de": "Diese Frau gehört ___ unserer Familie.",
+      "luecke": "zu",
+      "optionen": [
+        "an",
+        "zu",
+        "auf",
+        "von"
+      ],
+      "el": "Αυτή η γυναίκα ανήκει στην οικογένειά μας.",
+      "etikett": "gehören zu + Δοτική"
+    },
+    {
+      "id": "vp-0028",
+      "stufe": "A1",
+      "gruppe": "gehören zu",
+      "de": "Gehört Anna auch ___ deiner Gruppe?",
+      "luecke": "zu",
+      "optionen": [
+        "von",
+        "zu",
+        "auf",
+        "an"
+      ],
+      "el": "Ανήκει και η Άννα στην ομάδα σου;",
+      "etikett": "gehören zu + Δοτική"
+    },
+    {
+      "id": "vp-0029",
+      "stufe": "A1",
+      "gruppe": "einladen zu",
+      "de": "Ich lade dich ___ meiner Party ein.",
+      "luecke": "zu",
+      "optionen": [
+        "auf",
+        "in",
+        "zu",
+        "an"
+      ],
+      "el": "Σε προσκαλώ στο πάρτι μου.",
+      "etikett": "einladen zu + Δοτική"
+    },
+    {
+      "id": "vp-0030",
+      "stufe": "A1",
+      "gruppe": "einladen zu",
+      "de": "Sie lädt uns ___ ihrem Geburtstag ein.",
+      "luecke": "zu",
+      "optionen": [
+        "für",
+        "zu",
+        "mit",
+        "von"
+      ],
+      "el": "Μας προσκαλεί στα γενέθλιά της.",
+      "etikett": "einladen zu + Δοτική"
+    },
+    {
+      "id": "vp-0031",
+      "stufe": "A1",
+      "gruppe": "sich verlieben in",
+      "de": "Er hat sich ___ eine Kollegin verliebt.",
+      "luecke": "in",
+      "optionen": [
+        "auf",
+        "an",
+        "in",
+        "für"
+      ],
+      "el": "Ερωτεύτηκε μια συνάδελφο.",
+      "etikett": "sich verlieben in + Αιτιατική"
+    },
+    {
+      "id": "vp-0032",
+      "stufe": "A1",
+      "gruppe": "sich verlieben in",
+      "de": "Ich habe mich ___ diese Stadt verliebt.",
+      "luecke": "in",
+      "optionen": [
+        "in",
+        "auf",
+        "an",
+        "für"
+      ],
+      "el": "Ερωτεύτηκα αυτή την πόλη.",
+      "etikett": "sich verlieben in + Αιτιατική"
+    },
+    {
+      "id": "vp-0033",
+      "stufe": "A1",
+      "gruppe": "lachen über",
+      "de": "Wir lachen laut ___ den Witz.",
+      "luecke": "über",
+      "optionen": [
+        "auf",
+        "über",
+        "an",
+        "für"
+      ],
+      "el": "Γελάμε δυνατά με το αστείο.",
+      "etikett": "lachen über + Αιτιατική"
+    },
+    {
+      "id": "vp-0034",
+      "stufe": "A1",
+      "gruppe": "lachen über",
+      "de": "Warum lachst du ___ mich?",
+      "luecke": "über",
+      "optionen": [
+        "an",
+        "auf",
+        "für",
+        "über"
+      ],
+      "el": "Γιατί γελάς μαζί μου;",
+      "etikett": "lachen über + Αιτιατική"
+    },
+    {
+      "id": "vp-0035",
+      "stufe": "A1",
+      "gruppe": "antworten auf",
+      "de": "Er antwortet ___ meine Frage nicht.",
+      "luecke": "auf",
+      "optionen": [
+        "an",
+        "auf",
+        "zu",
+        "für"
+      ],
+      "el": "Δεν απαντά στην ερώτησή μου.",
+      "etikett": "antworten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0036",
+      "stufe": "A1",
+      "gruppe": "antworten auf",
+      "de": "Hast du schon ___ die E-Mail geantwortet?",
+      "luecke": "auf",
+      "optionen": [
+        "für",
+        "zu",
+        "auf",
+        "an"
+      ],
+      "el": "Απάντησες ήδη στο email;",
+      "etikett": "antworten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0037",
+      "stufe": "A1",
+      "gruppe": "sich vorbereiten auf",
+      "de": "Ich bereite mich ___ die Prüfung vor.",
+      "luecke": "auf",
+      "optionen": [
+        "an",
+        "auf",
+        "zu",
+        "mit"
+      ],
+      "el": "Προετοιμάζομαι για τις εξετάσεις.",
+      "etikett": "sich vorbereiten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0038",
+      "stufe": "A1",
+      "gruppe": "sich vorbereiten auf",
+      "de": "Wir bereiten uns ___ den Test vor.",
+      "luecke": "auf",
+      "optionen": [
+        "zu",
+        "auf",
+        "an",
+        "mit"
+      ],
+      "el": "Προετοιμαζόμαστε για το τεστ.",
+      "etikett": "sich vorbereiten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0039",
+      "stufe": "A1",
+      "gruppe": "achten auf",
+      "de": "Bitte achte ___ den Verkehr!",
+      "luecke": "auf",
+      "optionen": [
+        "an",
+        "über",
+        "auf",
+        "für"
+      ],
+      "el": "Πρόσεχε την κίνηση, σε παρακαλώ!",
+      "etikett": "achten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0040",
+      "stufe": "A1",
+      "gruppe": "achten auf",
+      "de": "Sie achtet sehr ___ ihre Gesundheit.",
+      "luecke": "auf",
+      "optionen": [
+        "auf",
+        "für",
+        "an",
+        "zu"
+      ],
+      "el": "Προσέχει πολύ την υγεία της.",
+      "etikett": "achten auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0041",
+      "stufe": "A1",
+      "gruppe": "danken für",
+      "de": "Ich danke dir ___ deine Hilfe.",
+      "luecke": "für",
+      "optionen": [
+        "auf",
+        "für",
+        "an",
+        "um"
+      ],
+      "el": "Σε ευχαριστώ για τη βοήθειά σου.",
+      "etikett": "danken für + Αιτιατική"
+    },
+    {
+      "id": "vp-0042",
+      "stufe": "A1",
+      "gruppe": "danken für",
+      "de": "Wir danken euch ___ das schöne Fest.",
+      "luecke": "für",
+      "optionen": [
+        "um",
+        "an",
+        "für",
+        "auf"
+      ],
+      "el": "Σας ευχαριστούμε για την ωραία γιορτή.",
+      "etikett": "danken für + Αιτιατική"
+    },
+    {
+      "id": "vp-0043",
+      "stufe": "A1",
+      "gruppe": "sich entschuldigen für",
+      "de": "Er entschuldigt sich ___ seinen Fehler.",
+      "luecke": "für",
+      "optionen": [
+        "bei",
+        "an",
+        "für",
+        "auf"
+      ],
+      "el": "Ζητάει συγγνώμη για το λάθος του.",
+      "etikett": "sich entschuldigen für + Αιτιατική"
+    },
+    {
+      "id": "vp-0044",
+      "stufe": "A1",
+      "gruppe": "sich entschuldigen für",
+      "de": "Ich entschuldige mich ___ die Verspätung.",
+      "luecke": "für",
+      "optionen": [
+        "um",
+        "für",
+        "an",
+        "auf"
+      ],
+      "el": "Ζητώ συγγνώμη για την καθυστέρηση.",
+      "etikett": "sich entschuldigen für + Αιτιατική"
+    },
+    {
+      "id": "vp-0045",
+      "stufe": "A1",
+      "gruppe": "fragen nach",
+      "de": "Sie fragt ___ dem Weg zum Bahnhof.",
+      "luecke": "nach",
+      "optionen": [
+        "für",
+        "nach",
+        "um",
+        "über"
+      ],
+      "el": "Ρωτάει για το δρόμο προς το σταθμό.",
+      "etikett": "fragen nach + Δοτική"
+    },
+    {
+      "id": "vp-0046",
+      "stufe": "A1",
+      "gruppe": "fragen nach",
+      "de": "Er fragt die Verkäuferin ___ dem Preis.",
+      "luecke": "nach",
+      "optionen": [
+        "um",
+        "nach",
+        "für",
+        "auf"
+      ],
+      "el": "Ρωτάει την πωλήτρια για την τιμή.",
+      "etikett": "fragen nach + Δοτική"
+    },
+    {
+      "id": "vp-0047",
+      "stufe": "A1",
+      "gruppe": "suchen nach",
+      "de": "Ich suche ___ meinem Schlüssel.",
+      "luecke": "nach",
+      "optionen": [
+        "für",
+        "um",
+        "nach",
+        "von"
+      ],
+      "el": "Ψάχνω το κλειδί μου.",
+      "etikett": "suchen nach + Δοτική"
+    },
+    {
+      "id": "vp-0048",
+      "stufe": "A1",
+      "gruppe": "suchen nach",
+      "de": "Wir suchen schon lange ___ einer Wohnung.",
+      "luecke": "nach",
+      "optionen": [
+        "nach",
+        "für",
+        "um",
+        "von"
+      ],
+      "el": "Ψάχνουμε εδώ και καιρό για διαμέρισμα.",
+      "etikett": "suchen nach + Δοτική"
+    },
+    {
+      "id": "vp-0049",
+      "stufe": "A1",
+      "gruppe": "anfangen mit",
+      "de": "Wann fängst du ___ dem Training an?",
+      "luecke": "mit",
+      "optionen": [
+        "für",
+        "mit",
+        "auf",
+        "über"
+      ],
+      "el": "Πότε ξεκινάς την προπόνηση;",
+      "etikett": "anfangen mit + Δοτική"
+    },
+    {
+      "id": "vp-0050",
+      "stufe": "A1",
+      "gruppe": "anfangen mit",
+      "de": "Wir fangen ___ der Arbeit um acht an.",
+      "luecke": "mit",
+      "optionen": [
+        "mit",
+        "für",
+        "über",
+        "zu"
+      ],
+      "el": "Ξεκινάμε τη δουλειά στις οκτώ.",
+      "etikett": "anfangen mit + Δοτική"
+    },
+    {
+      "id": "vp-0051",
+      "stufe": "A1",
+      "gruppe": "aufhören mit",
+      "de": "Er hört ___ dem Rauchen auf.",
+      "luecke": "mit",
+      "optionen": [
+        "von",
+        "zu",
+        "mit",
+        "an"
+      ],
+      "el": "Σταματάει το κάπνισμα.",
+      "etikett": "aufhören mit + Δοτική"
+    },
+    {
+      "id": "vp-0052",
+      "stufe": "A1",
+      "gruppe": "aufhören mit",
+      "de": "Hör bitte ___ diesem Lärm auf!",
+      "luecke": "mit",
+      "optionen": [
+        "von",
+        "bei",
+        "für",
+        "mit"
+      ],
+      "el": "Σταμάτα αυτόν τον θόρυβο, σε παρακαλώ!",
+      "etikett": "aufhören mit + Δοτική"
+    },
+    {
+      "id": "vp-0053",
+      "stufe": "A1",
+      "gruppe": "zufrieden mit",
+      "de": "Ich bin sehr zufrieden ___ meiner neuen Wohnung.",
+      "luecke": "mit",
+      "optionen": [
+        "von",
+        "mit",
+        "für",
+        "bei"
+      ],
+      "el": "Είμαι πολύ ευχαριστημένη με το νέο μου διαμέρισμα.",
+      "etikett": "zufrieden mit + Δοτική"
+    },
+    {
+      "id": "vp-0054",
+      "stufe": "A1",
+      "gruppe": "zufrieden mit",
+      "de": "Seid ihr ___ dem Ergebnis zufrieden?",
+      "luecke": "mit",
+      "optionen": [
+        "für",
+        "bei",
+        "mit",
+        "von"
+      ],
+      "el": "Είστε ικανοποιημένοι με το αποτέλεσμα;",
+      "etikett": "zufrieden mit + Δοτική"
+    },
+    {
+      "id": "vp-0055",
+      "stufe": "A1",
+      "gruppe": "stolz auf",
+      "de": "Meine Eltern sind stolz ___ mich.",
+      "luecke": "auf",
+      "optionen": [
+        "mit",
+        "auf",
+        "von",
+        "an"
+      ],
+      "el": "Οι γονείς μου είναι περήφανοι για μένα.",
+      "etikett": "stolz auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0056",
+      "stufe": "A1",
+      "gruppe": "stolz auf",
+      "de": "Er ist stolz ___ seinen kleinen Bruder.",
+      "luecke": "auf",
+      "optionen": [
+        "bei",
+        "mit",
+        "zu",
+        "auf"
+      ],
+      "el": "Είναι περήφανος για τον μικρό του αδελφό.",
+      "etikett": "stolz auf + Αιτιατική"
+    },
+    {
+      "id": "vp-0057",
+      "stufe": "A1",
+      "gruppe": "fertig mit",
+      "de": "Bist du schon ___ den Hausaufgaben fertig?",
+      "luecke": "mit",
+      "optionen": [
+        "bei",
+        "auf",
+        "mit",
+        "von"
+      ],
+      "el": "Τελείωσες ήδη τις εργασίες;",
+      "etikett": "fertig mit + Δοτική"
+    },
+    {
+      "id": "vp-0058",
+      "stufe": "A1",
+      "gruppe": "fertig mit",
+      "de": "Ich bin gleich ___ dem Kochen fertig.",
+      "luecke": "mit",
+      "optionen": [
+        "von",
+        "mit",
+        "bei",
+        "zu"
+      ],
+      "el": "Σε λίγο τελειώνω το μαγείρεμα.",
+      "etikett": "fertig mit + Δοτική"
+    },
+    {
+      "id": "vp-0059",
+      "stufe": "A1",
+      "gruppe": "abhängen von",
+      "de": "Das hängt ___ meiner Arbeit ab.",
+      "luecke": "von",
+      "optionen": [
+        "an",
+        "zu",
+        "von",
+        "auf"
+      ],
+      "el": "Αυτό εξαρτάται από τη δουλειά μου.",
+      "etikett": "abhängen von + Δοτική"
+    },
+    {
+      "id": "vp-0060",
+      "stufe": "A1",
+      "gruppe": "abhängen von",
+      "de": "Der Preis hängt ___ der Größe ab.",
+      "luecke": "von",
+      "optionen": [
+        "zu",
+        "bei",
+        "von",
+        "an"
+      ],
+      "el": "Η τιμή εξαρτάται από το μέγεθος.",
+      "etikett": "abhängen von + Δοτική"
+    }
+  ]
+}

@@ -6,8 +6,9 @@ import {
 import { localDate } from './scheduler.js';
 import { loadDecks, allCards } from './decks.js';
 import { loadVerbs } from './verbs.js';
-import { loadCases, loadAdjectives } from './faelle.js';
-import { renderCases, renderCaseRound, renderAdjectives, renderAdjectiveRound } from './views/faelle.js';
+import { EXERCISES, emptyExercises, loadExercises } from './grammatik.js';
+import { renderOverview, renderRound as renderExerciseRound } from './views/faelle.js';
+import { renderGrammar } from './views/grammatik.js';
 import { renderHome } from './views/home.js';
 import { renderRound } from './views/round.js';
 import { renderDecks, renderDeckList, renderMarked } from './views/decksview.js';
@@ -18,7 +19,7 @@ import { renderPlan } from './views/plan.js';
 import { el, button } from './views/dom.js';
 
 // verbFehler holds a load error of verben.json; only the Verben view shows it.
-export const app = { state: defaultState(), decks: [], cards: [], fehler: [], verbs: [], verbFehler: [], faelle: [], faelleFehler: [], adjektive: [], adjektivFehler: [] };
+export const app = { state: defaultState(), decks: [], cards: [], fehler: [], verbs: [], verbFehler: [], uebungen: emptyExercises() };
 
 // View registry. A view is a function (container, params) => void.
 // `nav` names the bottom-navigation entry that is highlighted while the view is shown;
@@ -32,16 +33,19 @@ const views = {
   verbs: { render: renderVerbs, nav: 'verbs' },
   verbround: { render: renderVerbRound, nav: 'verbs' },
   verblist: { render: renderVerbList, nav: 'verbs' },
-  faelle: { render: renderCases, nav: 'verbs' },
-  faelleround: { render: renderCaseRound, nav: 'verbs' },
-  adjektive: { render: renderAdjectives, nav: 'verbs' },
-  adjektivround: { render: renderAdjectiveRound, nav: 'verbs' },
+  grammatik: { render: renderGrammar, nav: 'verbs' },
   plan: { render: renderPlan, nav: 'plan' },
   settings: { render: renderSettings, nav: 'settings' },
 };
 
+// Each grammar exercise has an overview and a round, both described by its entry in EXERCISES.
+for (const ex of EXERCISES) {
+  views[ex.view] = { render: (container) => renderOverview(ex, container), nav: 'verbs' };
+  views[ex.roundView] = { render: (container) => renderExerciseRound(ex, container), nav: 'verbs' };
+}
+
 // Overview views that show day-dependent numbers; they are drawn again after a day change.
-const DAY_VIEWS = ['home', 'verbs', 'faelle', 'adjektive'];
+const DAY_VIEWS = ['home', 'verbs', 'grammatik', ...EXERCISES.map((ex) => ex.view)];
 
 // Bottom navigation entries in display order.
 const navEntries = [
@@ -274,18 +278,15 @@ async function start() {
       + 'Η πρόοδος δεν θα αποθηκεύεται.');
   }
   requestPersistentStorage();
-  const [{ decks, fehler }, verbResult, caseResult, adjectiveResult] = await Promise.all([
-    loadDecks(fetchJson), loadVerbs(fetchJson), loadCases(fetchJson), loadAdjectives(fetchJson),
+  const [{ decks, fehler }, verbResult, exercises] = await Promise.all([
+    loadDecks(fetchJson), loadVerbs(fetchJson), loadExercises(fetchJson),
   ]);
   app.decks = decks;
   app.fehler = fehler;
   app.cards = allCards(decks);
   app.verbs = verbResult.verbs;
   app.verbFehler = verbResult.fehler;
-  app.faelle = caseResult.saetze;
-  app.faelleFehler = caseResult.fehler;
-  app.adjektive = adjectiveResult.saetze;
-  app.adjektivFehler = adjectiveResult.fehler;
+  app.uebungen = exercises;
   navigate('home');
   ready = true;
 }

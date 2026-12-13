@@ -1,0 +1,844 @@
+{
+  "saetze": [
+    {
+      "id": "ko-0001",
+      "stufe": "A1",
+      "gruppe": "gut",
+      "de": "Der Kuchen schmeckt so ___ wie bei Oma.",
+      "luecke": "gut",
+      "optionen": [
+        "gut",
+        "besser",
+        "am besten"
+      ],
+      "el": "Το κέικ είναι τόσο νόστιμο όσο της γιαγιάς.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0002",
+      "stufe": "A1",
+      "gruppe": "gut",
+      "de": "Heute geht es mir ___ als gestern.",
+      "luecke": "besser",
+      "optionen": [
+        "gut",
+        "besser",
+        "am besten"
+      ],
+      "el": "Σήμερα νιώθω καλύτερα από χθες.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0003",
+      "stufe": "A1",
+      "gruppe": "gut",
+      "de": "Von allen Kindern singt Anna ___.",
+      "luecke": "am besten",
+      "optionen": [
+        "gut",
+        "besser",
+        "am besten"
+      ],
+      "el": "Από όλα τα παιδιά η Άννα τραγουδάει καλύτερα.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0004",
+      "stufe": "A1",
+      "gruppe": "viel",
+      "de": "Ich trinke nicht so ___ Kaffee wie du.",
+      "luecke": "viel",
+      "optionen": [
+        "viel",
+        "mehr",
+        "am meisten"
+      ],
+      "el": "Δεν πίνω τόσο πολύ καφέ όσο εσύ.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0005",
+      "stufe": "A1",
+      "gruppe": "viel",
+      "de": "Im Sommer arbeitet er ___ als im Winter.",
+      "luecke": "mehr",
+      "optionen": [
+        "viel",
+        "mehr",
+        "am meisten"
+      ],
+      "el": "Το καλοκαίρι δουλεύει περισσότερο απ' ό,τι τον χειμώνα.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0006",
+      "stufe": "A1",
+      "gruppe": "viel",
+      "de": "Von allen Getränken trinke ich Wasser ___.",
+      "luecke": "am meisten",
+      "optionen": [
+        "viel",
+        "mehr",
+        "am meisten"
+      ],
+      "el": "Από όλα τα ποτά πίνω περισσότερο νερό.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0007",
+      "stufe": "A1",
+      "gruppe": "gern",
+      "de": "Ich spiele so ___ Karten wie Schach.",
+      "luecke": "gern",
+      "optionen": [
+        "gern",
+        "lieber",
+        "am liebsten"
+      ],
+      "el": "Μου αρέσει να παίζω χαρτιά όσο και σκάκι.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0008",
+      "stufe": "A1",
+      "gruppe": "gern",
+      "de": "Tee trinke ich ___ als Kaffee.",
+      "luecke": "lieber",
+      "optionen": [
+        "gern",
+        "lieber",
+        "am liebsten"
+      ],
+      "el": "Προτιμώ το τσάι από τον καφέ.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0009",
+      "stufe": "A1",
+      "gruppe": "gern",
+      "de": "Von allen Fächern lerne ich Deutsch ___.",
+      "luecke": "am liebsten",
+      "optionen": [
+        "gern",
+        "lieber",
+        "am liebsten"
+      ],
+      "el": "Από όλα τα μαθήματα, τα γερμανικά μού αρέσει να τα μαθαίνω πιο πολύ.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0010",
+      "stufe": "A1",
+      "gruppe": "hoch",
+      "de": "Der Turm ist so ___ wie das Rathaus.",
+      "luecke": "hoch",
+      "optionen": [
+        "hoch",
+        "höher",
+        "am höchsten"
+      ],
+      "el": "Ο πύργος είναι τόσο ψηλός όσο το δημαρχείο.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0011",
+      "stufe": "A1",
+      "gruppe": "hoch",
+      "de": "Der Berg ist viel ___ als unser Haus.",
+      "luecke": "höher",
+      "optionen": [
+        "hoch",
+        "höher",
+        "am höchsten"
+      ],
+      "el": "Το βουνό είναι πολύ πιο ψηλό από το σπίτι μας.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0012",
+      "stufe": "A1",
+      "gruppe": "hoch",
+      "de": "Von allen Bergen hier ist dieser ___.",
+      "luecke": "am höchsten",
+      "optionen": [
+        "hoch",
+        "höher",
+        "am höchsten"
+      ],
+      "el": "Από όλα τα βουνά εδώ αυτό είναι το πιο ψηλό.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0013",
+      "stufe": "A1",
+      "gruppe": "nah",
+      "de": "Die Schule ist so ___ wie der Park.",
+      "luecke": "nah",
+      "optionen": [
+        "nah",
+        "näher",
+        "am nächsten"
+      ],
+      "el": "Το σχολείο είναι τόσο κοντά όσο το πάρκο.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0014",
+      "stufe": "A1",
+      "gruppe": "nah",
+      "de": "Der Bahnhof ist ___ als die Bushaltestelle.",
+      "luecke": "näher",
+      "optionen": [
+        "nah",
+        "näher",
+        "am nächsten"
+      ],
+      "el": "Ο σταθμός του τρένου είναι πιο κοντά από τη στάση του λεωφορείου.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0015",
+      "stufe": "A1",
+      "gruppe": "nah",
+      "de": "Von allen Geschäften ist die Bäckerei ___.",
+      "luecke": "am nächsten",
+      "optionen": [
+        "nah",
+        "näher",
+        "am nächsten"
+      ],
+      "el": "Από όλα τα μαγαζιά ο φούρνος είναι ο πιο κοντινός.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0016",
+      "stufe": "A1",
+      "gruppe": "alt",
+      "de": "Wir sind Zwillinge. Mein Bruder ist so ___ wie ich.",
+      "luecke": "alt",
+      "optionen": [
+        "alt",
+        "älter",
+        "am ältesten"
+      ],
+      "el": "Είμαστε δίδυμοι. Ο αδελφός μου είναι τόσο μεγάλος όσο εγώ.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0017",
+      "stufe": "A1",
+      "gruppe": "alt",
+      "de": "Meine Schwester ist zwei Jahre ___ als ich.",
+      "luecke": "älter",
+      "optionen": [
+        "alt",
+        "älter",
+        "am ältesten"
+      ],
+      "el": "Η αδελφή μου είναι δύο χρόνια μεγαλύτερη από εμένα.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0018",
+      "stufe": "A1",
+      "gruppe": "alt",
+      "de": "In unserer Familie ist Opa von allen ___.",
+      "luecke": "am ältesten",
+      "optionen": [
+        "alt",
+        "älter",
+        "am ältesten"
+      ],
+      "el": "Στην οικογένειά μας ο παππούς είναι ο μεγαλύτερος από όλους.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0019",
+      "stufe": "A1",
+      "gruppe": "jung",
+      "de": "Du bist genauso ___ wie meine Tochter.",
+      "luecke": "jung",
+      "optionen": [
+        "jung",
+        "jünger",
+        "am jüngsten"
+      ],
+      "el": "Είσαι τόσο νέα όσο η κόρη μου.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0020",
+      "stufe": "A1",
+      "gruppe": "jung",
+      "de": "Mein Mann ist ___ als sein Bruder.",
+      "luecke": "jünger",
+      "optionen": [
+        "jung",
+        "jünger",
+        "am jüngsten"
+      ],
+      "el": "Ο άντρας μου είναι νεότερος από τον αδελφό του.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0021",
+      "stufe": "A1",
+      "gruppe": "jung",
+      "de": "Von allen in der Klasse ist Paula ___.",
+      "luecke": "am jüngsten",
+      "optionen": [
+        "jung",
+        "jünger",
+        "am jüngsten"
+      ],
+      "el": "Από όλους στην τάξη η Πάουλα είναι η μικρότερη.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0022",
+      "stufe": "A1",
+      "gruppe": "groß",
+      "de": "Dein Hund ist so ___ wie mein Hund.",
+      "luecke": "groß",
+      "optionen": [
+        "groß",
+        "größer",
+        "am größten"
+      ],
+      "el": "Ο σκύλος σου είναι τόσο μεγάλος όσο ο δικός μου.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0023",
+      "stufe": "A1",
+      "gruppe": "groß",
+      "de": "Berlin ist viel ___ als Salzburg.",
+      "luecke": "größer",
+      "optionen": [
+        "groß",
+        "größer",
+        "am größten"
+      ],
+      "el": "Το Βερολίνο είναι πολύ μεγαλύτερο από το Σάλτσμπουργκ.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0024",
+      "stufe": "A1",
+      "gruppe": "groß",
+      "de": "Im Zoo ist der Elefant von allen Tieren ___.",
+      "luecke": "am größten",
+      "optionen": [
+        "groß",
+        "größer",
+        "am größten"
+      ],
+      "el": "Στον ζωολογικό κήπο ο ελέφαντας είναι το μεγαλύτερο από όλα τα ζώα.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0025",
+      "stufe": "A1",
+      "gruppe": "kalt",
+      "de": "Heute ist es so ___ wie gestern.",
+      "luecke": "kalt",
+      "optionen": [
+        "kalt",
+        "kälter",
+        "am kältesten"
+      ],
+      "el": "Σήμερα κάνει τόσο κρύο όσο χθες.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0026",
+      "stufe": "A1",
+      "gruppe": "kalt",
+      "de": "Im Januar ist es bei uns ___ im ganzen Jahr.",
+      "luecke": "am kältesten",
+      "optionen": [
+        "kalt",
+        "kälter",
+        "am kältesten"
+      ],
+      "el": "Τον Ιανουάριο εδώ κάνει το περισσότερο κρύο όλου του χρόνου.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0027",
+      "stufe": "A1",
+      "gruppe": "warm",
+      "de": "Mein Zimmer ist so ___ wie dein Zimmer.",
+      "luecke": "warm",
+      "optionen": [
+        "warm",
+        "wärmer",
+        "am wärmsten"
+      ],
+      "el": "Το δωμάτιό μου είναι τόσο ζεστό όσο το δικό σου.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0028",
+      "stufe": "A1",
+      "gruppe": "warm",
+      "de": "Im Süden ist es ___ als im Norden.",
+      "luecke": "wärmer",
+      "optionen": [
+        "warm",
+        "wärmer",
+        "am wärmsten"
+      ],
+      "el": "Στον νότο κάνει περισσότερη ζέστη απ' ό,τι στον βορρά.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0029",
+      "stufe": "A1",
+      "gruppe": "warm",
+      "de": "Im Juli ist das Wasser ___ im ganzen Jahr.",
+      "luecke": "am wärmsten",
+      "optionen": [
+        "warm",
+        "wärmer",
+        "am wärmsten"
+      ],
+      "el": "Τον Ιούλιο το νερό είναι το πιο ζεστό όλου του χρόνου.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0030",
+      "stufe": "A1",
+      "gruppe": "lang",
+      "de": "Dein Film dauert ___ als mein Film.",
+      "luecke": "länger",
+      "optionen": [
+        "lang",
+        "länger",
+        "am längsten"
+      ],
+      "el": "Η ταινία σου διαρκεί περισσότερο από τη δική μου.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0031",
+      "stufe": "A1",
+      "gruppe": "lang",
+      "de": "Von allen Wegen ist dieser ___.",
+      "luecke": "am längsten",
+      "optionen": [
+        "lang",
+        "länger",
+        "am längsten"
+      ],
+      "el": "Από όλους τους δρόμους αυτός είναι ο μακρύτερος.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0032",
+      "stufe": "A1",
+      "gruppe": "kurz",
+      "de": "Mein Weg zur Arbeit ist so ___ wie deiner.",
+      "luecke": "kurz",
+      "optionen": [
+        "kurz",
+        "kürzer",
+        "am kürzesten"
+      ],
+      "el": "Ο δρόμος μου για τη δουλειά είναι τόσο σύντομος όσο ο δικός σου.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0033",
+      "stufe": "A1",
+      "gruppe": "kurz",
+      "de": "Der Film war ___ als das Buch.",
+      "luecke": "kürzer",
+      "optionen": [
+        "kurz",
+        "kürzer",
+        "am kürzesten"
+      ],
+      "el": "Η ταινία ήταν πιο σύντομη από το βιβλίο.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0034",
+      "stufe": "A1",
+      "gruppe": "kurz",
+      "de": "Im Dezember sind die Tage ___ im ganzen Jahr.",
+      "luecke": "am kürzesten",
+      "optionen": [
+        "kurz",
+        "kürzer",
+        "am kürzesten"
+      ],
+      "el": "Τον Δεκέμβριο οι μέρες είναι οι πιο σύντομες όλου του χρόνου.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0035",
+      "stufe": "A1",
+      "gruppe": "stark",
+      "de": "Mein Bruder ist viel ___ als ich.",
+      "luecke": "stärker",
+      "optionen": [
+        "stark",
+        "stärker",
+        "am stärksten"
+      ],
+      "el": "Ο αδελφός μου είναι πολύ πιο δυνατός από εμένα.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0036",
+      "stufe": "A1",
+      "gruppe": "stark",
+      "de": "Von allen Jungen ist Tom ___.",
+      "luecke": "am stärksten",
+      "optionen": [
+        "stark",
+        "stärker",
+        "am stärksten"
+      ],
+      "el": "Από όλα τα αγόρια ο Τομ είναι ο πιο δυνατός.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0037",
+      "stufe": "A1",
+      "gruppe": "oft",
+      "de": "Ich gehe so ___ ins Kino wie du.",
+      "luecke": "oft",
+      "optionen": [
+        "oft",
+        "öfter",
+        "am öftesten"
+      ],
+      "el": "Πηγαίνω τόσο συχνά σινεμά όσο εσύ.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0038",
+      "stufe": "A1",
+      "gruppe": "oft",
+      "de": "Meine Oma ruft mich ___ an als meine Mutter.",
+      "luecke": "öfter",
+      "optionen": [
+        "oft",
+        "öfter",
+        "am öftesten"
+      ],
+      "el": "Η γιαγιά μου με παίρνει τηλέφωνο πιο συχνά από τη μητέρα μου.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0039",
+      "stufe": "A1",
+      "gruppe": "teuer",
+      "de": "Das Hemd ist so ___ wie die Hose.",
+      "luecke": "teuer",
+      "optionen": [
+        "teuer",
+        "teurer",
+        "am teuersten"
+      ],
+      "el": "Το πουκάμισο είναι τόσο ακριβό όσο το παντελόνι.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0040",
+      "stufe": "A1",
+      "gruppe": "teuer",
+      "de": "Mein Handy ist ___ als dein Handy.",
+      "luecke": "teurer",
+      "optionen": [
+        "teuer",
+        "teurer",
+        "am teuersten"
+      ],
+      "el": "Το κινητό μου είναι πιο ακριβό από το δικό σου.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0041",
+      "stufe": "A1",
+      "gruppe": "teuer",
+      "de": "Von allen Autos ist das rote ___.",
+      "luecke": "am teuersten",
+      "optionen": [
+        "teuer",
+        "teurer",
+        "am teuersten"
+      ],
+      "el": "Από όλα τα αυτοκίνητα το κόκκινο είναι το πιο ακριβό.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0042",
+      "stufe": "A1",
+      "gruppe": "dunkel",
+      "de": "Im Keller ist es ___ als im Flur.",
+      "luecke": "dunkler",
+      "optionen": [
+        "dunkel",
+        "dunkler",
+        "am dunkelsten"
+      ],
+      "el": "Στο υπόγειο είναι πιο σκοτεινά απ' ό,τι στο χολ.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0043",
+      "stufe": "A1",
+      "gruppe": "dunkel",
+      "de": "Von allen Zimmern ist das Bad ___.",
+      "luecke": "am dunkelsten",
+      "optionen": [
+        "dunkel",
+        "dunkler",
+        "am dunkelsten"
+      ],
+      "el": "Από όλα τα δωμάτια το μπάνιο είναι το πιο σκοτεινό.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0044",
+      "stufe": "A1",
+      "gruppe": "schnell",
+      "de": "Mein Auto ist so ___ wie dein Auto.",
+      "luecke": "schnell",
+      "optionen": [
+        "schnell",
+        "schneller",
+        "am schnellsten"
+      ],
+      "el": "Το αυτοκίνητό μου είναι τόσο γρήγορο όσο το δικό σου.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0045",
+      "stufe": "A1",
+      "gruppe": "schnell",
+      "de": "Der Zug ist ___ als der Bus.",
+      "luecke": "schneller",
+      "optionen": [
+        "schnell",
+        "schneller",
+        "am schnellsten"
+      ],
+      "el": "Το τρένο είναι πιο γρήγορο από το λεωφορείο.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0046",
+      "stufe": "A1",
+      "gruppe": "schnell",
+      "de": "Von allen Läufern läuft Max ___.",
+      "luecke": "am schnellsten",
+      "optionen": [
+        "schnell",
+        "schneller",
+        "am schnellsten"
+      ],
+      "el": "Από όλους τους δρομείς ο Μαξ τρέχει πιο γρήγορα.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0047",
+      "stufe": "A1",
+      "gruppe": "klein",
+      "de": "Meine Wohnung ist ___ als deine.",
+      "luecke": "kleiner",
+      "optionen": [
+        "klein",
+        "kleiner",
+        "am kleinsten"
+      ],
+      "el": "Το διαμέρισμά μου είναι πιο μικρό από το δικό σου.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0048",
+      "stufe": "A1",
+      "gruppe": "klein",
+      "de": "Von allen Hunden in der Straße ist Bello ___.",
+      "luecke": "am kleinsten",
+      "optionen": [
+        "klein",
+        "kleiner",
+        "am kleinsten"
+      ],
+      "el": "Από όλους τους σκύλους του δρόμου ο Μπέλο είναι ο πιο μικρός.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0049",
+      "stufe": "A1",
+      "gruppe": "schön",
+      "de": "Das Wetter ist heute ___ als gestern.",
+      "luecke": "schöner",
+      "optionen": [
+        "schön",
+        "schöner",
+        "am schönsten"
+      ],
+      "el": "Ο καιρός σήμερα είναι πιο όμορφος από χθες.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0050",
+      "stufe": "A1",
+      "gruppe": "schön",
+      "de": "Von allen Städten finde ich Wien ___.",
+      "luecke": "am schönsten",
+      "optionen": [
+        "schön",
+        "schöner",
+        "am schönsten"
+      ],
+      "el": "Από όλες τις πόλεις βρίσκω τη Βιέννη την πιο όμορφη.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0051",
+      "stufe": "A1",
+      "gruppe": "billig",
+      "de": "Im Supermarkt ist das Brot ___ als beim Bäcker.",
+      "luecke": "billiger",
+      "optionen": [
+        "billig",
+        "billiger",
+        "am billigsten"
+      ],
+      "el": "Στο σούπερ μάρκετ το ψωμί είναι πιο φθηνό απ' ό,τι στον φούρνο.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0052",
+      "stufe": "A1",
+      "gruppe": "billig",
+      "de": "Von allen Hotels ist dieses ___.",
+      "luecke": "am billigsten",
+      "optionen": [
+        "billig",
+        "billiger",
+        "am billigsten"
+      ],
+      "el": "Από όλα τα ξενοδοχεία αυτό είναι το πιο φθηνό.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0053",
+      "stufe": "A1",
+      "gruppe": "früh",
+      "de": "Am Montag stehe ich ___ auf als am Sonntag.",
+      "luecke": "früher",
+      "optionen": [
+        "früh",
+        "früher",
+        "am frühesten"
+      ],
+      "el": "Τη Δευτέρα σηκώνομαι πιο νωρίς απ' ό,τι την Κυριακή.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0054",
+      "stufe": "A1",
+      "gruppe": "früh",
+      "de": "Von allen in der Familie steht Papa ___ auf.",
+      "luecke": "am frühesten",
+      "optionen": [
+        "früh",
+        "früher",
+        "am frühesten"
+      ],
+      "el": "Από όλους στην οικογένεια ο μπαμπάς σηκώνεται πιο νωρίς.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0055",
+      "stufe": "A1",
+      "gruppe": "spät",
+      "de": "Heute komme ich so ___ nach Hause wie gestern.",
+      "luecke": "spät",
+      "optionen": [
+        "spät",
+        "später",
+        "am spätesten"
+      ],
+      "el": "Σήμερα γυρίζω σπίτι τόσο αργά όσο χθες.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0056",
+      "stufe": "A1",
+      "gruppe": "spät",
+      "de": "Der Film beginnt heute ___ als sonst.",
+      "luecke": "später",
+      "optionen": [
+        "spät",
+        "später",
+        "am spätesten"
+      ],
+      "el": "Η ταινία ξεκινά σήμερα πιο αργά απ' ό,τι συνήθως.",
+      "etikett": "Συγκριτικός · με το als"
+    },
+    {
+      "id": "ko-0057",
+      "stufe": "A1",
+      "gruppe": "langsam",
+      "de": "Du sprichst so ___ wie meine Lehrerin.",
+      "luecke": "langsam",
+      "optionen": [
+        "langsam",
+        "langsamer",
+        "am langsamsten"
+      ],
+      "el": "Μιλάς τόσο αργά όσο η δασκάλα μου.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0058",
+      "stufe": "A1",
+      "gruppe": "interessant",
+      "de": "Der Film ist so ___ wie das Buch.",
+      "luecke": "interessant",
+      "optionen": [
+        "interessant",
+        "interessanter",
+        "am interessantesten"
+      ],
+      "el": "Η ταινία είναι τόσο ενδιαφέρουσα όσο το βιβλίο.",
+      "etikett": "Θετικός · so … wie"
+    },
+    {
+      "id": "ko-0059",
+      "stufe": "A1",
+      "gruppe": "interessant",
+      "de": "Von allen Büchern finde ich dieses ___.",
+      "luecke": "am interessantesten",
+      "optionen": [
+        "interessant",
+        "interessanter",
+        "am interessantesten"
+      ],
+      "el": "Από όλα τα βιβλία βρίσκω αυτό το πιο ενδιαφέρον.",
+      "etikett": "Υπερθετικός · am …sten"
+    },
+    {
+      "id": "ko-0060",
+      "stufe": "A1",
+      "gruppe": "hell",
+      "de": "Die neue Lampe ist ___ als die alte.",
+      "luecke": "heller",
+      "optionen": [
+        "hell",
+        "heller",
+        "am hellsten"
+      ],
+      "el": "Η καινούργια λάμπα είναι πιο φωτεινή από την παλιά.",
+      "etikett": "Συγκριτικός · με το als"
+    }
+  ]
+}

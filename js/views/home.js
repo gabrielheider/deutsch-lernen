@@ -3,7 +3,7 @@ import { app, navigate } from '../main.js';
 import { localDate, addDays } from '../scheduler.js';
 import { pickDue, pickNew } from '../session.js';
 import { verbRoundCounts } from './verbs.js';
-import { caseRoundCounts } from '../faelle.js';
+import { EXERCISES, grammarDue } from '../grammatik.js';
 import { stat } from './roundparts.js';
 import { el, button, count, errorLine, loadErrorText } from './dom.js';
 
@@ -69,18 +69,9 @@ export function renderHome(container) {
     container.append(verbLink);
   }
 
-  if (app.faelle.length > 0) {
-    const { next, due, moreDue } = caseRoundCounts(app.faelle, state, today);
-    const caseLink = button(`Πτώσεις – Επόμενος γύρος: ${count(next, 'άσκηση', 'ασκήσεις')}`, 'verb-link faelle-link', () => navigate('faelle'));
-    if (moreDue) caseLink.append(el('span', 'verb-link-sub', `${due} συνολικά για επανάληψη`));
-    container.append(caseLink);
-  }
-
-  if (app.adjektive.length > 0) {
-    const { next, due, moreDue } = caseRoundCounts(app.adjektive, state, today);
-    const adjectiveLink = button(`Επίθετα – Επόμενος γύρος: ${count(next, 'άσκηση', 'ασκήσεις')}`, 'verb-link faelle-link', () => navigate('adjektive'));
-    if (moreDue) adjectiveLink.append(el('span', 'verb-link-sub', `${due} συνολικά για επανάληψη`));
-    container.append(adjectiveLink);
+  if (EXERCISES.some((ex) => app.uebungen[ex.key]?.saetze.length > 0)) {
+    const grammarDueCount = grammarDue(app.uebungen, state, today);
+    container.append(button(`Γραμματική – Για επανάληψη: ${grammarDueCount}`, 'verb-link faelle-link', () => navigate('grammatik')));
   }
 
   const decksBox = el('section', 'decks');

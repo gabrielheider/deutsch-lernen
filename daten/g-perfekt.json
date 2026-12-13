@@ -1,0 +1,784 @@
+{
+  "saetze": [
+    {
+      "id": "pf-0001",
+      "stufe": "A1",
+      "gruppe": "gehen",
+      "de": "Wir ___ gestern ins Kino gegangen.",
+      "luecke": "sind",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Χθες πήγαμε σινεμά.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0002",
+      "stufe": "A1",
+      "gruppe": "gehen",
+      "de": "___ du schon nach Hause gegangen?",
+      "luecke": "bist",
+      "optionen": [
+        "hast",
+        "bist"
+      ],
+      "el": "Έφυγες ήδη για το σπίτι;",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0003",
+      "stufe": "A1",
+      "gruppe": "fahren",
+      "de": "Mein Vater ___ mit dem Zug nach Graz gefahren.",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Ο πατέρας μου πήγε στο Γκρατς με το τρένο.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0004",
+      "stufe": "A1",
+      "gruppe": "fahren",
+      "de": "Ich ___ letzte Woche nach Salzburg gefahren.",
+      "luecke": "bin",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Την περασμένη εβδομάδα πήγα στο Ζάλτσμπουργκ.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0005",
+      "stufe": "A1",
+      "gruppe": "kommen",
+      "de": "Ihr ___ heute leider zu spät gekommen.",
+      "luecke": "seid",
+      "optionen": [
+        "habt",
+        "seid"
+      ],
+      "el": "Σήμερα δυστυχώς ήρθατε αργά.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0006",
+      "stufe": "A1",
+      "gruppe": "kommen",
+      "de": "Meine Freundin ___ gestern zu mir gekommen.",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Η φίλη μου ήρθε χθες σπίτι μου.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0007",
+      "stufe": "A1",
+      "gruppe": "fliegen",
+      "de": "Wir ___ im Sommer nach Athen geflogen.",
+      "luecke": "sind",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Το καλοκαίρι πετάξαμε για την Αθήνα.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0008",
+      "stufe": "A1",
+      "gruppe": "fliegen",
+      "de": "___ er schon einmal nach Amerika geflogen?",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Έχει πετάξει ποτέ στην Αμερική;",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0009",
+      "stufe": "A1",
+      "gruppe": "ankommen",
+      "de": "Der Zug ___ pünktlich in Wien angekommen.",
+      "luecke": "ist",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Το τρένο έφτασε στην ώρα του στη Βιέννη.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0010",
+      "stufe": "A1",
+      "gruppe": "ankommen",
+      "de": "Wann ___ ihr gestern in Linz angekommen?",
+      "luecke": "seid",
+      "optionen": [
+        "seid",
+        "habt"
+      ],
+      "el": "Πότε φτάσατε χθες στο Λιντς;",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0011",
+      "stufe": "A1",
+      "gruppe": "umziehen",
+      "de": "Meine Eltern ___ letztes Jahr nach Tirol umgezogen.",
+      "luecke": "sind",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Οι γονείς μου μετακόμισαν πέρυσι στο Τιρόλο.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0012",
+      "stufe": "A1",
+      "gruppe": "umziehen",
+      "de": "Ich ___ vor drei Monaten umgezogen.",
+      "luecke": "bin",
+      "optionen": [
+        "bin",
+        "habe"
+      ],
+      "el": "Μετακόμισα πριν από τρεις μήνες.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0013",
+      "stufe": "A1",
+      "gruppe": "fallen",
+      "de": "Das Kind ___ vom Fahrrad gefallen.",
+      "luecke": "ist",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Το παιδί έπεσε από το ποδήλατο.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0014",
+      "stufe": "A1",
+      "gruppe": "fallen",
+      "de": "Mir ___ das Glas auf den Boden gefallen.",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Μου έπεσε το ποτήρι στο πάτωμα.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0015",
+      "stufe": "A1",
+      "gruppe": "aufstehen",
+      "de": "Ich ___ heute früh um sechs aufgestanden.",
+      "luecke": "bin",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Σήμερα το πρωί σηκώθηκα στις έξι.",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0016",
+      "stufe": "A1",
+      "gruppe": "aufstehen",
+      "de": "Wann ___ du heute aufgestanden?",
+      "luecke": "bist",
+      "optionen": [
+        "bist",
+        "hast"
+      ],
+      "el": "Τι ώρα σηκώθηκες σήμερα;",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0017",
+      "stufe": "A1",
+      "gruppe": "einschlafen",
+      "de": "Die Kinder ___ schon um acht eingeschlafen.",
+      "luecke": "sind",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Τα παιδιά αποκοιμήθηκαν από τις οκτώ κιόλας.",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0018",
+      "stufe": "A1",
+      "gruppe": "einschlafen",
+      "de": "Er ___ im Bus eingeschlafen.",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Αποκοιμήθηκε στο λεωφορείο.",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0019",
+      "stufe": "A1",
+      "gruppe": "aufwachen",
+      "de": "Ich ___ mitten in der Nacht aufgewacht.",
+      "luecke": "bin",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Ξύπνησα μέσα στη νύχτα.",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0020",
+      "stufe": "A1",
+      "gruppe": "aufwachen",
+      "de": "___ ihr vom Lärm aufgewacht?",
+      "luecke": "seid",
+      "optionen": [
+        "seid",
+        "habt"
+      ],
+      "el": "Ξυπνήσατε από το θόρυβο;",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0021",
+      "stufe": "A1",
+      "gruppe": "werden",
+      "de": "Meine Schwester ___ gestern dreißig geworden.",
+      "luecke": "ist",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Η αδελφή μου έγινε χθες τριάντα.",
+      "etikett": "sein · τα ρήματα bleiben, sein, werden"
+    },
+    {
+      "id": "pf-0022",
+      "stufe": "A1",
+      "gruppe": "werden",
+      "de": "Das Wetter ___ plötzlich kalt geworden.",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Ο καιρός ξαφνικά έγινε κρύος.",
+      "etikett": "sein · τα ρήματα bleiben, sein, werden"
+    },
+    {
+      "id": "pf-0023",
+      "stufe": "A1",
+      "gruppe": "passieren",
+      "de": "Was ___ denn gestern passiert?",
+      "luecke": "ist",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Τι έγινε χθες;",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0024",
+      "stufe": "A1",
+      "gruppe": "passieren",
+      "de": "Zum Glück ___ nichts passiert.",
+      "luecke": "ist",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Ευτυχώς δεν έγινε τίποτα.",
+      "etikett": "sein · αλλαγή κατάστασης"
+    },
+    {
+      "id": "pf-0025",
+      "stufe": "A1",
+      "gruppe": "bleiben",
+      "de": "Wir ___ am Wochenende zu Hause geblieben.",
+      "luecke": "sind",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Το Σαββατοκύριακο μείναμε σπίτι.",
+      "etikett": "sein · τα ρήματα bleiben, sein, werden"
+    },
+    {
+      "id": "pf-0026",
+      "stufe": "A1",
+      "gruppe": "bleiben",
+      "de": "Warum ___ du nicht länger geblieben?",
+      "luecke": "bist",
+      "optionen": [
+        "bist",
+        "hast"
+      ],
+      "el": "Γιατί δεν έμεινες περισσότερο;",
+      "etikett": "sein · τα ρήματα bleiben, sein, werden"
+    },
+    {
+      "id": "pf-0027",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "Ich ___ noch nie in Italien gewesen.",
+      "luecke": "bin",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Δεν έχω πάει ποτέ στην Ιταλία.",
+      "etikett": "sein · τα ρήματα bleiben, sein, werden"
+    },
+    {
+      "id": "pf-0028",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "Wo ___ ihr gestern gewesen?",
+      "luecke": "seid",
+      "optionen": [
+        "seid",
+        "habt"
+      ],
+      "el": "Πού ήσασταν χθες;",
+      "etikett": "sein · τα ρήματα bleiben, sein, werden"
+    },
+    {
+      "id": "pf-0029",
+      "stufe": "A1",
+      "gruppe": "laufen",
+      "de": "Wir ___ schnell zum Bahnhof gelaufen.",
+      "luecke": "sind",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Τρέξαμε γρήγορα ως το σταθμό.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0030",
+      "stufe": "A1",
+      "gruppe": "laufen",
+      "de": "Das Kind ___ zu seiner Mutter gelaufen.",
+      "luecke": "ist",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Το παιδί έτρεξε στη μητέρα του.",
+      "etikett": "sein · κίνηση από τόπο σε τόπο"
+    },
+    {
+      "id": "pf-0031",
+      "stufe": "A1",
+      "gruppe": "arbeiten",
+      "de": "Meine Mutter ___ heute lange gearbeitet.",
+      "luecke": "hat",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Η μητέρα μου δούλεψε σήμερα πολλές ώρες.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0032",
+      "stufe": "A1",
+      "gruppe": "arbeiten",
+      "de": "Wir ___ letzten Sommer im Hotel gearbeitet.",
+      "luecke": "haben",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Το περασμένο καλοκαίρι δουλέψαμε σε ξενοδοχείο.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0033",
+      "stufe": "A1",
+      "gruppe": "tanzen",
+      "de": "Ich ___ auf der Party viel getanzt.",
+      "luecke": "habe",
+      "optionen": [
+        "bin",
+        "habe"
+      ],
+      "el": "Χόρεψα πολύ στο πάρτι.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0034",
+      "stufe": "A1",
+      "gruppe": "tanzen",
+      "de": "___ ihr gestern lange getanzt?",
+      "luecke": "habt",
+      "optionen": [
+        "habt",
+        "seid"
+      ],
+      "el": "Χορέψατε χθες πολλή ώρα;",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0035",
+      "stufe": "A1",
+      "gruppe": "spielen",
+      "de": "Die Kinder ___ im Garten Fußball gespielt.",
+      "luecke": "haben",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Τα παιδιά έπαιξαν ποδόσφαιρο στον κήπο.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0036",
+      "stufe": "A1",
+      "gruppe": "spielen",
+      "de": "Was ___ du als Kind am liebsten gespielt?",
+      "luecke": "hast",
+      "optionen": [
+        "bist",
+        "hast"
+      ],
+      "el": "Τι σου άρεσε πιο πολύ να παίζεις όταν ήσουν παιδί;",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0037",
+      "stufe": "A1",
+      "gruppe": "schlafen",
+      "de": "Ich ___ heute sehr gut geschlafen.",
+      "luecke": "habe",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Σήμερα κοιμήθηκα πολύ καλά.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0038",
+      "stufe": "A1",
+      "gruppe": "schlafen",
+      "de": "Das Baby ___ die ganze Nacht geschlafen.",
+      "luecke": "hat",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Το μωρό κοιμήθηκε όλη τη νύχτα.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0039",
+      "stufe": "A1",
+      "gruppe": "besuchen",
+      "de": "Wir ___ gestern unsere Oma besucht.",
+      "luecke": "haben",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Χθες επισκεφτήκαμε τη γιαγιά μας.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0040",
+      "stufe": "A1",
+      "gruppe": "besuchen",
+      "de": "___ du das Museum schon besucht?",
+      "luecke": "hast",
+      "optionen": [
+        "bist",
+        "hast"
+      ],
+      "el": "Έχεις επισκεφτεί ήδη το μουσείο;",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0041",
+      "stufe": "A1",
+      "gruppe": "treffen",
+      "de": "Er ___ seine Freunde im Café getroffen.",
+      "luecke": "hat",
+      "optionen": [
+        "hat",
+        "ist"
+      ],
+      "el": "Συνάντησε τους φίλους του στο καφέ.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0042",
+      "stufe": "A1",
+      "gruppe": "treffen",
+      "de": "Ich ___ dich gestern in der Stadt getroffen.",
+      "luecke": "habe",
+      "optionen": [
+        "bin",
+        "habe"
+      ],
+      "el": "Σε συνάντησα χθες στην πόλη.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0043",
+      "stufe": "A1",
+      "gruppe": "wohnen",
+      "de": "Meine Tante ___ zwei Jahre in Berlin gewohnt.",
+      "luecke": "hat",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Η θεία μου έζησε δύο χρόνια στο Βερολίνο.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0044",
+      "stufe": "A1",
+      "gruppe": "wohnen",
+      "de": "Wo ___ ihr früher gewohnt?",
+      "luecke": "habt",
+      "optionen": [
+        "seid",
+        "habt"
+      ],
+      "el": "Πού μένατε παλιότερα;",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0045",
+      "stufe": "A1",
+      "gruppe": "kaufen",
+      "de": "Ich ___ ein neues Handy gekauft.",
+      "luecke": "habe",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Αγόρασα ένα καινούριο κινητό.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0046",
+      "stufe": "A1",
+      "gruppe": "kaufen",
+      "de": "Was ___ ihr auf dem Markt gekauft?",
+      "luecke": "habt",
+      "optionen": [
+        "seid",
+        "habt"
+      ],
+      "el": "Τι αγοράσατε στη λαϊκή;",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0047",
+      "stufe": "A1",
+      "gruppe": "essen",
+      "de": "Wir ___ heute Pizza gegessen.",
+      "luecke": "haben",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Σήμερα φάγαμε πίτσα.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0048",
+      "stufe": "A1",
+      "gruppe": "essen",
+      "de": "___ du schon zu Mittag gegessen?",
+      "luecke": "hast",
+      "optionen": [
+        "bist",
+        "hast"
+      ],
+      "el": "Έφαγες ήδη μεσημεριανό;",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0049",
+      "stufe": "A1",
+      "gruppe": "sich waschen",
+      "de": "Er ___ sich vor dem Essen gewaschen.",
+      "luecke": "hat",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Πλύθηκε πριν από το φαγητό.",
+      "etikett": "haben · αυτοπαθές ρήμα"
+    },
+    {
+      "id": "pf-0050",
+      "stufe": "A1",
+      "gruppe": "sich waschen",
+      "de": "Die Kinder ___ sich schon gewaschen.",
+      "luecke": "haben",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Τα παιδιά έχουν ήδη πλυθεί.",
+      "etikett": "haben · αυτοπαθές ρήμα"
+    },
+    {
+      "id": "pf-0051",
+      "stufe": "A1",
+      "gruppe": "sich freuen",
+      "de": "Ich ___ mich über das Geschenk gefreut.",
+      "luecke": "habe",
+      "optionen": [
+        "bin",
+        "habe"
+      ],
+      "el": "Χάρηκα για το δώρο.",
+      "etikett": "haben · αυτοπαθές ρήμα"
+    },
+    {
+      "id": "pf-0052",
+      "stufe": "A1",
+      "gruppe": "sich freuen",
+      "de": "Meine Eltern ___ sich sehr über den Besuch gefreut.",
+      "luecke": "haben",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Οι γονείς μου χάρηκαν πολύ για την επίσκεψη.",
+      "etikett": "haben · αυτοπαθές ρήμα"
+    },
+    {
+      "id": "pf-0053",
+      "stufe": "A1",
+      "gruppe": "lernen",
+      "de": "Wir ___ gestern zwei Stunden Deutsch gelernt.",
+      "luecke": "haben",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Χθες διαβάσαμε γερμανικά για δύο ώρες.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0054",
+      "stufe": "A1",
+      "gruppe": "lernen",
+      "de": "___ er für den Test gelernt?",
+      "luecke": "hat",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Διάβασε για το τεστ;",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    },
+    {
+      "id": "pf-0055",
+      "stufe": "A1",
+      "gruppe": "sehen",
+      "de": "Ich ___ den Film schon dreimal gesehen.",
+      "luecke": "habe",
+      "optionen": [
+        "habe",
+        "bin"
+      ],
+      "el": "Έχω δει την ταινία ήδη τρεις φορές.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0056",
+      "stufe": "A1",
+      "gruppe": "sehen",
+      "de": "___ ihr den neuen Nachbarn schon gesehen?",
+      "luecke": "habt",
+      "optionen": [
+        "seid",
+        "habt"
+      ],
+      "el": "Έχετε δει ήδη τον καινούριο γείτονα;",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0057",
+      "stufe": "A1",
+      "gruppe": "machen",
+      "de": "Was ___ du am Wochenende gemacht?",
+      "luecke": "hast",
+      "optionen": [
+        "bist",
+        "hast"
+      ],
+      "el": "Τι έκανες το Σαββατοκύριακο;",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0058",
+      "stufe": "A1",
+      "gruppe": "machen",
+      "de": "Die Schüler ___ die Hausaufgaben nicht gemacht.",
+      "luecke": "haben",
+      "optionen": [
+        "haben",
+        "sind"
+      ],
+      "el": "Οι μαθητές δεν έκαναν τις εργασίες.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0059",
+      "stufe": "A1",
+      "gruppe": "kochen",
+      "de": "Mein Mann ___ heute Suppe gekocht.",
+      "luecke": "hat",
+      "optionen": [
+        "ist",
+        "hat"
+      ],
+      "el": "Ο άντρας μου μαγείρεψε σήμερα σούπα.",
+      "etikett": "haben · ρήμα με αντικείμενο"
+    },
+    {
+      "id": "pf-0060",
+      "stufe": "A1",
+      "gruppe": "kochen",
+      "de": "Wir ___ zusammen für die Gäste gekocht.",
+      "luecke": "haben",
+      "optionen": [
+        "sind",
+        "haben"
+      ],
+      "el": "Μαγειρέψαμε μαζί για τους καλεσμένους.",
+      "etikett": "haben · τα περισσότερα ρήματα"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "saetze": [
+    {
+      "id": "kn-0001",
+      "stufe": "A1",
+      "gruppe": "und",
+      "de": "Ich trinke Kaffee ___ esse ein Brötchen.",
+      "luecke": "und",
+      "optionen": [
+        "weil",
+        "und",
+        "dass",
+        "deshalb"
+      ],
+      "el": "Πίνω καφέ και τρώω ένα ψωμάκι.",
+      "etikett": "und · πρόσθεση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0002",
+      "stufe": "A1",
+      "gruppe": "und",
+      "de": "Mein Bruder ist zwanzig ___ studiert in Graz.",
+      "luecke": "und",
+      "optionen": [
+        "denn",
+        "sondern",
+        "und",
+        "ob"
+      ],
+      "el": "Ο αδελφός μου είναι είκοσι και σπουδάζει στο Γκρατς.",
+      "etikett": "und · πρόσθεση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0003",
+      "stufe": "A1",
+      "gruppe": "und",
+      "de": "Wir haben einen Hund ___ zwei Katzen.",
+      "luecke": "und",
+      "optionen": [
+        "sondern",
+        "denn",
+        "dass",
+        "und"
+      ],
+      "el": "Έχουμε ένα σκύλο και δύο γάτες.",
+      "etikett": "und · πρόσθεση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0004",
+      "stufe": "A1",
+      "gruppe": "aber",
+      "de": "Ich möchte kommen, ___ ich habe keine Zeit.",
+      "luecke": "aber",
+      "optionen": [
+        "sondern",
+        "weil",
+        "aber",
+        "deshalb"
+      ],
+      "el": "Θέλω να έρθω, αλλά δεν έχω χρόνο.",
+      "etikett": "aber · αντίθεση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0005",
+      "stufe": "A1",
+      "gruppe": "aber",
+      "de": "Das Kleid ist schön, ___ es ist zu teuer.",
+      "luecke": "aber",
+      "optionen": [
+        "damit",
+        "aber",
+        "sondern",
+        "deshalb"
+      ],
+      "el": "Το φόρεμα είναι όμορφο, αλλά είναι πολύ ακριβό.",
+      "etikett": "aber · αντίθεση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0006",
+      "stufe": "A1",
+      "gruppe": "aber",
+      "de": "Ich lerne schon lange Deutsch, ___ ich mache noch viele Fehler.",
+      "luecke": "aber",
+      "optionen": [
+        "weil",
+        "obwohl",
+        "aber",
+        "dass"
+      ],
+      "el": "Μαθαίνω γερμανικά ήδη πολύ καιρό, αλλά κάνω ακόμα πολλά λάθη.",
+      "etikett": "aber · αντίθεση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0007",
+      "stufe": "A1",
+      "gruppe": "oder",
+      "de": "Möchtest du Tee ___ Kaffee?",
+      "luecke": "oder",
+      "optionen": [
+        "aber",
+        "sondern",
+        "oder",
+        "denn"
+      ],
+      "el": "Θέλεις τσάι ή καφέ;",
+      "etikett": "oder · επιλογή, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0008",
+      "stufe": "A1",
+      "gruppe": "oder",
+      "de": "Wir gehen ins Kino ___ wir bleiben zu Hause.",
+      "luecke": "oder",
+      "optionen": [
+        "sondern",
+        "deshalb",
+        "oder",
+        "weil"
+      ],
+      "el": "Πάμε στον κινηματογράφο ή μένουμε σπίτι.",
+      "etikett": "oder · επιλογή, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0009",
+      "stufe": "A1",
+      "gruppe": "oder",
+      "de": "Kommst du mit, ___ bleibst du hier?",
+      "luecke": "oder",
+      "optionen": [
+        "denn",
+        "dass",
+        "wenn",
+        "oder"
+      ],
+      "el": "Έρχεσαι μαζί ή μένεις εδώ;",
+      "etikett": "oder · επιλογή, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0010",
+      "stufe": "A1",
+      "gruppe": "denn",
+      "de": "Ich bleibe heute zu Hause, ___ ich bin krank.",
+      "luecke": "denn",
+      "optionen": [
+        "weil",
+        "denn",
+        "dass",
+        "obwohl"
+      ],
+      "el": "Σήμερα μένω σπίτι, γιατί είμαι άρρωστη.",
+      "etikett": "denn · αιτία, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0011",
+      "stufe": "A1",
+      "gruppe": "denn",
+      "de": "Sie geht früh ins Bett, ___ sie ist sehr müde.",
+      "luecke": "denn",
+      "optionen": [
+        "weil",
+        "deshalb",
+        "denn",
+        "damit"
+      ],
+      "el": "Πηγαίνει νωρίς για ύπνο, γιατί είναι πολύ κουρασμένη.",
+      "etikett": "denn · αιτία, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0012",
+      "stufe": "A1",
+      "gruppe": "denn",
+      "de": "Er nimmt den Bus, ___ sein Auto ist kaputt.",
+      "luecke": "denn",
+      "optionen": [
+        "weil",
+        "dass",
+        "ob",
+        "denn"
+      ],
+      "el": "Παίρνει το λεωφορείο, γιατί το αυτοκίνητό του είναι χαλασμένο.",
+      "etikett": "denn · αιτία, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0013",
+      "stufe": "A1",
+      "gruppe": "sondern",
+      "de": "Ich fahre nicht nach Wien, ___ nach Salzburg.",
+      "luecke": "sondern",
+      "optionen": [
+        "weil",
+        "damit",
+        "sondern",
+        "ob"
+      ],
+      "el": "Δεν πηγαίνω στη Βιέννη, αλλά στο Σάλτσμπουργκ.",
+      "etikett": "sondern · αντίθεση μετά από άρνηση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0014",
+      "stufe": "A1",
+      "gruppe": "sondern",
+      "de": "Wir essen heute nicht zu Hause, ___ im Restaurant.",
+      "luecke": "sondern",
+      "optionen": [
+        "dass",
+        "weil",
+        "wenn",
+        "sondern"
+      ],
+      "el": "Σήμερα δεν τρώμε σπίτι, αλλά στο εστιατόριο.",
+      "etikett": "sondern · αντίθεση μετά από άρνηση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0015",
+      "stufe": "A1",
+      "gruppe": "sondern",
+      "de": "Sie ist nicht müde, ___ sie hat Hunger.",
+      "luecke": "sondern",
+      "optionen": [
+        "sondern",
+        "weil",
+        "dass",
+        "ob"
+      ],
+      "el": "Δεν είναι κουρασμένη, αλλά πεινάει.",
+      "etikett": "sondern · αντίθεση μετά από άρνηση, κανονική σειρά λέξεων"
+    },
+    {
+      "id": "kn-0016",
+      "stufe": "A1",
+      "gruppe": "weil",
+      "de": "Ich komme später, ___ der Bus Verspätung hat.",
+      "luecke": "weil",
+      "optionen": [
+        "denn",
+        "damit",
+        "weil",
+        "deshalb"
+      ],
+      "el": "Θα έρθω αργότερα, γιατί το λεωφορείο έχει καθυστέρηση.",
+      "etikett": "weil · αιτία, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0017",
+      "stufe": "A1",
+      "gruppe": "weil",
+      "de": "Warum lernst du Deutsch? ___ ich in Wien arbeiten möchte.",
+      "luecke": "weil",
+      "optionen": [
+        "denn",
+        "deshalb",
+        "damit",
+        "weil"
+      ],
+      "el": "Γιατί μαθαίνεις γερμανικά; Επειδή θέλω να δουλέψω στη Βιέννη.",
+      "etikett": "weil · αιτία, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0018",
+      "stufe": "A1",
+      "gruppe": "weil",
+      "de": "Mein Sohn weint, ___ er Bauchschmerzen hat.",
+      "luecke": "weil",
+      "optionen": [
+        "obwohl",
+        "denn",
+        "deshalb",
+        "weil"
+      ],
+      "el": "Ο γιος μου κλαίει επειδή πονάει η κοιλιά του.",
+      "etikett": "weil · αιτία, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0019",
+      "stufe": "A1",
+      "gruppe": "dass",
+      "de": "Ich glaube, ___ es morgen regnet.",
+      "luecke": "dass",
+      "optionen": [
+        "ob",
+        "wenn",
+        "dass",
+        "weil"
+      ],
+      "el": "Πιστεύω ότι αύριο θα βρέξει.",
+      "etikett": "dass · ότι, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0020",
+      "stufe": "A1",
+      "gruppe": "dass",
+      "de": "Schade, ___ du nicht kommen kannst.",
+      "luecke": "dass",
+      "optionen": [
+        "dass",
+        "ob",
+        "weil",
+        "bis"
+      ],
+      "el": "Κρίμα που δεν μπορείς να έρθεις.",
+      "etikett": "dass · ότι / που, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0021",
+      "stufe": "A1",
+      "gruppe": "dass",
+      "de": "Meine Mutter sagt, ___ ich mehr schlafen soll.",
+      "luecke": "dass",
+      "optionen": [
+        "ob",
+        "damit",
+        "wenn",
+        "dass"
+      ],
+      "el": "Η μητέρα μου λέει ότι πρέπει να κοιμάμαι περισσότερο.",
+      "etikett": "dass · ότι, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0022",
+      "stufe": "A1",
+      "gruppe": "wenn",
+      "de": "___ ich Hunger habe, esse ich ein Brot.",
+      "luecke": "wenn",
+      "optionen": [
+        "als",
+        "ob",
+        "wenn",
+        "dass"
+      ],
+      "el": "Όταν πεινάω, τρώω ένα ψωμί.",
+      "etikett": "wenn · όταν (κάθε φορά που), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0023",
+      "stufe": "A1",
+      "gruppe": "wenn",
+      "de": "Du kannst mich anrufen, ___ du Hilfe brauchst.",
+      "luecke": "wenn",
+      "optionen": [
+        "obwohl",
+        "als",
+        "wenn",
+        "ob"
+      ],
+      "el": "Μπορείς να με πάρεις τηλέφωνο, αν χρειάζεσαι βοήθεια.",
+      "etikett": "wenn · αν (προϋπόθεση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0024",
+      "stufe": "A1",
+      "gruppe": "wenn",
+      "de": "Wir bleiben zu Hause, ___ es regnet.",
+      "luecke": "wenn",
+      "optionen": [
+        "als",
+        "dass",
+        "ob",
+        "wenn"
+      ],
+      "el": "Μένουμε σπίτι, αν βρέχει.",
+      "etikett": "wenn · αν (προϋπόθεση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0025",
+      "stufe": "A1",
+      "gruppe": "als",
+      "de": "___ ich ein Kind war, wohnte ich in Graz.",
+      "luecke": "als",
+      "optionen": [
+        "wenn",
+        "ob",
+        "seit",
+        "als"
+      ],
+      "el": "Όταν ήμουν παιδί, έμενα στο Γκρατς.",
+      "etikett": "als · μία περίοδος στο παρελθόν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0026",
+      "stufe": "A1",
+      "gruppe": "als",
+      "de": "___ ich nach Hause kam, war die Tür offen.",
+      "luecke": "als",
+      "optionen": [
+        "als",
+        "wenn",
+        "ob",
+        "dass"
+      ],
+      "el": "Όταν γύρισα σπίτι, η πόρτα ήταν ανοιχτή.",
+      "etikett": "als · μία φορά στο παρελθόν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0027",
+      "stufe": "A1",
+      "gruppe": "als",
+      "de": "Es hat geschneit, ___ wir in Innsbruck angekommen sind.",
+      "luecke": "als",
+      "optionen": [
+        "wenn",
+        "als",
+        "ob",
+        "dass"
+      ],
+      "el": "Χιόνιζε όταν φτάσαμε στο Ίνσμπρουκ.",
+      "etikett": "als · μία φορά στο παρελθόν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0028",
+      "stufe": "A1",
+      "gruppe": "ob",
+      "de": "Ich weiß nicht, ___ er heute kommt.",
+      "luecke": "ob",
+      "optionen": [
+        "wenn",
+        "ob",
+        "als",
+        "weil"
+      ],
+      "el": "Δεν ξέρω αν έρχεται σήμερα.",
+      "etikett": "ob · αν (έμμεση ερώτηση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0029",
+      "stufe": "A1",
+      "gruppe": "ob",
+      "de": "Kannst du mir sagen, ___ der Zug pünktlich ist?",
+      "luecke": "ob",
+      "optionen": [
+        "dass",
+        "weil",
+        "obwohl",
+        "ob"
+      ],
+      "el": "Μπορείς να μου πεις αν το τρένο είναι στην ώρα του;",
+      "etikett": "ob · αν (έμμεση ερώτηση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0030",
+      "stufe": "A1",
+      "gruppe": "ob",
+      "de": "Sie fragt, ___ wir Lust auf Pizza haben.",
+      "luecke": "ob",
+      "optionen": [
+        "ob",
+        "dass",
+        "weil",
+        "wenn"
+      ],
+      "el": "Ρωτάει αν έχουμε όρεξη για πίτσα.",
+      "etikett": "ob · αν (έμμεση ερώτηση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0031",
+      "stufe": "A1",
+      "gruppe": "obwohl",
+      "de": "Ich gehe spazieren, ___ es kalt ist.",
+      "luecke": "obwohl",
+      "optionen": [
+        "trotzdem",
+        "damit",
+        "denn",
+        "obwohl"
+      ],
+      "el": "Πηγαίνω βόλτα, αν και κάνει κρύο.",
+      "etikett": "obwohl · αν και, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0032",
+      "stufe": "A1",
+      "gruppe": "obwohl",
+      "de": "Er ist sehr müde, ___ er viel geschlafen hat.",
+      "luecke": "obwohl",
+      "optionen": [
+        "weil",
+        "obwohl",
+        "damit",
+        "bis"
+      ],
+      "el": "Είναι πολύ κουρασμένος, αν και κοιμήθηκε πολύ.",
+      "etikett": "obwohl · αν και, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0033",
+      "stufe": "A1",
+      "gruppe": "obwohl",
+      "de": "___ ich sehr müde war, bin ich nicht eingeschlafen.",
+      "luecke": "obwohl",
+      "optionen": [
+        "weil",
+        "damit",
+        "ob",
+        "obwohl"
+      ],
+      "el": "Αν και ήμουν πολύ κουρασμένη, δεν με πήρε ο ύπνος.",
+      "etikett": "obwohl · αν και, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0034",
+      "stufe": "A1",
+      "gruppe": "damit",
+      "de": "Ich spreche langsam, ___ du mich verstehst.",
+      "luecke": "damit",
+      "optionen": [
+        "ob",
+        "damit",
+        "als",
+        "deshalb"
+      ],
+      "el": "Μιλάω αργά για να με καταλαβαίνεις.",
+      "etikett": "damit · σκοπός (για να), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0035",
+      "stufe": "A1",
+      "gruppe": "damit",
+      "de": "Sie schreibt alles auf, ___ sie nichts vergisst.",
+      "luecke": "damit",
+      "optionen": [
+        "denn",
+        "bevor",
+        "ob",
+        "damit"
+      ],
+      "el": "Τα γράφει όλα για να μην ξεχάσει τίποτα.",
+      "etikett": "damit · σκοπός (για να), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0036",
+      "stufe": "A1",
+      "gruppe": "damit",
+      "de": "Ich stelle den Wecker, ___ ich nicht zu spät komme.",
+      "luecke": "damit",
+      "optionen": [
+        "ob",
+        "wenn",
+        "damit",
+        "als"
+      ],
+      "el": "Βάζω το ξυπνητήρι για να μην αργήσω.",
+      "etikett": "damit · σκοπός (για να), το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0037",
+      "stufe": "A1",
+      "gruppe": "bevor",
+      "de": "___ ich schlafen gehe, putze ich die Zähne.",
+      "luecke": "bevor",
+      "optionen": [
+        "nachdem",
+        "während",
+        "bevor",
+        "seit"
+      ],
+      "el": "Πριν πάω για ύπνο, πλένω τα δόντια μου.",
+      "etikett": "bevor · πριν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0038",
+      "stufe": "A1",
+      "gruppe": "bevor",
+      "de": "Ruf mich an, ___ du zu uns kommst.",
+      "luecke": "bevor",
+      "optionen": [
+        "nachdem",
+        "bis",
+        "bevor",
+        "seit"
+      ],
+      "el": "Πάρε με τηλέφωνο πριν έρθεις σε μας.",
+      "etikett": "bevor · πριν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0039",
+      "stufe": "A1",
+      "gruppe": "bevor",
+      "de": "Wir essen noch, ___ der Film beginnt.",
+      "luecke": "bevor",
+      "optionen": [
+        "seit",
+        "nachdem",
+        "damit",
+        "bevor"
+      ],
+      "el": "Τρώμε πρώτα, πριν αρχίσει η ταινία.",
+      "etikett": "bevor · πριν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0040",
+      "stufe": "A1",
+      "gruppe": "nachdem",
+      "de": "___ wir gegessen hatten, gingen wir spazieren.",
+      "luecke": "nachdem",
+      "optionen": [
+        "bevor",
+        "bis",
+        "nachdem",
+        "seit"
+      ],
+      "el": "Αφού φάγαμε, πήγαμε βόλτα.",
+      "etikett": "nachdem · αφού, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0041",
+      "stufe": "A1",
+      "gruppe": "nachdem",
+      "de": "Ich dusche, ___ ich Sport gemacht habe.",
+      "luecke": "nachdem",
+      "optionen": [
+        "bevor",
+        "während",
+        "bis",
+        "nachdem"
+      ],
+      "el": "Κάνω ντους αφού έχω κάνει γυμναστική.",
+      "etikett": "nachdem · αφού, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0042",
+      "stufe": "A1",
+      "gruppe": "während",
+      "de": "Ich höre Musik, ___ ich koche.",
+      "luecke": "während",
+      "optionen": [
+        "deshalb",
+        "während",
+        "ob",
+        "dass"
+      ],
+      "el": "Ακούω μουσική ενώ μαγειρεύω.",
+      "etikett": "während · ενώ, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0043",
+      "stufe": "A1",
+      "gruppe": "während",
+      "de": "___ er arbeitet, spielen die Kinder im Garten.",
+      "luecke": "während",
+      "optionen": [
+        "deshalb",
+        "denn",
+        "während",
+        "ob"
+      ],
+      "el": "Ενώ εκείνος δουλεύει, τα παιδιά παίζουν στον κήπο.",
+      "etikett": "während · ενώ, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0044",
+      "stufe": "A1",
+      "gruppe": "während",
+      "de": "Sie telefoniert, ___ sie im Bus sitzt.",
+      "luecke": "während",
+      "optionen": [
+        "deshalb",
+        "ob",
+        "damit",
+        "während"
+      ],
+      "el": "Μιλάει στο τηλέφωνο ενώ κάθεται στο λεωφορείο.",
+      "etikett": "während · ενώ, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0045",
+      "stufe": "A1",
+      "gruppe": "bis",
+      "de": "Ich warte hier, ___ du kommst.",
+      "luecke": "bis",
+      "optionen": [
+        "seit",
+        "ob",
+        "bis",
+        "obwohl"
+      ],
+      "el": "Περιμένω εδώ μέχρι να έρθεις.",
+      "etikett": "bis · μέχρι να, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0046",
+      "stufe": "A1",
+      "gruppe": "bis",
+      "de": "Bleib im Bett, ___ das Fieber weg ist.",
+      "luecke": "bis",
+      "optionen": [
+        "seit",
+        "ob",
+        "dass",
+        "bis"
+      ],
+      "el": "Μείνε στο κρεβάτι μέχρι να φύγει ο πυρετός.",
+      "etikett": "bis · μέχρι να, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0047",
+      "stufe": "A1",
+      "gruppe": "bis",
+      "de": "Wir lernen, ___ es dunkel wird.",
+      "luecke": "bis",
+      "optionen": [
+        "bis",
+        "denn",
+        "ob",
+        "damit"
+      ],
+      "el": "Διαβάζουμε μέχρι να σκοτεινιάσει.",
+      "etikett": "bis · μέχρι να, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0048",
+      "stufe": "A1",
+      "gruppe": "seit",
+      "de": "Ich lerne Deutsch, ___ ich in Österreich wohne.",
+      "luecke": "seit",
+      "optionen": [
+        "denn",
+        "ob",
+        "dass",
+        "seit"
+      ],
+      "el": "Μαθαίνω γερμανικά από τότε που μένω στην Αυστρία.",
+      "etikett": "seit · από τότε που, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0049",
+      "stufe": "A1",
+      "gruppe": "seit",
+      "de": "___ er Vater ist, schläft er schlecht.",
+      "luecke": "seit",
+      "optionen": [
+        "bis",
+        "damit",
+        "seit",
+        "ob"
+      ],
+      "el": "Από τότε που έγινε πατέρας, κοιμάται άσχημα.",
+      "etikett": "seit · από τότε που, το ρήμα στο τέλος"
+    },
+    {
+      "id": "kn-0050",
+      "stufe": "A1",
+      "gruppe": "deshalb",
+      "de": "Ich habe Hunger, ___ esse ich jetzt etwas.",
+      "luecke": "deshalb",
+      "optionen": [
+        "weil",
+        "denn",
+        "dass",
+        "deshalb"
+      ],
+      "el": "Πεινάω, γι' αυτό τρώω κάτι τώρα.",
+      "etikett": "deshalb · συνέπεια, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0051",
+      "stufe": "A1",
+      "gruppe": "deshalb",
+      "de": "Es regnet stark, ___ bleiben wir zu Hause.",
+      "luecke": "deshalb",
+      "optionen": [
+        "weil",
+        "obwohl",
+        "deshalb",
+        "denn"
+      ],
+      "el": "Βρέχει δυνατά, γι' αυτό μένουμε σπίτι.",
+      "etikett": "deshalb · συνέπεια, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0052",
+      "stufe": "A1",
+      "gruppe": "deshalb",
+      "de": "Mein Handy ist kaputt, ___ rufe ich dich vom Büro an.",
+      "luecke": "deshalb",
+      "optionen": [
+        "denn",
+        "weil",
+        "damit",
+        "deshalb"
+      ],
+      "el": "Το κινητό μου είναι χαλασμένο, γι' αυτό σε παίρνω τηλέφωνο από το γραφείο.",
+      "etikett": "deshalb · συνέπεια, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0053",
+      "stufe": "A1",
+      "gruppe": "trotzdem",
+      "de": "Es ist kalt, ___ gehen wir schwimmen.",
+      "luecke": "trotzdem",
+      "optionen": [
+        "deshalb",
+        "obwohl",
+        "weil",
+        "trotzdem"
+      ],
+      "el": "Κάνει κρύο, παρ' όλα αυτά πάμε για κολύμπι.",
+      "etikett": "trotzdem · παρ' όλα αυτά, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0054",
+      "stufe": "A1",
+      "gruppe": "trotzdem",
+      "de": "Ich bin sehr müde, ___ gehe ich noch zur Party.",
+      "luecke": "trotzdem",
+      "optionen": [
+        "trotzdem",
+        "deshalb",
+        "obwohl",
+        "denn"
+      ],
+      "el": "Είμαι πολύ κουρασμένη, παρ' όλα αυτά πηγαίνω ακόμα στο πάρτι.",
+      "etikett": "trotzdem · παρ' όλα αυτά, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0055",
+      "stufe": "A1",
+      "gruppe": "trotzdem",
+      "de": "Der Test war schwer, ___ hat Eva eine gute Note bekommen.",
+      "luecke": "trotzdem",
+      "optionen": [
+        "deshalb",
+        "weil",
+        "trotzdem",
+        "damit"
+      ],
+      "el": "Το τεστ ήταν δύσκολο, παρ' όλα αυτά η Εύα πήρε καλό βαθμό.",
+      "etikett": "trotzdem · παρ' όλα αυτά, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0056",
+      "stufe": "A1",
+      "gruppe": "dann",
+      "de": "Zuerst esse ich, ___ gehe ich spazieren.",
+      "luecke": "dann",
+      "optionen": [
+        "trotzdem",
+        "weil",
+        "dann",
+        "dass"
+      ],
+      "el": "Πρώτα τρώω, μετά πηγαίνω βόλτα.",
+      "etikett": "dann · έπειτα, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0057",
+      "stufe": "A1",
+      "gruppe": "dann",
+      "de": "Die Kinder baden, ___ gehen sie ins Bett.",
+      "luecke": "dann",
+      "optionen": [
+        "weil",
+        "dann",
+        "trotzdem",
+        "damit"
+      ],
+      "el": "Τα παιδιά κάνουν μπάνιο, μετά πηγαίνουν για ύπνο.",
+      "etikett": "dann · έπειτα, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0058",
+      "stufe": "A1",
+      "gruppe": "dann",
+      "de": "Wir essen, ___ sehen wir einen Film.",
+      "luecke": "dann",
+      "optionen": [
+        "weil",
+        "dass",
+        "ob",
+        "dann"
+      ],
+      "el": "Τρώμε, μετά βλέπουμε μια ταινία.",
+      "etikett": "dann · έπειτα, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0059",
+      "stufe": "A1",
+      "gruppe": "außerdem",
+      "de": "Die Wohnung ist groß, ___ ist sie billig.",
+      "luecke": "außerdem",
+      "optionen": [
+        "deshalb",
+        "denn",
+        "außerdem",
+        "weil"
+      ],
+      "el": "Το διαμέρισμα είναι μεγάλο, επιπλέον είναι φτηνό.",
+      "etikett": "außerdem · επιπλέον, το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "kn-0060",
+      "stufe": "A1",
+      "gruppe": "außerdem",
+      "de": "Ich habe keine Zeit, ___ habe ich keine Lust.",
+      "luecke": "außerdem",
+      "optionen": [
+        "obwohl",
+        "außerdem",
+        "deshalb",
+        "trotzdem"
+      ],
+      "el": "Δεν έχω χρόνο, επιπλέον δεν έχω όρεξη.",
+      "etikett": "außerdem · επιπλέον, το ρήμα στη 2η θέση"
+    }
+  ]
+}

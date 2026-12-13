@@ -1,0 +1,551 @@
+{
+  "saetze": [
+    {
+      "id": "ws-0001",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich bleibe heute zu Hause, ___.",
+      "luecke": "weil ich krank bin",
+      "el": "Μένω σπίτι σήμερα, επειδή είμαι άρρωστη.",
+      "etikett": "weil · το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0002",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich weiß, ___.",
+      "luecke": "dass er morgen kommt",
+      "el": "Ξέρω ότι θα έρθει αύριο.",
+      "etikett": "dass · το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0003",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Wir bleiben zu Hause, ___.",
+      "luecke": "wenn es regnet",
+      "el": "Μένουμε σπίτι, αν βρέχει.",
+      "etikett": "wenn · αν/όταν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0004",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Er geht spazieren, ___.",
+      "luecke": "obwohl es kalt ist",
+      "el": "Πηγαίνει βόλτα, παρόλο που κάνει κρύο.",
+      "etikett": "obwohl · παρόλο που, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0005",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich weiß nicht, ___.",
+      "luecke": "ob sie Zeit hat",
+      "el": "Δεν ξέρω αν έχει χρόνο.",
+      "etikett": "ob · αν (ερώτηση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0006",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich esse etwas, ___.",
+      "luecke": "bevor ich zur Arbeit gehe",
+      "el": "Τρώω κάτι πριν πάω στη δουλειά.",
+      "etikett": "bevor · πριν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0007",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "___, habe ich viel gespielt.",
+      "luecke": "als ich klein war",
+      "el": "Όταν ήμουν μικρή, έπαιζα πολύ.",
+      "etikett": "als · στο παρελθόν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0008",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Sie ist müde, ___.",
+      "luecke": "weil sie schlecht geschlafen hat",
+      "el": "Είναι κουρασμένη, επειδή κοιμήθηκε άσχημα.",
+      "etikett": "weil · το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0009",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich glaube, ___.",
+      "luecke": "dass der Film gut ist",
+      "el": "Νομίζω ότι η ταινία είναι καλή.",
+      "etikett": "dass · το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0010",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Kannst du mir sagen, ___?",
+      "luecke": "wo der Bahnhof ist",
+      "el": "Μπορείς να μου πεις πού είναι ο σταθμός;",
+      "etikett": "wo · ερωτηματική δευτερεύουσα, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0011",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich rufe dich an, ___.",
+      "luecke": "wenn ich zu Hause bin",
+      "el": "Θα σε πάρω τηλέφωνο, όταν είμαι σπίτι.",
+      "etikett": "wenn · όταν/αν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0012",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Er fragt, ___.",
+      "luecke": "ob wir Hunger haben",
+      "el": "Ρωτάει αν πεινάμε.",
+      "etikett": "ob · αν (ερώτηση), το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0013",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Wir fahren ans Meer, ___.",
+      "luecke": "obwohl das Wasser kalt ist",
+      "el": "Πάμε στη θάλασσα, παρόλο που το νερό είναι κρύο.",
+      "etikett": "obwohl · παρόλο που, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0014",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Sie fragt mich, ___.",
+      "luecke": "wann der Zug kommt",
+      "el": "Με ρωτάει πότε έρχεται το τρένο.",
+      "etikett": "wann · ερωτηματική δευτερεύουσα, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0015",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Ich putze mir die Zähne, ___.",
+      "luecke": "bevor ich ins Bett gehe",
+      "el": "Πλένω τα δόντια μου πριν πάω για ύπνο.",
+      "etikett": "bevor · πριν, το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0016",
+      "stufe": "A1",
+      "gruppe": "Nebensatz",
+      "de": "Mein Bruder sagt, ___.",
+      "luecke": "dass er keinen Hunger hat",
+      "el": "Ο αδερφός μου λέει ότι δεν πεινάει.",
+      "etikett": "dass · το ρήμα στο τέλος"
+    },
+    {
+      "id": "ws-0017",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Ich bin krank, ___.",
+      "luecke": "deshalb bleibe ich zu Hause",
+      "el": "Είμαι άρρωστη, γι' αυτό μένω σπίτι.",
+      "etikett": "deshalb · το ρήμα στη 2η θέση",
+      "alternativen": [
+        "ich bleibe deshalb zu Hause"
+      ]
+    },
+    {
+      "id": "ws-0018",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Es regnet. Trotzdem ___.",
+      "luecke": "gehen wir spazieren",
+      "el": "Βρέχει. Παρ' όλα αυτά πηγαίνουμε βόλτα.",
+      "etikett": "trotzdem · το ρήμα στη 2η θέση",
+      "alternativen": []
+    },
+    {
+      "id": "ws-0019",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Zuerst esse ich, ___.",
+      "luecke": "dann gehe ich einkaufen",
+      "el": "Πρώτα τρώω, μετά πηγαίνω για ψώνια.",
+      "etikett": "dann · το ρήμα στη 2η θέση",
+      "alternativen": [
+        "ich gehe dann einkaufen"
+      ]
+    },
+    {
+      "id": "ws-0020",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Wenn ich Zeit habe, ___.",
+      "luecke": "gehe ich spazieren",
+      "el": "Όταν έχω χρόνο, πηγαίνω βόλτα.",
+      "etikett": "Μετά τη δευτερεύουσα πρόταση · πρώτα το ρήμα"
+    },
+    {
+      "id": "ws-0021",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Heute ___.",
+      "luecke": "gehe ich ins Kino",
+      "el": "Σήμερα πηγαίνω σινεμά.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0022",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Am Wochenende ___.",
+      "luecke": "besuche ich meine Oma",
+      "el": "Το Σαββατοκύριακο επισκέπτομαι τη γιαγιά μου.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0023",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Wenn es schneit, ___.",
+      "luecke": "fahren wir Ski",
+      "el": "Όταν χιονίζει, κάνουμε σκι.",
+      "etikett": "Μετά τη δευτερεύουσα πρόταση · πρώτα το ρήμα"
+    },
+    {
+      "id": "ws-0024",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Morgen ___.",
+      "luecke": "kommt meine Freundin zu Besuch",
+      "el": "Αύριο με επισκέπτεται η φίλη μου.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0025",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Weil ich müde bin, ___.",
+      "luecke": "gehe ich früh ins Bett",
+      "el": "Επειδή είμαι κουρασμένη, πηγαίνω νωρίς για ύπνο.",
+      "etikett": "Μετά τη δευτερεύουσα πρόταση · πρώτα το ρήμα"
+    },
+    {
+      "id": "ws-0026",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Nach dem Essen ___.",
+      "luecke": "trinken wir einen Kaffee",
+      "el": "Μετά το φαγητό πίνουμε έναν καφέ.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0027",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Obwohl er Hunger hat, ___.",
+      "luecke": "isst er nichts",
+      "el": "Παρόλο που πεινάει, δεν τρώει τίποτα.",
+      "etikett": "Μετά τη δευτερεύουσα πρόταση · πρώτα το ρήμα"
+    },
+    {
+      "id": "ws-0028",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Im Sommer ___.",
+      "luecke": "fahren wir nach Griechenland",
+      "el": "Το καλοκαίρι πηγαίνουμε στην Ελλάδα.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0029",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Als wir ankamen, ___.",
+      "luecke": "war es schon dunkel",
+      "el": "Όταν φτάσαμε, ήταν ήδη σκοτάδι.",
+      "etikett": "Μετά τη δευτερεύουσα πρόταση · πρώτα το ρήμα"
+    },
+    {
+      "id": "ws-0030",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Am Montag ___.",
+      "luecke": "hat meine Schwester Geburtstag",
+      "el": "Τη Δευτέρα έχει γενέθλια η αδερφή μου.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0031",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Wenn du willst, ___.",
+      "luecke": "können wir zusammen essen",
+      "el": "Αν θέλεις, μπορούμε να φάμε μαζί.",
+      "etikett": "Μετά τη δευτερεύουσα πρόταση · πρώτα το ρήμα"
+    },
+    {
+      "id": "ws-0032",
+      "stufe": "A1",
+      "gruppe": "Verb an 2. Stelle",
+      "de": "Jeden Morgen ___.",
+      "luecke": "trinke ich einen Tee",
+      "el": "Κάθε πρωί πίνω ένα τσάι.",
+      "etikett": "Μετά από χρονικό προσδιορισμό · το ρήμα στη 2η θέση"
+    },
+    {
+      "id": "ws-0033",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Ich ___.",
+      "luecke": "stehe um sieben auf",
+      "el": "Σηκώνομαι στις εφτά.",
+      "etikett": "Χωριζόμενο ρήμα · το πρόθεμα στο τέλος"
+    },
+    {
+      "id": "ws-0034",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Wir ___.",
+      "luecke": "wollen Pizza essen",
+      "el": "Θέλουμε να φάμε πίτσα.",
+      "etikett": "Modalverb · το απαρέμφατο στο τέλος"
+    },
+    {
+      "id": "ws-0035",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Er ___.",
+      "luecke": "hat einen Kuchen gebacken",
+      "el": "Έψησε ένα κέικ.",
+      "etikett": "Perfekt · η μετοχή στο τέλος"
+    },
+    {
+      "id": "ws-0036",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Meine Mutter ___.",
+      "luecke": "ruft mich an",
+      "el": "Η μητέρα μου με παίρνει τηλέφωνο.",
+      "etikett": "Χωριζόμενο ρήμα · το πρόθεμα στο τέλος"
+    },
+    {
+      "id": "ws-0037",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Kannst du bitte ___?",
+      "luecke": "das Fenster aufmachen",
+      "el": "Μπορείς, σε παρακαλώ, να ανοίξεις το παράθυρο;",
+      "etikett": "Modalverb · το απαρέμφατο στο τέλος"
+    },
+    {
+      "id": "ws-0038",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Wir haben gestern ___.",
+      "luecke": "einen Film gesehen",
+      "el": "Χθες είδαμε μια ταινία.",
+      "etikett": "Perfekt · η μετοχή στο τέλος"
+    },
+    {
+      "id": "ws-0039",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Ich möchte ___.",
+      "luecke": "einen Kaffee trinken",
+      "el": "Θα ήθελα να πιω έναν καφέ.",
+      "etikett": "Modalverb · το απαρέμφατο στο τέλος"
+    },
+    {
+      "id": "ws-0040",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Sie ___.",
+      "luecke": "ist nach Wien gefahren",
+      "el": "Πήγε στη Βιέννη.",
+      "etikett": "Perfekt · η μετοχή στο τέλος"
+    },
+    {
+      "id": "ws-0041",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Der Zug ___.",
+      "luecke": "kommt um acht Uhr an",
+      "el": "Το τρένο φτάνει στις οχτώ.",
+      "etikett": "Χωριζόμενο ρήμα · το πρόθεμα στο τέλος"
+    },
+    {
+      "id": "ws-0042",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Er muss heute ___.",
+      "luecke": "die Hausaufgaben machen",
+      "el": "Πρέπει να κάνει σήμερα τα μαθήματά του.",
+      "etikett": "Modalverb · το απαρέμφατο στο τέλος"
+    },
+    {
+      "id": "ws-0043",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Ich habe ___.",
+      "luecke": "meine Tasche vergessen",
+      "el": "Ξέχασα την τσάντα μου.",
+      "etikett": "Perfekt · η μετοχή στο τέλος"
+    },
+    {
+      "id": "ws-0044",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Hier ___.",
+      "luecke": "darfst du nicht rauchen",
+      "el": "Εδώ δεν επιτρέπεται να καπνίζεις.",
+      "etikett": "Modalverb · το απαρέμφατο στο τέλος"
+    },
+    {
+      "id": "ws-0045",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Wir ___.",
+      "luecke": "steigen in Wien um",
+      "el": "Αλλάζουμε τρένο στη Βιέννη.",
+      "etikett": "Χωριζόμενο ρήμα · το πρόθεμα στο τέλος"
+    },
+    {
+      "id": "ws-0046",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Hast du ___?",
+      "luecke": "deine Hausaufgaben gemacht",
+      "el": "Έκανες τα μαθήματά σου;",
+      "etikett": "Perfekt · η μετοχή στο τέλος"
+    },
+    {
+      "id": "ws-0047",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Die Kinder ___.",
+      "luecke": "haben im Garten gespielt",
+      "el": "Τα παιδιά έπαιξαν στον κήπο.",
+      "etikett": "Perfekt · η μετοχή στο τέλος"
+    },
+    {
+      "id": "ws-0048",
+      "stufe": "A1",
+      "gruppe": "Satzklammer",
+      "de": "Ich will morgen ___.",
+      "luecke": "um sechs Uhr aufstehen",
+      "el": "Θέλω να σηκωθώ αύριο στις έξι.",
+      "etikett": "Modalverb · το απαρέμφατο στο τέλος"
+    },
+    {
+      "id": "ws-0049",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Ich gehe zum Bäcker, ___.",
+      "luecke": "um Brot zu kaufen",
+      "el": "Πηγαίνω στον φούρνο για να αγοράσω ψωμί.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0050",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Er lernt Deutsch, ___.",
+      "luecke": "um in Wien zu arbeiten",
+      "el": "Μαθαίνει γερμανικά για να δουλέψει στη Βιέννη.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0051",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Wir fahren nach Wien, ___.",
+      "luecke": "um meine Tante zu besuchen",
+      "el": "Πάμε στη Βιέννη για να επισκεφτούμε τη θεία μου.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0052",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Sie nimmt den Bus, ___.",
+      "luecke": "um pünktlich zu sein",
+      "el": "Παίρνει το λεωφορείο για να είναι στην ώρα της.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0053",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Ich spare Geld, ___.",
+      "luecke": "um ein Auto zu kaufen",
+      "el": "Μαζεύω χρήματα για να αγοράσω αυτοκίνητο.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0054",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Ich gehe in die Küche, ___.",
+      "luecke": "um Wasser zu holen",
+      "el": "Πηγαίνω στην κουζίνα για να φέρω νερό.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0055",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Er ruft sie an, ___.",
+      "luecke": "um sie einzuladen",
+      "el": "Της τηλεφωνεί για να την προσκαλέσει.",
+      "etikett": "um … zu · το zu μέσα στο χωριζόμενο ρήμα (einzuladen)"
+    },
+    {
+      "id": "ws-0056",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Wir gehen ins Café, ___.",
+      "luecke": "um einen Kaffee zu trinken",
+      "el": "Πηγαίνουμε στο καφέ για να πιούμε έναν καφέ.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0057",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Sie fährt nach Hause, ___.",
+      "luecke": "um ihre Eltern zu sehen",
+      "el": "Πηγαίνει σπίτι για να δει τους γονείς της.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0058",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Ich stehe früh auf, ___.",
+      "luecke": "um den Bus zu erreichen",
+      "el": "Σηκώνομαι νωρίς για να προλάβω το λεωφορείο.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0059",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Man braucht Geld, ___.",
+      "luecke": "um ein Haus zu kaufen",
+      "el": "Χρειάζεται κανείς χρήματα για να αγοράσει σπίτι.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    },
+    {
+      "id": "ws-0060",
+      "stufe": "A1",
+      "gruppe": "um zu",
+      "de": "Ich öffne das Fenster, ___.",
+      "luecke": "um frische Luft zu bekommen",
+      "el": "Ανοίγω το παράθυρο για να πάρω καθαρό αέρα.",
+      "etikett": "um … zu · το zu πριν από το απαρέμφατο"
+    }
+  ]
+}

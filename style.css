@@ -401,6 +401,7 @@ button.switch[aria-checked="true"] .switch-track::after { transform: translateX(
 button.verb-link { display: flex; flex-direction: column; align-items: flex-start; width: 100%; margin: -8px 0 20px; text-align: left; color: var(--accent); font-weight: 600; }
 .verb-link-sub { color: var(--muted); font-size: 14px; font-weight: 400; }
 button.verb-link.faelle-link { margin-top: -12px; }
+button.verb-link.grammar-row { margin: 0 0 10px; min-height: 56px; }
 .verb-next { margin: 0 0 10px; font-size: 19px; font-weight: 700; }
 .verb-due-total { margin: -10px 0 16px; font-size: 15px; }
 

@@ -23,6 +23,41 @@ export function caseOf(etikett) {
 // Gemeinsame Prüfung; `kind` beschreibt die Eigenheiten (Fälle oder Adjektive).
 const CASE_KIND = { idPattern: ID_PATTERN, idForm: 'f-0001', ref: 'nomen' };
 const ADJ_KIND = { idPattern: ADJ_ID_PATTERN, idForm: 'j-0001', ref: 'karte', adjective: true };
+const BUILD_FORBIDDEN = /[.,;!?]/;
+
+/** Beschreibt eine Übung der Art „wahl“ (Lücke mit 2 bis 4 Optionen). */
+export const choiceKind = (idPattern, idForm) => ({ idPattern, idForm, ref: 'gruppe', plain: true });
+/** Beschreibt eine Übung der Art „bauen“ (Wörter in die richtige Reihenfolge bringen). */
+export const buildKind = (idPattern, idForm) => ({ idPattern, idForm, ref: 'gruppe', plain: true, build: true });
+
+const wordsOf = (text) => text.split(' ');
+const sortedWords = (words) => [...words].sort().join('\u0000');
+
+// Felder der Art „bauen“: keine Optionen, 3 bis 6 Wörter ohne Satzzeichen, Alternativen mit denselben Wörtern.
+function validateBuildFields(satz, label) {
+  const errors = [];
+  if (satz.optionen !== undefined) errors.push(`${label}: "optionen" ist bei dieser Übung nicht erlaubt.`);
+  if (!isFilled(satz.luecke)) return errors;
+  const words = wordsOf(satz.luecke);
+  if (words.some((w) => w === '' || w !== w.trim())) {
+    errors.push(`${label}: "luecke" muss aus Wörtern bestehen, getrennt durch einzelne Leerzeichen.`);
+    return errors;
+  }
+  if (words.length < 3 || words.length > 6) errors.push(`${label}: "luecke" braucht 3 bis 6 Wörter, nicht ${words.length}.`);
+  if (BUILD_FORBIDDEN.test(satz.luecke)) errors.push(`${label}: "luecke" darf keine Satzzeichen (. , ; ! ?) enthalten.`);
+  if (satz.alternativen === undefined) return errors;
+  if (!Array.isArray(satz.alternativen) || !satz.alternativen.every((a) => typeof a === 'string')) {
+    errors.push(`${label}: "alternativen" muss eine Liste von Texten sein.`);
+    return errors;
+  }
+  satz.alternativen.forEach((alt, i) => {
+    if (alt === satz.luecke) errors.push(`${label}: Alternative ${i + 1} ist gleich "luecke".`);
+    else if (sortedWords(wordsOf(alt)) !== sortedWords(words)) {
+      errors.push(`${label}: Alternative ${i + 1} hat nicht genau die Wörter von "luecke".`);
+    }
+  });
+  return errors;
+}
 
 function validateSatz(satz, index, seenIds, kind = CASE_KIND) {
   if (satz === null || typeof satz !== 'object' || Array.isArray(satz)) {
@@ -47,15 +82,20 @@ function validateSatz(satz, index, seenIds, kind = CASE_KIND) {
   if (kind.adjective && !DECLENSIONS.includes(satz.deklination)) {
     errors.push(`${label}: deklination muss ${DECLENSIONS.join(', ')} sein.`);
   }
-  if (isFilled(satz.etikett) && !caseOf(satz.etikett)) {
+  if (!kind.plain && isFilled(satz.etikett) && !caseOf(satz.etikett)) {
     errors.push(`${label}: etikett muss mit einem Fall beginnen (${CASES.join(', ')}).`);
+  }
+  if (kind.build) {
+    errors.push(...validateBuildFields(satz, label));
+    return errors;
   }
   if (!Array.isArray(satz.optionen)) {
     errors.push(`${label}: "optionen" fehlt oder ist keine Liste.`);
     return errors;
   }
-  if (kind.adjective ? satz.optionen.length !== 4 : satz.optionen.length < 3 || satz.optionen.length > 4) {
-    errors.push(`${label}: "optionen" braucht ${kind.adjective ? 'genau 4' : '3 oder 4'} Einträge.`);
+  if (kind.plain ? satz.optionen.length < 2 || satz.optionen.length > 4
+    : kind.adjective ? satz.optionen.length !== 4 : satz.optionen.length < 3 || satz.optionen.length > 4) {
+    errors.push(`${label}: "optionen" braucht ${kind.plain ? '2 bis 4' : kind.adjective ? 'genau 4' : '3 oder 4'} Einträge.`);
   }
   if (kind.adjective && [satz.luecke, ...satz.optionen].some((v) => typeof v === 'string' && /\s/.test(v.trim()))) {
     errors.push(`${label}: "luecke" und jede Option müssen ein einzelnes Wort sein.`);
@@ -74,6 +114,14 @@ function validateSatz(satz, index, seenIds, kind = CASE_KIND) {
     errors.push(`${label}: "luecke" muss genau einmal in "optionen" stehen.`);
   }
   return errors;
+}
+
+/** Prüft die Sätze einer Übung der Art „wahl“ oder „bauen“ (kind aus choiceKind bzw. buildKind). */
+export function validateExercise(data, kind, name) {
+  if (data === null || typeof data !== 'object' || Array.isArray(data)) return [`${name}: Datei ist kein Objekt.`];
+  if (!Array.isArray(data.saetze)) return [`${name}: "saetze" fehlt oder ist keine Liste.`];
+  const seenIds = new Set();
+  return data.saetze.flatMap((satz, index) => validateSatz(satz, index, seenIds, kind));
 }
 
 /** Prüft faelle.json. Gibt deutsche Fehlertexte zurück; leer heißt gültig. */
@@ -155,7 +203,7 @@ export function checkAdjectiveReferences(saetze, cards) {
   return errors;
 }
 
-async function loadSentences(fetchJson, datei, validate) {
+export async function loadSentences(fetchJson, datei, validate) {
   try {
     const data = await fetchJson(`daten/${datei}`);
     const problems = validate(data);
@@ -173,8 +221,8 @@ export const loadCases = (fetchJson) => loadSentences(fetchJson, 'faelle.json', 
 /** Lädt daten/adjektive.json. Fehler landen in `fehler`, `saetze` ist dann leer. */
 export const loadAdjectives = (fetchJson) => loadSentences(fetchJson, 'adjektive.json', validateAdjectives);
 
-/** Wovon es je Runde nur eine neue Aufgabe gibt: die Karte (Adjektive) oder das Nomen (Fälle). */
-const subjectOf = (satz) => satz.karte ?? satz.nomen;
+/** Wovon es je Runde nur eine neue Aufgabe gibt: die Karte (Adjektive), das Nomen (Fälle) oder die Gruppe. */
+const subjectOf = (satz) => satz.karte ?? satz.nomen ?? satz.gruppe;
 
 /** Alle angebotenen Sätze bis zur eingestellten Stufe, in Dateireihenfolge. */
 export function caseItems(saetze, state) {
@@ -252,4 +300,36 @@ export function germanCaseName(etikett) {
   const name = GERMAN_CASES[caseOf(etikett)];
   if (!name) return '';
   return `${name} ${/πληθυντικός/.test(etikett) ? 'Plural' : 'Singular'}`;
+}
+
+/** Die Wörter der Lösung in der Reihenfolge von `luecke`. */
+export const solutionWords = (satz) => wordsOf(satz.luecke);
+
+/** Ist die Reihenfolge (Liste von Wörtern) die Lösung oder eine der Alternativen? Wort für Wort, exakt. */
+export function checkOrder(satz, words) {
+  return [satz.luecke, ...(satz.alternativen ?? [])].some((ok) => {
+    const target = wordsOf(ok);
+    return target.length === words.length && target.every((w, i) => w === words[i]);
+  });
+}
+
+/**
+ * Die Wörter von `luecke` gemischt (rng liefert Zahlen in [0, 1)). Das Ergebnis ist nie eine richtige
+ * Reihenfolge, solange eine falsche möglich ist (mindestens zwei verschiedene Wörter).
+ */
+export function shuffleWords(satz, rng) {
+  const out = solutionWords(satz);
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  for (let turn = 1; turn < out.length && checkOrder(satz, out); turn++) out.push(out.shift());
+  // Every rotation can be an accepted order: then swap pairs until the order is wrong.
+  for (let i = 0; i < out.length && checkOrder(satz, out); i++) {
+    for (let j = i + 1; j < out.length && checkOrder(satz, out); j++) {
+      [out[i], out[j]] = [out[j], out[i]];
+      if (checkOrder(satz, out)) [out[i], out[j]] = [out[j], out[i]];
+    }
+  }
+  return out;
 }

@@ -1,0 +1,904 @@
+{
+  "saetze": [
+    {
+      "id": "ba-0001",
+      "stufe": "A1",
+      "gruppe": "ein",
+      "de": "Dort steht ___ Auto.",
+      "luecke": "ein rotes",
+      "optionen": [
+        "ein rotes",
+        "einen roten",
+        "eine rote",
+        "einem roten"
+      ],
+      "el": "Εκεί είναι παρκαρισμένο ένα κόκκινο αυτοκίνητο.",
+      "etikett": "Ονομαστική · ουδέτερο"
+    },
+    {
+      "id": "ba-0002",
+      "stufe": "A1",
+      "gruppe": "ein",
+      "de": "Ich brauche ___ Regenschirm.",
+      "luecke": "einen praktischen",
+      "optionen": [
+        "einen praktischen",
+        "ein praktischer",
+        "eine praktische",
+        "einem praktischen"
+      ],
+      "el": "Χρειάζομαι μια πρακτική ομπρέλα.",
+      "etikett": "Αιτιατική · αρσενικό"
+    },
+    {
+      "id": "ba-0003",
+      "stufe": "A1",
+      "gruppe": "ein",
+      "de": "Sie wohnt in ___ Stadt.",
+      "luecke": "einer ruhigen",
+      "optionen": [
+        "einer ruhigen",
+        "eine ruhige",
+        "einen ruhigen",
+        "ein ruhiger"
+      ],
+      "el": "Μένει σε μια ήσυχη πόλη.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0004",
+      "stufe": "A1",
+      "gruppe": "ein",
+      "de": "___ Freundin besucht mich morgen.",
+      "luecke": "eine kluge",
+      "optionen": [
+        "eine kluge",
+        "einer klugen",
+        "einen klugen",
+        "ein kluger"
+      ],
+      "el": "Μια έξυπνη φίλη με επισκέπτεται αύριο.",
+      "etikett": "Ονομαστική · θηλυκό"
+    },
+    {
+      "id": "ba-0005",
+      "stufe": "A1",
+      "gruppe": "ein",
+      "de": "Ich helfe ___ Kind.",
+      "luecke": "einem fremden",
+      "optionen": [
+        "einem fremden",
+        "ein fremdes",
+        "einen fremden",
+        "einer fremden"
+      ],
+      "el": "Βοηθώ ένα ξένο παιδί.",
+      "etikett": "Δοτική · ουδέτερο"
+    },
+    {
+      "id": "ba-0006",
+      "stufe": "A1",
+      "gruppe": "ein",
+      "de": "Er trinkt ___ Tasse Tee.",
+      "luecke": "eine heiße",
+      "optionen": [
+        "eine heiße",
+        "ein heißer",
+        "einen heißen",
+        "einer heißen"
+      ],
+      "el": "Πίνει ένα ζεστό φλιτζάνι τσάι.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0007",
+      "stufe": "A1",
+      "gruppe": "kein",
+      "de": "Er hat ___ Schuhe.",
+      "luecke": "keine braunen",
+      "optionen": [
+        "keine braunen",
+        "kein braunes",
+        "keinen braunen",
+        "keiner braunen"
+      ],
+      "el": "Δεν έχει καφέ παπούτσια.",
+      "etikett": "Αιτιατική · πληθυντικός"
+    },
+    {
+      "id": "ba-0008",
+      "stufe": "A1",
+      "gruppe": "kein",
+      "de": "Hier steht ___ Tisch.",
+      "luecke": "kein runder",
+      "optionen": [
+        "kein runder",
+        "keinen runden",
+        "keine runde",
+        "keinem runden"
+      ],
+      "el": "Εδώ δεν υπάρχει κανένα στρογγυλό τραπέζι.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0009",
+      "stufe": "A1",
+      "gruppe": "kein",
+      "de": "Er arbeitet bei ___ Firma.",
+      "luecke": "keiner großen",
+      "optionen": [
+        "keiner großen",
+        "keine große",
+        "keinen großen",
+        "kein großer"
+      ],
+      "el": "Δεν δουλεύει σε καμία μεγάλη εταιρεία.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0010",
+      "stufe": "A1",
+      "gruppe": "kein",
+      "de": "Ich sehe ___ Katze.",
+      "luecke": "keine schwarze",
+      "optionen": [
+        "keine schwarze",
+        "keiner schwarzen",
+        "keinen schwarzen",
+        "kein schwarzer"
+      ],
+      "el": "Δεν βλέπω καμία μαύρη γάτα.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0011",
+      "stufe": "A1",
+      "gruppe": "kein",
+      "de": "Er wohnt in ___ Haus.",
+      "luecke": "keinem teuren",
+      "optionen": [
+        "keinem teuren",
+        "kein teures",
+        "keinen teuren",
+        "keiner teuren"
+      ],
+      "el": "Δεν μένει σε κανένα ακριβό σπίτι.",
+      "etikett": "Δοτική · ουδέτερο"
+    },
+    {
+      "id": "ba-0012",
+      "stufe": "A1",
+      "gruppe": "kein",
+      "de": "Leider sind ___ Plätze frei.",
+      "luecke": "keine guten",
+      "optionen": [
+        "keine guten",
+        "kein gutes",
+        "keinen guten",
+        "keiner guten"
+      ],
+      "el": "Δυστυχώς δεν υπάρχουν καλές θέσεις ελεύθερες.",
+      "etikett": "Ονομαστική · πληθυντικός"
+    },
+    {
+      "id": "ba-0013",
+      "stufe": "A1",
+      "gruppe": "mein",
+      "de": "___ Bruder spielt gern Fußball.",
+      "luecke": "mein lustiger",
+      "optionen": [
+        "mein lustiger",
+        "meinen lustigen",
+        "meine lustige",
+        "meinem lustigen"
+      ],
+      "el": "Στον αστείο αδελφό μου αρέσει να παίζει ποδόσφαιρο.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0014",
+      "stufe": "A1",
+      "gruppe": "mein",
+      "de": "Ich repariere ___ Handy.",
+      "luecke": "mein kaputtes",
+      "optionen": [
+        "mein kaputtes",
+        "meinen kaputten",
+        "meine kaputte",
+        "meinem kaputten"
+      ],
+      "el": "Επισκευάζω το χαλασμένο κινητό μου.",
+      "etikett": "Αιτιατική · ουδέτερο"
+    },
+    {
+      "id": "ba-0015",
+      "stufe": "A1",
+      "gruppe": "mein",
+      "de": "Ich wohne bei ___ Onkel.",
+      "luecke": "meinem alten",
+      "optionen": [
+        "meinem alten",
+        "mein alter",
+        "meinen alten",
+        "meiner alten"
+      ],
+      "el": "Μένω στον ηλικιωμένο θείο μου.",
+      "etikett": "Δοτική · αρσενικό"
+    },
+    {
+      "id": "ba-0016",
+      "stufe": "A1",
+      "gruppe": "mein",
+      "de": "Ich besuche ___ Großmutter.",
+      "luecke": "meine liebe",
+      "optionen": [
+        "meine liebe",
+        "meiner lieben",
+        "meinen lieben",
+        "mein lieber"
+      ],
+      "el": "Επισκέπτομαι την αγαπημένη μου γιαγιά.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0017",
+      "stufe": "A1",
+      "gruppe": "mein",
+      "de": "Ich spiele mit ___ Freunden.",
+      "luecke": "meinen neuen",
+      "optionen": [
+        "meinen neuen",
+        "meine neue",
+        "meinem neuen",
+        "meiner neuen"
+      ],
+      "el": "Παίζω με τους καινούργιους φίλους μου.",
+      "etikett": "Δοτική · πληθυντικός"
+    },
+    {
+      "id": "ba-0018",
+      "stufe": "A1",
+      "gruppe": "mein",
+      "de": "___ Eltern wohnen in Wien.",
+      "luecke": "meine netten",
+      "optionen": [
+        "meine netten",
+        "meinen netten",
+        "mein netter",
+        "meiner netten"
+      ],
+      "el": "Οι ευγενικοί γονείς μου μένουν στη Βιέννη.",
+      "etikett": "Ονομαστική · πληθυντικός"
+    },
+    {
+      "id": "ba-0019",
+      "stufe": "A1",
+      "gruppe": "dein",
+      "de": "Ich mag ___ Hut.",
+      "luecke": "deinen blauen",
+      "optionen": [
+        "deinen blauen",
+        "dein blauer",
+        "deine blaue",
+        "deinem blauen"
+      ],
+      "el": "Μου αρέσει το μπλε καπέλο σου.",
+      "etikett": "Αιτιατική · αρσενικό"
+    },
+    {
+      "id": "ba-0020",
+      "stufe": "A1",
+      "gruppe": "dein",
+      "de": "___ Tasche steht im Flur.",
+      "luecke": "deine schwere",
+      "optionen": [
+        "deine schwere",
+        "deiner schweren",
+        "deinen schweren",
+        "dein schwerer"
+      ],
+      "el": "Η βαριά τσάντα σου είναι στον διάδρομο.",
+      "etikett": "Ονομαστική · θηλυκό"
+    },
+    {
+      "id": "ba-0021",
+      "stufe": "A1",
+      "gruppe": "dein",
+      "de": "Ich fahre mit ___ Auto.",
+      "luecke": "deinem bequemen",
+      "optionen": [
+        "deinem bequemen",
+        "dein bequemes",
+        "deinen bequemen",
+        "deiner bequemen"
+      ],
+      "el": "Πηγαίνω με το άνετο αυτοκίνητό σου.",
+      "etikett": "Δοτική · ουδέτερο"
+    },
+    {
+      "id": "ba-0022",
+      "stufe": "A1",
+      "gruppe": "dein",
+      "de": "Ich spreche gern mit ___ Schwester.",
+      "luecke": "deiner klugen",
+      "optionen": [
+        "deiner klugen",
+        "deine kluge",
+        "deinen klugen",
+        "dein kluger"
+      ],
+      "el": "Μου αρέσει να μιλάω με την έξυπνη αδελφή σου.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0023",
+      "stufe": "A1",
+      "gruppe": "dein",
+      "de": "Ich lese gern ___ Bücher.",
+      "luecke": "deine spannenden",
+      "optionen": [
+        "deine spannenden",
+        "deinen spannenden",
+        "deiner spannenden",
+        "dein spannendes"
+      ],
+      "el": "Μου αρέσει να διαβάζω τα συναρπαστικά βιβλία σου.",
+      "etikett": "Αιτιατική · πληθυντικός"
+    },
+    {
+      "id": "ba-0024",
+      "stufe": "A1",
+      "gruppe": "dein",
+      "de": "___ Mantel hängt im Flur.",
+      "luecke": "dein dicker",
+      "optionen": [
+        "dein dicker",
+        "deinen dicken",
+        "deine dicke",
+        "deinem dicken"
+      ],
+      "el": "Το χοντρό παλτό σου κρέμεται στον διάδρομο.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0025",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "Ich kenne ___ Bruder.",
+      "luecke": "seinen starken",
+      "optionen": [
+        "seinen starken",
+        "sein starker",
+        "seine starke",
+        "seinem starken"
+      ],
+      "el": "Γνωρίζω τον δυνατό αδελφό του.",
+      "etikett": "Αιτιατική · αρσενικό"
+    },
+    {
+      "id": "ba-0026",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "Er wohnt bei ___ Tante.",
+      "luecke": "seiner reichen",
+      "optionen": [
+        "seiner reichen",
+        "seine reiche",
+        "seinen reichen",
+        "sein reicher"
+      ],
+      "el": "Μένει στην πλούσια θεία του.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0027",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "___ Fahrrad ist kaputt.",
+      "luecke": "sein grünes",
+      "optionen": [
+        "sein grünes",
+        "seinen grünen",
+        "seine grüne",
+        "seinem grünen"
+      ],
+      "el": "Το πράσινο ποδήλατό του είναι χαλασμένο.",
+      "etikett": "Ονομαστική · ουδέτερο"
+    },
+    {
+      "id": "ba-0028",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "Er repariert ___ Uhr.",
+      "luecke": "seine silberne",
+      "optionen": [
+        "seine silberne",
+        "seiner silbernen",
+        "seinen silbernen",
+        "sein silberner"
+      ],
+      "el": "Επισκευάζει το ασημένιο ρολόι του.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0029",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "Er erzählt von ___ Kindern.",
+      "luecke": "seinen kleinen",
+      "optionen": [
+        "seinen kleinen",
+        "seine kleine",
+        "seinem kleinen",
+        "seiner kleinen"
+      ],
+      "el": "Μιλάει για τα μικρά παιδιά του.",
+      "etikett": "Δοτική · πληθυντικός"
+    },
+    {
+      "id": "ba-0030",
+      "stufe": "A1",
+      "gruppe": "sein",
+      "de": "___ Chef kommt aus Italien.",
+      "luecke": "sein junger",
+      "optionen": [
+        "sein junger",
+        "seinen jungen",
+        "seine junge",
+        "seinem jungen"
+      ],
+      "el": "Ο νεαρός προϊστάμενός του είναι από την Ιταλία.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0031",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Sie liebt ___ Baby.",
+      "luecke": "ihr süßes",
+      "optionen": [
+        "ihr süßes",
+        "ihren süßen",
+        "ihre süße",
+        "ihrem süßen"
+      ],
+      "el": "Αγαπά το γλυκό μωρό της.",
+      "etikett": "Αιτιατική · ουδέτερο"
+    },
+    {
+      "id": "ba-0032",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Sie telefoniert mit ___ Vater.",
+      "luecke": "ihrem kranken",
+      "optionen": [
+        "ihrem kranken",
+        "ihr kranker",
+        "ihren kranken",
+        "ihrer kranken"
+      ],
+      "el": "Μιλάει στο τηλέφωνο με τον άρρωστο πατέρα της.",
+      "etikett": "Δοτική · αρσενικό"
+    },
+    {
+      "id": "ba-0033",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "___ Mutter arbeitet im Krankenhaus.",
+      "luecke": "ihre fleißige",
+      "optionen": [
+        "ihre fleißige",
+        "ihrer fleißigen",
+        "ihren fleißigen",
+        "ihr fleißiger"
+      ],
+      "el": "Η εργατική μητέρα της δουλεύει στο νοσοκομείο.",
+      "etikett": "Ονομαστική · θηλυκό"
+    },
+    {
+      "id": "ba-0034",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Sie besucht ___ Freunde.",
+      "luecke": "ihre alten",
+      "optionen": [
+        "ihre alten",
+        "ihren alten",
+        "ihrem alten",
+        "ihr altes"
+      ],
+      "el": "Επισκέπτεται τους παλιούς φίλους της.",
+      "etikett": "Αιτιατική · πληθυντικός"
+    },
+    {
+      "id": "ba-0035",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Sie schenkt ___ Tochter ein Buch.",
+      "luecke": "ihrer kleinen",
+      "optionen": [
+        "ihrer kleinen",
+        "ihre kleine",
+        "ihren kleinen",
+        "ihr kleiner"
+      ],
+      "el": "Χαρίζει ένα βιβλίο στη μικρή κόρη της.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0036",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "___ Haus liegt am See.",
+      "luecke": "ihr neues",
+      "optionen": [
+        "ihr neues",
+        "ihren neuen",
+        "ihre neue",
+        "ihrem neuen"
+      ],
+      "el": "Το καινούργιο σπίτι της βρίσκεται δίπλα στη λίμνη.",
+      "etikett": "Ονομαστική · ουδέτερο"
+    },
+    {
+      "id": "ba-0037",
+      "stufe": "A1",
+      "gruppe": "unser",
+      "de": "___ Hund schläft im Wohnzimmer.",
+      "luecke": "unser müder",
+      "optionen": [
+        "unser müder",
+        "unseren müden",
+        "unsere müde",
+        "unserem müden"
+      ],
+      "el": "Ο κουρασμένος σκύλος μας κοιμάται στο σαλόνι.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0038",
+      "stufe": "A1",
+      "gruppe": "unser",
+      "de": "Wir lieben ___ Wohnung.",
+      "luecke": "unsere gemütliche",
+      "optionen": [
+        "unsere gemütliche",
+        "unserer gemütlichen",
+        "unseren gemütlichen",
+        "unser gemütlicher"
+      ],
+      "el": "Αγαπάμε το άνετο διαμέρισμά μας.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0039",
+      "stufe": "A1",
+      "gruppe": "unser",
+      "de": "Wir wohnen in ___ Haus.",
+      "luecke": "unserem eigenen",
+      "optionen": [
+        "unserem eigenen",
+        "unser eigenes",
+        "unseren eigenen",
+        "unserer eigenen"
+      ],
+      "el": "Μένουμε στο δικό μας σπίτι.",
+      "etikett": "Δοτική · ουδέτερο"
+    },
+    {
+      "id": "ba-0040",
+      "stufe": "A1",
+      "gruppe": "unser",
+      "de": "___ Kinder spielen im Garten.",
+      "luecke": "unsere frechen",
+      "optionen": [
+        "unsere frechen",
+        "unseren frechen",
+        "unserem frechen",
+        "unser freches"
+      ],
+      "el": "Τα άτακτα παιδιά μας παίζουν στον κήπο.",
+      "etikett": "Ονομαστική · πληθυντικός"
+    },
+    {
+      "id": "ba-0041",
+      "stufe": "A1",
+      "gruppe": "unser",
+      "de": "Wir fahren zu ___ Opa.",
+      "luecke": "unserem alten",
+      "optionen": [
+        "unserem alten",
+        "unser alter",
+        "unseren alten",
+        "unserer alten"
+      ],
+      "el": "Πηγαίνουμε στον ηλικιωμένο παππού μας.",
+      "etikett": "Δοτική · αρσενικό"
+    },
+    {
+      "id": "ba-0042",
+      "stufe": "A1",
+      "gruppe": "unser",
+      "de": "Wir laden ___ Freunde ein.",
+      "luecke": "unsere neuen",
+      "optionen": [
+        "unsere neuen",
+        "unseren neuen",
+        "unserem neuen",
+        "unser neues"
+      ],
+      "el": "Προσκαλούμε τους καινούργιους φίλους μας.",
+      "etikett": "Αιτιατική · πληθυντικός"
+    },
+    {
+      "id": "ba-0043",
+      "stufe": "A1",
+      "gruppe": "euer",
+      "de": "Ich mag ___ Teppich.",
+      "luecke": "euren weichen",
+      "optionen": [
+        "euren weichen",
+        "euer weicher",
+        "eure weiche",
+        "eurem weichen"
+      ],
+      "el": "Μου αρέσει το απαλό χαλί σας.",
+      "etikett": "Αιτιατική · αρσενικό"
+    },
+    {
+      "id": "ba-0044",
+      "stufe": "A1",
+      "gruppe": "euer",
+      "de": "___ Lehrerin wartet draußen.",
+      "luecke": "eure strenge",
+      "optionen": [
+        "eure strenge",
+        "eurer strengen",
+        "euren strengen",
+        "euer strenger"
+      ],
+      "el": "Η αυστηρή δασκάλα σας περιμένει έξω.",
+      "etikett": "Ονομαστική · θηλυκό"
+    },
+    {
+      "id": "ba-0045",
+      "stufe": "A1",
+      "gruppe": "euer",
+      "de": "Wir essen in ___ Restaurant.",
+      "luecke": "eurem schönen",
+      "optionen": [
+        "eurem schönen",
+        "euer schönes",
+        "euren schönen",
+        "eurer schönen"
+      ],
+      "el": "Τρώμε στο όμορφο εστιατόριό σας.",
+      "etikett": "Δοτική · ουδέτερο"
+    },
+    {
+      "id": "ba-0046",
+      "stufe": "A1",
+      "gruppe": "euer",
+      "de": "Wir danken ___ Nachbarin.",
+      "luecke": "eurer freundlichen",
+      "optionen": [
+        "eurer freundlichen",
+        "eure freundliche",
+        "euren freundlichen",
+        "euer freundlicher"
+      ],
+      "el": "Ευχαριστούμε τη φιλική γειτόνισσά σας.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0047",
+      "stufe": "A1",
+      "gruppe": "euer",
+      "de": "Ich wasche ___ Auto.",
+      "luecke": "euer schmutziges",
+      "optionen": [
+        "euer schmutziges",
+        "euren schmutzigen",
+        "eure schmutzige",
+        "eurem schmutzigen"
+      ],
+      "el": "Πλένω το βρώμικο αυτοκίνητό σας.",
+      "etikett": "Αιτιατική · ουδέτερο"
+    },
+    {
+      "id": "ba-0048",
+      "stufe": "A1",
+      "gruppe": "euer",
+      "de": "___ Gäste warten draußen.",
+      "luecke": "eure netten",
+      "optionen": [
+        "eure netten",
+        "euren netten",
+        "eurem netten",
+        "euer netter"
+      ],
+      "el": "Οι ευγενικοί καλεσμένοι σας περιμένουν έξω.",
+      "etikett": "Ονομαστική · πληθυντικός"
+    },
+    {
+      "id": "ba-0049",
+      "stufe": "A1",
+      "gruppe": "dieser",
+      "de": "___ Film ist sehr komisch.",
+      "luecke": "dieser alte",
+      "optionen": [
+        "dieser alte",
+        "diesen alten",
+        "diese alte",
+        "diesem alten"
+      ],
+      "el": "Αυτή η παλιά ταινία είναι πολύ αστεία.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0050",
+      "stufe": "A1",
+      "gruppe": "dieser",
+      "de": "Ich lese ___ Zeitung.",
+      "luecke": "diese deutsche",
+      "optionen": [
+        "diese deutsche",
+        "dieser deutschen",
+        "diesen deutschen",
+        "dieser deutsche"
+      ],
+      "el": "Διαβάζω αυτή τη γερμανική εφημερίδα.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0051",
+      "stufe": "A1",
+      "gruppe": "dieser",
+      "de": "Sie kommt aus ___ Dorf.",
+      "luecke": "diesem kleinen",
+      "optionen": [
+        "diesem kleinen",
+        "dieses kleine",
+        "diesen kleinen",
+        "dieser kleinen"
+      ],
+      "el": "Κατάγεται από αυτό το μικρό χωριό.",
+      "etikett": "Δοτική · ουδέτερο"
+    },
+    {
+      "id": "ba-0052",
+      "stufe": "A1",
+      "gruppe": "dieser",
+      "de": "Sie arbeitet mit ___ Leuten.",
+      "luecke": "diesen jungen",
+      "optionen": [
+        "diesen jungen",
+        "diese junge",
+        "diesem jungen",
+        "dieser jungen"
+      ],
+      "el": "Δουλεύει με αυτούς τους νέους ανθρώπους.",
+      "etikett": "Δοτική · πληθυντικός"
+    },
+    {
+      "id": "ba-0053",
+      "stufe": "A1",
+      "gruppe": "dieser",
+      "de": "Ich nehme ___ Zug.",
+      "luecke": "diesen schnellen",
+      "optionen": [
+        "diesen schnellen",
+        "dieser schnelle",
+        "diese schnelle",
+        "diesem schnellen"
+      ],
+      "el": "Παίρνω αυτό το γρήγορο τρένο.",
+      "etikett": "Αιτιατική · αρσενικό"
+    },
+    {
+      "id": "ba-0054",
+      "stufe": "A1",
+      "gruppe": "dieser",
+      "de": "___ Wetter gefällt mir sehr.",
+      "luecke": "dieses warme",
+      "optionen": [
+        "dieses warme",
+        "diesen warmen",
+        "diese warme",
+        "diesem warmen"
+      ],
+      "el": "Αυτός ο ζεστός καιρός μου αρέσει πολύ.",
+      "etikett": "Ονομαστική · ουδέτερο"
+    },
+    {
+      "id": "ba-0055",
+      "stufe": "A1",
+      "gruppe": "jeder",
+      "de": "___ Tag macht mich müde.",
+      "luecke": "jeder lange",
+      "optionen": [
+        "jeder lange",
+        "jeden langen",
+        "jede lange",
+        "jedem langen"
+      ],
+      "el": "Κάθε μεγάλη μέρα με κουράζει.",
+      "etikett": "Ονομαστική · αρσενικό"
+    },
+    {
+      "id": "ba-0056",
+      "stufe": "A1",
+      "gruppe": "jeder",
+      "de": "Ich lese ___ Nachricht.",
+      "luecke": "jede kurze",
+      "optionen": [
+        "jede kurze",
+        "jeder kurzen",
+        "jeden kurzen",
+        "jeder kurze"
+      ],
+      "el": "Διαβάζω κάθε σύντομο μήνυμα.",
+      "etikett": "Αιτιατική · θηλυκό"
+    },
+    {
+      "id": "ba-0057",
+      "stufe": "A1",
+      "gruppe": "jeder",
+      "de": "Ich antworte ___ Gast.",
+      "luecke": "jedem höflichen",
+      "optionen": [
+        "jedem höflichen",
+        "jeder höfliche",
+        "jeden höflichen",
+        "jedes höfliche"
+      ],
+      "el": "Απαντώ σε κάθε ευγενικό επισκέπτη.",
+      "etikett": "Δοτική · αρσενικό"
+    },
+    {
+      "id": "ba-0058",
+      "stufe": "A1",
+      "gruppe": "jeder",
+      "de": "In ___ Stadt gibt es Parks.",
+      "luecke": "jeder großen",
+      "optionen": [
+        "jeder großen",
+        "jede große",
+        "jeden großen",
+        "jedem großen"
+      ],
+      "el": "Σε κάθε μεγάλη πόλη υπάρχουν πάρκα.",
+      "etikett": "Δοτική · θηλυκό"
+    },
+    {
+      "id": "ba-0059",
+      "stufe": "A1",
+      "gruppe": "jeder",
+      "de": "___ Kind spielt gern draußen.",
+      "luecke": "jedes gesunde",
+      "optionen": [
+        "jedes gesunde",
+        "jeder gesunde",
+        "jede gesunde",
+        "jedem gesunden"
+      ],
+      "el": "Σε κάθε υγιές παιδί αρέσει να παίζει έξω.",
+      "etikett": "Ονομαστική · ουδέτερο"
+    },
+    {
+      "id": "ba-0060",
+      "stufe": "A1",
+      "gruppe": "jeder",
+      "de": "Wir besuchen ___ Museum.",
+      "luecke": "jedes berühmte",
+      "optionen": [
+        "jedes berühmte",
+        "jeden berühmten",
+        "jede berühmte",
+        "jedem berühmten"
+      ],
+      "el": "Επισκεπτόμαστε κάθε διάσημο μουσείο.",
+      "etikett": "Αιτιατική · ουδέτερο"
+    }
+  ]
+}

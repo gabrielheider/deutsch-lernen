@@ -1,37 +1,25 @@
-// Lückensatz-Übungen (Fälle, Adjektive): Übersicht und Runde. Satzdaten werden nur mit textContent geschrieben.
-// Beide Übungen nutzen dieselbe Ansicht; ein Beschreibungsobjekt legt Titel, Daten und Ansichtsnamen fest.
+// Lückensatz-Übungen (Fälle, Adjektive und die Grammatikübungen): Übersicht und Runde. Satzdaten werden nur
+// mit textContent geschrieben. Alle Übungen nutzen dieselbe Ansicht; die Beschreibung aus grammatik.js legt
+// Titel, Art, Spalten und Ansichtsnamen fest.
 import { app, commit, navigate, onLeave } from '../main.js';
 import { localDate, rate } from '../scheduler.js';
 import { touchDay } from '../store.js';
 import {
   buildCaseRound, caseItems, caseRoundCounts, fullSentence, gapText, GAP, splitOption, optionParts, germanCaseName,
+  shuffleWords, checkOrder,
 } from '../faelle.js';
 import { withSpeaker, TURN_GUARD_MS } from './modes.js';
 import { stat, progress, renderSummary } from './roundparts.js';
 import { el, button, count, errorLine, ignoreEarlyTaps } from './dom.js';
 
 let cround = null;
+const BACK_TEXT = 'Πίσω στη γραμματική';
 
-const CASES_EXERCISE = {
-  title: 'Πτώσεις',
-  loadErrorText: 'Οι ασκήσεις για τις πτώσεις δεν φορτώθηκαν.',
-  sentences: () => app.faelle,
-  errors: () => app.faelleFehler,
-  view: 'faelle',
-  roundView: 'faelleround',
-};
-
-const ADJECTIVES_EXERCISE = {
-  title: 'Επίθετα',
-  loadErrorText: 'Οι ασκήσεις για τα επίθετα δεν φορτώθηκαν.',
-  sentences: () => app.adjektive,
-  errors: () => app.adjektivFehler,
-  view: 'adjektive',
-  roundView: 'adjektivround',
-};
+// Sätze und Ladefehler einer Übung.
+const dataOf = (ex) => app.uebungen[ex.key] ?? { saetze: [], fehler: [] };
 
 function loadError(ex) {
-  const [first] = ex.errors();
+  const [first] = dataOf(ex).fehler;
   return first ? errorLine(ex.loadErrorText, first.grund) : null;
 }
 
@@ -56,24 +44,19 @@ function withLang(node, lang) {
   return node;
 }
 
-export const renderCases = (container) => renderOverview(CASES_EXERCISE, container);
-export const renderCaseRound = (container) => renderRound(CASES_EXERCISE, container);
-export const renderAdjectives = (container) => renderOverview(ADJECTIVES_EXERCISE, container);
-export const renderAdjectiveRound = (container) => renderRound(ADJECTIVES_EXERCISE, container);
-
 /** Startseite einer Übung. */
-function renderOverview(ex, container) {
+export function renderOverview(ex, container) {
   container.append(el('h1', null, ex.title));
   const error = loadError(ex);
   if (error) {
     container.append(
       error,
-      button('Πίσω στα ρήματα', 'secondary big', () => navigate('verbs')),
+      button(BACK_TEXT, 'secondary big', () => navigate('grammatik')),
     );
     return;
   }
   const today = localDate(new Date());
-  const sentences = ex.sentences();
+  const sentences = dataOf(ex).saetze;
   const items = caseItems(sentences, app.state);
   const { next, fresh, due, moreDue } = caseRoundCounts(sentences, app.state, today);
   const stats = el('div', 'stats verb-stats');
@@ -90,16 +73,16 @@ function renderOverview(ex, container) {
     start.disabled = true;
     actions.append(el('p', 'muted center', 'Για σήμερα τελείωσες.'));
   }
-  actions.append(start, button('Πίσω στα ρήματα', 'secondary big', () => navigate('verbs')));
+  actions.append(start, button(BACK_TEXT, 'secondary big', () => navigate('grammatik')));
   container.append(actions);
 }
 
 // ---------------------------------------------------------------------------------------
 // Runde
 
-function renderRound(ex, container) {
+export function renderRound(ex, container) {
   const today = localDate(new Date());
-  const tasks = loadError(ex) ? [] : buildCaseRound(ex.sentences(), app.state, today);
+  const tasks = loadError(ex) ? [] : buildCaseRound(dataOf(ex).saetze, app.state, today);
   if (tasks.length === 0) {
     cround = null;
     container.append(
@@ -137,7 +120,7 @@ function showTask(r) {
   const item = r.tasks[r.index];
   const box = el('div', 'step verb-task');
   r.container.append(progress('Άσκηση', r.index, r.tasks.length, undoOf(r)), box);
-  renderCaseTask(box, item.satz, (rating) => finishTask(r, item, rating));
+  renderTask(box, r.ex, item.satz, (rating) => finishTask(r, item, rating));
 }
 
 function finishTask(r, item, rating) {
@@ -229,20 +212,56 @@ function pickColumn(title, values, onChange) {
   };
 }
 
-function renderCaseTask(container, satz, done) {
+// The labels shown after checking: the etikett (Greek) and, where the exercise wants them, the German
+// case name and the declension line.
+function resolutionLabel(ex, satz) {
+  const label = el('div', 'case-label');
+  label.append(withLang(el('p', 'muted', satz.etikett), 'el'));
+  const german = ex.fallname ? germanCaseName(satz.etikett) : '';
+  if (german) label.append(withLang(el('p', 'muted case-label-de', german), 'de'));
+  if (ex.deklination && DECLENSION_TEXT[satz.deklination]) {
+    label.append(withLang(el('p', 'muted', DECLENSION_TEXT[satz.deklination]), 'el'));
+  }
+  return label;
+}
+
+function verdictNode(right) {
+  const verdict = el('p', `feedback-title ${right ? 'good' : 'bad'}`, right ? 'Σωστό' : 'Λάθος');
+  verdict.setAttribute('role', 'status');
+  return verdict;
+}
+
+// "Συνέχεια" takes the place of "Έλεγχος": the second tap of a double tap is ignored.
+const continueButton = (done, rating) => button('Συνέχεια', 'primary', ignoreEarlyTaps(() => done(rating), TURN_GUARD_MS));
+
+function renderTask(container, ex, satz, done) {
+  if (ex.art === 'bauen') renderBuildTask(container, ex, satz, done);
+  else renderChoiceTask(container, ex, satz, done);
+}
+
+// Sentence with a gap and the Greek translation; returns the parts the task changes later.
+function taskShell(container, satz) {
   const body = el('div', 'step-body');
   const answers = el('div', 'step-answers');
   container.append(body, answers);
-
   const sentenceBox = el('div', 'case-sentence-box');
   const open = sentenceNode(satz, '', false);
   sentenceBox.append(open.line);
   body.append(sentenceBox, withLang(el('p', 'case-el', satz.el), 'el'));
+  return { body, answers, sentenceBox, open };
+}
 
-  // Options of one word (adjective forms): one column. Otherwise article and noun in two columns.
-  const single = satz.optionen.every((o) => !/\s/.test(o.trim()));
-  const parts = single ? null : optionParts(satz);
-  const solutions = single ? [satz.luecke] : Object.values(splitOption(satz.luecke));
+// The solved sentence with the speaker button, in place of the open one.
+function showSolvedSentence(sentenceBox, satz) {
+  sentenceBox.replaceChildren(withSpeaker(sentenceNode(satz, gapText(satz), true).line, fullSentence(satz)));
+}
+
+// Picking from options: one column per entry of ex.spalten (two columns split article and noun).
+function renderChoiceTask(container, ex, satz, done) {
+  const { body, answers, sentenceBox, open } = taskShell(container, satz);
+  const split = ex.spalten.length === 2;
+  const parts = split ? optionParts(satz) : null;
+  const solutions = split ? Object.values(splitOption(satz.luecke)) : [satz.luecke];
   let checked = false;
   const check = button('Έλεγχος', 'primary', evaluate);
   check.disabled = true;
@@ -250,10 +269,10 @@ function renderCaseTask(container, satz, done) {
     open.gap.textContent = columns.map((c) => c.picked()).filter(Boolean).join(' ');
     check.disabled = !columns.every((c) => c.picked());
   };
-  const columns = single
-    ? [pickColumn('Επίθετο', shuffle(satz.optionen), update)]
-    : [pickColumn('Άρθρο', shuffle(parts.artikel), update), pickColumn('Ουσιαστικό', shuffle(parts.nomen), update)];
-  const grid = el('div', single ? 'case-cols single' : 'case-cols');
+  const columns = split
+    ? [pickColumn(ex.spalten[0], shuffle(parts.artikel), update), pickColumn(ex.spalten[1], shuffle(parts.nomen), update)]
+    : [pickColumn(ex.spalten[0], shuffle(satz.optionen), update)];
+  const grid = el('div', split ? 'case-cols' : 'case-cols single');
   grid.append(...columns.map((c) => c.col));
   answers.append(grid, check);
 
@@ -262,18 +281,75 @@ function renderCaseTask(container, satz, done) {
     checked = true;
     const right = columns.every((c, i) => c.picked() === solutions[i]);
     columns.forEach((c, i) => c.resolve(solutions[i]));
-    sentenceBox.replaceChildren(withSpeaker(sentenceNode(satz, gapText(satz), true).line, fullSentence(satz)));
-    // The case in Greek and, on its own line, in German (German text keeps its larger size).
-    const label = el('div', 'case-label');
-    label.append(withLang(el('p', 'muted', satz.etikett), 'el'));
-    const german = germanCaseName(satz.etikett);
-    if (german) label.append(withLang(el('p', 'muted case-label-de', german), 'de'));
-    if (DECLENSION_TEXT[satz.deklination]) label.append(withLang(el('p', 'muted', DECLENSION_TEXT[satz.deklination]), 'el'));
-    const verdict = el('p', `feedback-title ${right ? 'good' : 'bad'}`, right ? 'Σωστό' : 'Λάθος');
-    verdict.setAttribute('role', 'status');
-    body.append(verdict, label);
-    const rating = right ? 'gewusst' : 'nicht';
-    // "Συνέχεια" takes the place of "Έλεγχος": the second tap of a double tap is ignored.
-    check.replaceWith(button('Συνέχεια', 'primary', ignoreEarlyTaps(() => done(rating), TURN_GUARD_MS)));
+    showSolvedSentence(sentenceBox, satz);
+    body.append(verdictNode(right), resolutionLabel(ex, satz));
+    check.replaceWith(continueButton(done, right ? 'gewusst' : 'nicht'));
+  }
+}
+
+// Putting words in order: tap a word to append it to the answer, tap it in the answer to take it back.
+function renderBuildTask(container, ex, satz, done) {
+  const { body, answers, sentenceBox, open } = taskShell(container, satz);
+  const words = shuffleWords(satz, Math.random);
+  const hint = el('p', 'instruction', 'Πάτα τις λέξεις με τη σωστή σειρά.');
+  const line = el('div', 'build-line');
+  line.setAttribute('aria-label', 'Η απάντησή σου');
+  const pool = el('div', 'build-pool');
+  body.append(hint, line, pool);
+
+  const placed = []; // indices into words, in answer order
+  let checked = false;
+  const wordTile = (text, onTap) => {
+    const b = el('button', 'tile word', text);
+    b.type = 'button';
+    b.lang = 'de';
+    b.addEventListener('click', onTap);
+    return b;
+  };
+  const poolTiles = words.map((text, i) => wordTile(text, () => place(i)));
+  pool.append(...poolTiles);
+  const check = button('Έλεγχος', 'primary', evaluate);
+  check.disabled = true;
+  answers.append(check);
+
+  function redraw() {
+    line.replaceChildren(...placed.map((i, pos) => wordTile(words[i], () => takeBack(pos))));
+    poolTiles.forEach((b, i) => {
+      const used = placed.includes(i);
+      b.disabled = used;
+      b.classList.toggle('used', used);
+    });
+    open.gap.textContent = placed.map((i) => words[i]).join(' ');
+    check.disabled = placed.length !== words.length;
+  }
+  function place(i) {
+    if (checked || placed.includes(i)) return;
+    placed.push(i);
+    redraw();
+  }
+  function takeBack(pos) {
+    if (checked) return;
+    placed.splice(pos, 1);
+    redraw();
+  }
+  function evaluate() {
+    if (checked || placed.length !== words.length) return;
+    checked = true;
+    const answer = placed.map((i) => words[i]);
+    const right = checkOrder(satz, answer);
+    hint.remove();
+    pool.remove();
+    // A right answer in another accepted order is shown as the learner built it.
+    showSolvedSentence(sentenceBox, right ? { ...satz, luecke: answer.join(' ') } : satz);
+    body.append(verdictNode(right));
+    if (right) {
+      line.remove();
+    } else {
+      for (const b of line.children) b.disabled = true;
+      line.classList.add('bad');
+      body.append(line);
+    }
+    body.append(resolutionLabel(ex, satz));
+    check.replaceWith(continueButton(done, right ? 'gewusst' : 'nicht'));
   }
 }

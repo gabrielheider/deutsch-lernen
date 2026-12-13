@@ -1,0 +1,904 @@
+{
+  "saetze": [
+    {
+      "id": "pr-0001",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Das ist Peter. Ich kenne ___ gut.",
+      "luecke": "ihn",
+      "optionen": [
+        "ihn",
+        "er",
+        "ihm",
+        "sie"
+      ],
+      "el": "Αυτός είναι ο Πέτερ. Τον ξέρω καλά.",
+      "etikett": "Αιτιατική · αντικείμενο (kennen)"
+    },
+    {
+      "id": "pr-0002",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Anna ist nett. Ich besuche ___ morgen.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihr",
+        "er",
+        "ihn"
+      ],
+      "el": "Η Άννα είναι ευγενική. Αύριο την επισκέπτομαι.",
+      "etikett": "Αιτιατική · αντικείμενο (besuchen)"
+    },
+    {
+      "id": "pr-0003",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Ich wohne allein. Meine Mutter ruft ___ jeden Tag an.",
+      "luecke": "mich",
+      "optionen": [
+        "mich",
+        "mir",
+        "ich",
+        "uns"
+      ],
+      "el": "Μένω μόνη. Η μητέρα μου με παίρνει τηλέφωνο κάθε μέρα.",
+      "etikett": "Αιτιατική · αντικείμενο (anrufen)"
+    },
+    {
+      "id": "pr-0004",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Das Geschenk ist für ___. Ich habe heute Geburtstag.",
+      "luecke": "mich",
+      "optionen": [
+        "mich",
+        "mir",
+        "ich",
+        "dich"
+      ],
+      "el": "Το δώρο είναι για μένα. Σήμερα έχω γενέθλια.",
+      "etikett": "Αιτιατική · μετά το für"
+    },
+    {
+      "id": "pr-0005",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Maria, ich vermisse ___ sehr.",
+      "luecke": "dich",
+      "optionen": [
+        "dich",
+        "dir",
+        "du",
+        "ihn"
+      ],
+      "el": "Μαρία, μου λείπεις πολύ.",
+      "etikett": "Αιτιατική · αντικείμενο (vermissen)"
+    },
+    {
+      "id": "pr-0006",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Tom, wir sehen ___ morgen im Büro.",
+      "luecke": "dich",
+      "optionen": [
+        "dich",
+        "dir",
+        "euch",
+        "du"
+      ],
+      "el": "Τομ, θα σε δούμε αύριο στο γραφείο.",
+      "etikett": "Αιτιατική · αντικείμενο (sehen)"
+    },
+    {
+      "id": "pr-0007",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Das Buch ist für ___, Lisa.",
+      "luecke": "dich",
+      "optionen": [
+        "dich",
+        "dir",
+        "du",
+        "euch"
+      ],
+      "el": "Το βιβλίο είναι για σένα, Λίζα.",
+      "etikett": "Αιτιατική · μετά το für"
+    },
+    {
+      "id": "pr-0008",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Ich gehe nicht ohne ___ ins Kino, Paul.",
+      "luecke": "dich",
+      "optionen": [
+        "dich",
+        "dir",
+        "du",
+        "mich"
+      ],
+      "el": "Δεν πηγαίνω στον κινηματογράφο χωρίς εσένα, Πάουλ.",
+      "etikett": "Αιτιατική · μετά το ohne"
+    },
+    {
+      "id": "pr-0009",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Mein Bruder ist krank. Ich besuche ___ heute.",
+      "luecke": "ihn",
+      "optionen": [
+        "ihn",
+        "ihm",
+        "er",
+        "sie"
+      ],
+      "el": "Ο αδελφός μου είναι άρρωστος. Σήμερα τον επισκέπτομαι.",
+      "etikett": "Αιτιατική · αντικείμενο (besuchen)"
+    },
+    {
+      "id": "pr-0010",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Wo ist der Schlüssel? Ich suche ___ schon lange.",
+      "luecke": "ihn",
+      "optionen": [
+        "ihn",
+        "ihm",
+        "er",
+        "es"
+      ],
+      "el": "Πού είναι το κλειδί; Το ψάχνω εδώ και πολλή ώρα.",
+      "etikett": "Αιτιατική · αντικείμενο (suchen)"
+    },
+    {
+      "id": "pr-0011",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Der Film ist neu. Ich sehe ___ am Samstag.",
+      "luecke": "ihn",
+      "optionen": [
+        "ihn",
+        "ihm",
+        "er",
+        "ihnen"
+      ],
+      "el": "Η ταινία είναι καινούρια. Θα τη δω το Σάββατο.",
+      "etikett": "Αιτιατική · αντικείμενο (sehen)"
+    },
+    {
+      "id": "pr-0012",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Das ist mein Lehrer. Wir fragen ___ oft.",
+      "luecke": "ihn",
+      "optionen": [
+        "ihn",
+        "ihm",
+        "er",
+        "sie"
+      ],
+      "el": "Αυτός είναι ο δάσκαλός μου. Τον ρωτάμε συχνά.",
+      "etikett": "Αιτιατική · αντικείμενο (fragen)"
+    },
+    {
+      "id": "pr-0013",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Ich habe eine neue Kollegin. Wir mögen ___ sehr.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihr",
+        "ihn",
+        "es"
+      ],
+      "el": "Έχω μια καινούργια συνάδελφο. Τη συμπαθούμε πολύ.",
+      "etikett": "Αιτιατική · αντικείμενο (mögen)"
+    },
+    {
+      "id": "pr-0014",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Wo ist die Tasche? Ich finde ___ nicht.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihr",
+        "ihn",
+        "es"
+      ],
+      "el": "Πού είναι η τσάντα; Δεν τη βρίσκω.",
+      "etikett": "Αιτιατική · αντικείμενο (finden)"
+    },
+    {
+      "id": "pr-0015",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Das ist Julia. Mein Bruder liebt ___ schon lange.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihr",
+        "ihn",
+        "er"
+      ],
+      "el": "Αυτή είναι η Τζούλια. Ο αδελφός μου την αγαπά εδώ και πολύ καιρό.",
+      "etikett": "Αιτιατική · αντικείμενο (lieben)"
+    },
+    {
+      "id": "pr-0016",
+      "stufe": "A1",
+      "gruppe": "es",
+      "de": "Das Kind weint. Die Mutter nimmt ___ auf den Arm.",
+      "luecke": "es",
+      "optionen": [
+        "es",
+        "ihm",
+        "sie",
+        "ihn"
+      ],
+      "el": "Το παιδί κλαίει. Η μητέρα το παίρνει αγκαλιά.",
+      "etikett": "Αιτιατική · αντικείμενο (nehmen)"
+    },
+    {
+      "id": "pr-0017",
+      "stufe": "A1",
+      "gruppe": "es",
+      "de": "Das Auto ist alt, aber ich brauche ___ jeden Tag.",
+      "luecke": "es",
+      "optionen": [
+        "es",
+        "ihm",
+        "er",
+        "ihn"
+      ],
+      "el": "Το αυτοκίνητο είναι παλιό, αλλά το χρειάζομαι κάθε μέρα.",
+      "etikett": "Αιτιατική · αντικείμενο (brauchen)"
+    },
+    {
+      "id": "pr-0018",
+      "stufe": "A1",
+      "gruppe": "wir",
+      "de": "Unsere Eltern besuchen ___ am Sonntag.",
+      "luecke": "uns",
+      "optionen": [
+        "uns",
+        "wir",
+        "mir",
+        "ihnen"
+      ],
+      "el": "Οι γονείς μας μάς επισκέπτονται την Κυριακή.",
+      "etikett": "Αιτιατική · αντικείμενο (besuchen)"
+    },
+    {
+      "id": "pr-0019",
+      "stufe": "A1",
+      "gruppe": "wir",
+      "de": "Ben und ich sind müde. Der Lärm stört ___ sehr.",
+      "luecke": "uns",
+      "optionen": [
+        "uns",
+        "wir",
+        "euch",
+        "ihnen"
+      ],
+      "el": "Ο Μπεν κι εγώ είμαστε κουρασμένοι. Ο θόρυβος μάς ενοχλεί πολύ.",
+      "etikett": "Αιτιατική · αντικείμενο (stören)"
+    },
+    {
+      "id": "pr-0020",
+      "stufe": "A1",
+      "gruppe": "wir",
+      "de": "Wir fahren zum Flughafen. Das Taxi holt ___ ab.",
+      "luecke": "uns",
+      "optionen": [
+        "uns",
+        "wir",
+        "euch",
+        "ihnen"
+      ],
+      "el": "Πηγαίνουμε στο αεροδρόμιο. Το ταξί μάς παραλαμβάνει.",
+      "etikett": "Αιτιατική · αντικείμενο (abholen)"
+    },
+    {
+      "id": "pr-0021",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Kinder, ich sehe ___ im Garten.",
+      "luecke": "euch",
+      "optionen": [
+        "euch",
+        "ihr",
+        "uns",
+        "dich"
+      ],
+      "el": "Παιδιά, σας βλέπω στον κήπο.",
+      "etikett": "Αιτιατική · αντικείμενο (sehen)"
+    },
+    {
+      "id": "pr-0022",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Max und Lea, wir besuchen ___ am Wochenende.",
+      "luecke": "euch",
+      "optionen": [
+        "euch",
+        "ihr",
+        "uns",
+        "dich"
+      ],
+      "el": "Μαξ και Λέα, θα σας επισκεφτούμε το Σαββατοκύριακο.",
+      "etikett": "Αιτιατική · αντικείμενο (besuchen)"
+    },
+    {
+      "id": "pr-0023",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Das Essen ist für ___, Kinder.",
+      "luecke": "euch",
+      "optionen": [
+        "euch",
+        "ihr",
+        "dich",
+        "dir"
+      ],
+      "el": "Το φαγητό είναι για σας, παιδιά.",
+      "etikett": "Αιτιατική · μετά το für"
+    },
+    {
+      "id": "pr-0024",
+      "stufe": "A1",
+      "gruppe": "sie (Plural)",
+      "de": "Meine Eltern wohnen in Graz. Ich besuche ___ oft.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihnen",
+        "ihn",
+        "es"
+      ],
+      "el": "Οι γονείς μου μένουν στο Γκρατς. Τους επισκέπτομαι συχνά.",
+      "etikett": "Αιτιατική · αντικείμενο (besuchen)"
+    },
+    {
+      "id": "pr-0025",
+      "stufe": "A1",
+      "gruppe": "sie (Plural)",
+      "de": "Die Kinder spielen draußen. Ich sehe ___ vom Fenster aus.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihnen",
+        "ihn",
+        "ihr"
+      ],
+      "el": "Τα παιδιά παίζουν έξω. Τα βλέπω από το παράθυρο.",
+      "etikett": "Αιτιατική · αντικείμενο (sehen)"
+    },
+    {
+      "id": "pr-0026",
+      "stufe": "A1",
+      "gruppe": "sie (Plural)",
+      "de": "Wir kaufen frische Brötchen. Die Kinder essen ___ gern.",
+      "luecke": "sie",
+      "optionen": [
+        "sie",
+        "ihnen",
+        "ihn",
+        "es"
+      ],
+      "el": "Αγοράζουμε φρέσκα ψωμάκια. Τα παιδιά τα τρώνε με ευχαρίστηση.",
+      "etikett": "Αιτιατική · αντικείμενο (essen)"
+    },
+    {
+      "id": "pr-0027",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Frau Berger, ich besuche ___ morgen im Büro.",
+      "luecke": "Sie",
+      "optionen": [
+        "Sie",
+        "Ihnen",
+        "ich",
+        "ihn"
+      ],
+      "el": "Κυρία Μπέργκερ, αύριο θα σας επισκεφτώ στο γραφείο.",
+      "etikett": "Αιτιατική · αντικείμενο (besuchen)"
+    },
+    {
+      "id": "pr-0028",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Herr Huber, ich rufe ___ morgen an.",
+      "luecke": "Sie",
+      "optionen": [
+        "Sie",
+        "Ihnen",
+        "du",
+        "dich"
+      ],
+      "el": "Κύριε Χούμπερ, θα σας πάρω αύριο τηλέφωνο.",
+      "etikett": "Αιτιατική · αντικείμενο (anrufen)"
+    },
+    {
+      "id": "pr-0029",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Das ist ein Geschenk für ___, Frau Schmidt.",
+      "luecke": "Sie",
+      "optionen": [
+        "Sie",
+        "Ihnen",
+        "dich",
+        "euch"
+      ],
+      "el": "Αυτό είναι ένα δώρο για εσάς, κυρία Σμιτ.",
+      "etikett": "Αιτιατική · μετά το für"
+    },
+    {
+      "id": "pr-0030",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Guten Tag, Herr Lehner! Ohne ___ geht es nicht.",
+      "luecke": "Sie",
+      "optionen": [
+        "Sie",
+        "Ihnen",
+        "du",
+        "dir"
+      ],
+      "el": "Καλημέρα, κύριε Λένερ! Χωρίς εσάς δεν γίνεται.",
+      "etikett": "Αιτιατική · μετά το ohne"
+    },
+    {
+      "id": "pr-0031",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Ich bin neu. Alle Kollegen fragen ___ etwas.",
+      "luecke": "mich",
+      "optionen": [
+        "mich",
+        "mir",
+        "ich",
+        "uns"
+      ],
+      "el": "Είμαι καινούργια. Όλοι οι συνάδελφοι με ρωτούν κάτι.",
+      "etikett": "Αιτιατική · αντικείμενο (fragen)"
+    },
+    {
+      "id": "pr-0032",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Der Lehrer lobt ___, weil ich fleißig bin.",
+      "luecke": "mich",
+      "optionen": [
+        "mich",
+        "mir",
+        "ich",
+        "euch"
+      ],
+      "el": "Ο δάσκαλος με επαινεί, επειδή είμαι εργατική.",
+      "etikett": "Αιτιατική · αντικείμενο (loben)"
+    },
+    {
+      "id": "pr-0033",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Ich lese ein Buch. Es gefällt ___ sehr.",
+      "luecke": "mir",
+      "optionen": [
+        "mir",
+        "mich",
+        "ich",
+        "ihm"
+      ],
+      "el": "Διαβάζω ένα βιβλίο. Μου αρέσει πολύ.",
+      "etikett": "Δοτική · με το ρήμα gefallen"
+    },
+    {
+      "id": "pr-0034",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Ich habe morgen Geburtstag. Mein Freund schenkt ___ eine Uhr.",
+      "luecke": "mir",
+      "optionen": [
+        "mir",
+        "mich",
+        "ihm",
+        "ich"
+      ],
+      "el": "Αύριο έχω γενέθλια. Ο φίλος μου μου χαρίζει ένα ρολόι.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (schenken)"
+    },
+    {
+      "id": "pr-0035",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Kannst du ___ bitte helfen? Ich finde den Weg nicht.",
+      "luecke": "mir",
+      "optionen": [
+        "mir",
+        "mich",
+        "ihm",
+        "ich"
+      ],
+      "el": "Μπορείς να με βοηθήσεις, παρακαλώ; Δεν βρίσκω τον δρόμο.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "pr-0036",
+      "stufe": "A1",
+      "gruppe": "ich",
+      "de": "Ich esse Suppe, aber sie schmeckt ___ nicht.",
+      "luecke": "mir",
+      "optionen": [
+        "mir",
+        "mich",
+        "ich",
+        "uns"
+      ],
+      "el": "Τρώω σούπα, αλλά δεν μου αρέσει η γεύση της.",
+      "etikett": "Δοτική · με το ρήμα schmecken"
+    },
+    {
+      "id": "pr-0037",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Peter, der Pullover steht ___ gut.",
+      "luecke": "dir",
+      "optionen": [
+        "dir",
+        "dich",
+        "du",
+        "ihm"
+      ],
+      "el": "Πέτερ, σου πάει το πουλόβερ.",
+      "etikett": "Δοτική · με το ρήμα stehen"
+    },
+    {
+      "id": "pr-0038",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Lena, ich danke ___ für die Hilfe.",
+      "luecke": "dir",
+      "optionen": [
+        "dir",
+        "dich",
+        "du",
+        "ihr"
+      ],
+      "el": "Λένα, σε ευχαριστώ για τη βοήθεια.",
+      "etikett": "Δοτική · με το ρήμα danken"
+    },
+    {
+      "id": "pr-0039",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Ich gebe ___ meine Telefonnummer, Tim.",
+      "luecke": "dir",
+      "optionen": [
+        "dir",
+        "dich",
+        "euch",
+        "ihm"
+      ],
+      "el": "Σου δίνω τον αριθμό τηλεφώνου μου, Τιμ.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (geben)"
+    },
+    {
+      "id": "pr-0040",
+      "stufe": "A1",
+      "gruppe": "du",
+      "de": "Gehört das Handy ___, Paul?",
+      "luecke": "dir",
+      "optionen": [
+        "dir",
+        "dich",
+        "du",
+        "euch"
+      ],
+      "el": "Σου ανήκει αυτό το κινητό, Πάουλ;",
+      "etikett": "Δοτική · με το ρήμα gehören"
+    },
+    {
+      "id": "pr-0041",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Das ist mein Opa. Ich helfe ___ im Garten.",
+      "luecke": "ihm",
+      "optionen": [
+        "ihm",
+        "ihn",
+        "er",
+        "ihr"
+      ],
+      "el": "Αυτός είναι ο παππούς μου. Τον βοηθώ στον κήπο.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "pr-0042",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Mein Bruder hat Geburtstag. Ich gratuliere ___ heute.",
+      "luecke": "ihm",
+      "optionen": [
+        "ihm",
+        "ihn",
+        "er",
+        "ihr"
+      ],
+      "el": "Ο αδελφός μου έχει γενέθλια. Σήμερα του εύχομαι χρόνια πολλά.",
+      "etikett": "Δοτική · με το ρήμα gratulieren"
+    },
+    {
+      "id": "pr-0043",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Max ist krank. Wir bringen ___ Suppe.",
+      "luecke": "ihm",
+      "optionen": [
+        "ihm",
+        "ihn",
+        "er",
+        "ihnen"
+      ],
+      "el": "Ο Μαξ είναι άρρωστος. Του φέρνουμε σούπα.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (bringen)"
+    },
+    {
+      "id": "pr-0044",
+      "stufe": "A1",
+      "gruppe": "er",
+      "de": "Tom versteht nichts. Der Lehrer erklärt ___ alles.",
+      "luecke": "ihm",
+      "optionen": [
+        "ihm",
+        "ihn",
+        "er",
+        "ihr"
+      ],
+      "el": "Ο Τομ δεν καταλαβαίνει τίποτα. Ο δάσκαλος τού τα εξηγεί όλα.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (erklären)"
+    },
+    {
+      "id": "pr-0045",
+      "stufe": "A1",
+      "gruppe": "es",
+      "de": "Das Baby weint. Die Mutter singt ___ ein Lied.",
+      "luecke": "ihm",
+      "optionen": [
+        "ihm",
+        "ihn",
+        "es",
+        "ihr"
+      ],
+      "el": "Το μωρό κλαίει. Η μητέρα τού τραγουδάει ένα τραγούδι.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (singen)"
+    },
+    {
+      "id": "pr-0046",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Das ist meine Oma. Ich schenke ___ Blumen.",
+      "luecke": "ihr",
+      "optionen": [
+        "ihr",
+        "sie",
+        "ihm",
+        "ihnen"
+      ],
+      "el": "Αυτή είναι η γιαγιά μου. Της χαρίζω λουλούδια.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (schenken)"
+    },
+    {
+      "id": "pr-0047",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Anna sieht das Kleid. Es gefällt ___ sehr.",
+      "luecke": "ihr",
+      "optionen": [
+        "ihr",
+        "sie",
+        "ihm",
+        "ihnen"
+      ],
+      "el": "Η Άννα βλέπει το φόρεμα. Της αρέσει πολύ.",
+      "etikett": "Δοτική · με το ρήμα gefallen"
+    },
+    {
+      "id": "pr-0048",
+      "stufe": "A1",
+      "gruppe": "sie",
+      "de": "Das ist Julia. Ich gehe morgen mit ___ ins Kino.",
+      "luecke": "ihr",
+      "optionen": [
+        "ihr",
+        "sie",
+        "ihm",
+        "ihnen"
+      ],
+      "el": "Αυτή είναι η Τζούλια. Αύριο πηγαίνω μαζί της στον κινηματογράφο.",
+      "etikett": "Δοτική · μετά το mit"
+    },
+    {
+      "id": "pr-0049",
+      "stufe": "A1",
+      "gruppe": "wir",
+      "de": "Wir sind müde. Der Chef gibt ___ morgen frei.",
+      "luecke": "uns",
+      "optionen": [
+        "uns",
+        "wir",
+        "euch",
+        "ihnen"
+      ],
+      "el": "Είμαστε κουρασμένοι. Ο προϊστάμενος μάς δίνει αύριο ρεπό.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (geben)"
+    },
+    {
+      "id": "pr-0050",
+      "stufe": "A1",
+      "gruppe": "wir",
+      "de": "Wir sind neu hier. Die Nachbarn helfen ___ oft.",
+      "luecke": "uns",
+      "optionen": [
+        "uns",
+        "wir",
+        "euch",
+        "ihnen"
+      ],
+      "el": "Είμαστε καινούργιοι εδώ. Οι γείτονες μάς βοηθούν συχνά.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "pr-0051",
+      "stufe": "A1",
+      "gruppe": "wir",
+      "de": "Wir wohnen in Wien. Komm doch zu ___ zum Essen!",
+      "luecke": "uns",
+      "optionen": [
+        "uns",
+        "wir",
+        "dir",
+        "ihnen"
+      ],
+      "el": "Μένουμε στη Βιέννη. Έλα σε μας για φαγητό!",
+      "etikett": "Δοτική · μετά το zu"
+    },
+    {
+      "id": "pr-0052",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Kinder, das Eis schmeckt ___ bestimmt!",
+      "luecke": "euch",
+      "optionen": [
+        "euch",
+        "dich",
+        "du",
+        "Sie"
+      ],
+      "el": "Παιδιά, το παγωτό θα σας αρέσει σίγουρα!",
+      "etikett": "Δοτική · με το ρήμα schmecken"
+    },
+    {
+      "id": "pr-0053",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Kinder, ich helfe ___ gleich bei den Hausaufgaben.",
+      "luecke": "euch",
+      "optionen": [
+        "euch",
+        "dich",
+        "uns",
+        "dir"
+      ],
+      "el": "Παιδιά, σε λίγο θα σας βοηθήσω με τα μαθήματα.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "pr-0054",
+      "stufe": "A1",
+      "gruppe": "ihr",
+      "de": "Max und Lea, ich gratuliere ___ zur Hochzeit!",
+      "luecke": "euch",
+      "optionen": [
+        "euch",
+        "ihr",
+        "ihnen",
+        "dich"
+      ],
+      "el": "Μαξ και Λέα, σας συγχαίρω για τον γάμο!",
+      "etikett": "Δοτική · με το ρήμα gratulieren"
+    },
+    {
+      "id": "pr-0055",
+      "stufe": "A1",
+      "gruppe": "sie (Plural)",
+      "de": "Meine Eltern sind alt. Ich helfe ___ im Haushalt.",
+      "luecke": "ihnen",
+      "optionen": [
+        "ihnen",
+        "sie",
+        "ihm",
+        "ihr"
+      ],
+      "el": "Οι γονείς μου είναι ηλικιωμένοι. Τους βοηθώ στις δουλειές του σπιτιού.",
+      "etikett": "Δοτική · με το ρήμα helfen"
+    },
+    {
+      "id": "pr-0056",
+      "stufe": "A1",
+      "gruppe": "sie (Plural)",
+      "de": "Die Kinder haben Hunger. Ich gebe ___ ein Brot.",
+      "luecke": "ihnen",
+      "optionen": [
+        "ihnen",
+        "sie",
+        "ihm",
+        "ihr"
+      ],
+      "el": "Τα παιδιά πεινάνε. Τους δίνω ένα ψωμί.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (geben)"
+    },
+    {
+      "id": "pr-0057",
+      "stufe": "A1",
+      "gruppe": "sie (Plural)",
+      "de": "Ich habe Freunde in Linz. Ich fahre am Samstag zu ___.",
+      "luecke": "ihnen",
+      "optionen": [
+        "ihnen",
+        "sie",
+        "ihm",
+        "uns"
+      ],
+      "el": "Έχω φίλους στο Λιντς. Το Σάββατο πηγαίνω σε αυτούς.",
+      "etikett": "Δοτική · μετά το zu"
+    },
+    {
+      "id": "pr-0058",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Frau Meier, ich zeige ___ gern das Büro.",
+      "luecke": "Ihnen",
+      "optionen": [
+        "Ihnen",
+        "Sie",
+        "mir",
+        "du"
+      ],
+      "el": "Κυρία Μάιερ, σας δείχνω με χαρά το γραφείο.",
+      "etikett": "Δοτική · έμμεσο αντικείμενο (zeigen)"
+    },
+    {
+      "id": "pr-0059",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Herr Bauer, vielen Dank! Wir gratulieren ___ herzlich.",
+      "luecke": "Ihnen",
+      "optionen": [
+        "Ihnen",
+        "Sie",
+        "euch",
+        "dir"
+      ],
+      "el": "Κύριε Μπάουερ, ευχαριστούμε πολύ! Σας συγχαίρουμε θερμά.",
+      "etikett": "Δοτική · με το ρήμα gratulieren"
+    },
+    {
+      "id": "pr-0060",
+      "stufe": "A1",
+      "gruppe": "Sie",
+      "de": "Entschuldigung, Herr Weiß. Gehört dieser Schirm ___?",
+      "luecke": "Ihnen",
+      "optionen": [
+        "Ihnen",
+        "Sie",
+        "euch",
+        "dir"
+      ],
+      "el": "Συγγνώμη, κύριε Βάις. Σας ανήκει αυτή η ομπρέλα;",
+      "etikett": "Δοτική · με το ρήμα gehören"
+    }
+  ]
+}

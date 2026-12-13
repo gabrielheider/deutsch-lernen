@@ -1,0 +1,904 @@
+{
+  "saetze": [
+    {
+      "id": "wp-0001",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Das Buch liegt in ___ Tasche.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Το βιβλίο είναι μέσα στην τσάντα.",
+      "etikett": "Δοτική · πού; (liegen)"
+    },
+    {
+      "id": "wp-0002",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Ich stelle die Milch in ___ Kühlschrank.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Βάζω το γάλα στο ψυγείο.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0003",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Mein Bruder arbeitet ___ Krankenhaus.",
+      "luecke": "im",
+      "optionen": [
+        "im",
+        "ins",
+        "dem",
+        "den"
+      ],
+      "el": "Ο αδελφός μου δουλεύει στο νοσοκομείο.",
+      "etikett": "Δοτική · πού; (arbeiten)"
+    },
+    {
+      "id": "wp-0004",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Wir fahren heute ___ Schwimmbad.",
+      "luecke": "ins",
+      "optionen": [
+        "ins",
+        "im",
+        "dem",
+        "der"
+      ],
+      "el": "Σήμερα πάμε στην πισίνα.",
+      "etikett": "Αιτιατική · προς τα πού; (fahren)"
+    },
+    {
+      "id": "wp-0005",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Oma wartet in ___ Küche.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Η γιαγιά περιμένει στην κουζίνα.",
+      "etikett": "Δοτική · πού; (warten)"
+    },
+    {
+      "id": "wp-0006",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Leg die Schlüssel bitte in ___ Schublade.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "den",
+        "dem"
+      ],
+      "el": "Βάλε τα κλειδιά, σε παρακαλώ, στο συρτάρι.",
+      "etikett": "Αιτιατική · προς τα πού; (legen)"
+    },
+    {
+      "id": "wp-0007",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Ich bringe die Kinder in ___ Schule.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "den",
+        "das"
+      ],
+      "el": "Πηγαίνω τα παιδιά στο σχολείο.",
+      "etikett": "Αιτιατική · προς τα πού; (bringen)"
+    },
+    {
+      "id": "wp-0008",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Die Jacke hängt ___ Schrank.",
+      "luecke": "im",
+      "optionen": [
+        "im",
+        "ins",
+        "dem",
+        "den"
+      ],
+      "el": "Το μπουφάν κρέμεται στην ντουλάπα.",
+      "etikett": "Δοτική · πού; (hängen)"
+    },
+    {
+      "id": "wp-0009",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Gehst du morgen ___ Büro?",
+      "luecke": "ins",
+      "optionen": [
+        "ins",
+        "im",
+        "dem",
+        "das"
+      ],
+      "el": "Πηγαίνεις αύριο στο γραφείο;",
+      "etikett": "Αιτιατική · προς τα πού; (gehen)"
+    },
+    {
+      "id": "wp-0010",
+      "stufe": "A1",
+      "gruppe": "in",
+      "de": "Wo ist Lena? Sie ist ___ Bad.",
+      "luecke": "im",
+      "optionen": [
+        "im",
+        "ins",
+        "der",
+        "die"
+      ],
+      "el": "Πού είναι η Λένα; Είναι στο μπάνιο.",
+      "etikett": "Δοτική · πού; (sein)"
+    },
+    {
+      "id": "wp-0011",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Der Mantel hängt an ___ Tür.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Το παλτό κρέμεται στην πόρτα.",
+      "etikett": "Δοτική · πού; (hängen)"
+    },
+    {
+      "id": "wp-0012",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Hängst du die Lampe an ___ Decke?",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "dem",
+        "den"
+      ],
+      "el": "Κρεμάς το φωτιστικό στο ταβάνι;",
+      "etikett": "Αιτιατική · προς τα πού; (hängen)"
+    },
+    {
+      "id": "wp-0013",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Wir sitzen alle ___ Tisch.",
+      "luecke": "am",
+      "optionen": [
+        "am",
+        "ans",
+        "im",
+        "ins"
+      ],
+      "el": "Καθόμαστε όλοι στο τραπέζι.",
+      "etikett": "Δοτική · πού; (sitzen)"
+    },
+    {
+      "id": "wp-0014",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Im Sommer fahren wir ___ Meer.",
+      "luecke": "ans",
+      "optionen": [
+        "ans",
+        "im",
+        "dem",
+        "der"
+      ],
+      "el": "Το καλοκαίρι πηγαίνουμε στη θάλασσα.",
+      "etikett": "Αιτιατική · προς τα πού; (fahren)"
+    },
+    {
+      "id": "wp-0015",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Das Regal steht an ___ Wand.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Το ράφι είναι ακουμπισμένο στον τοίχο.",
+      "etikett": "Δοτική · πού; (stehen)"
+    },
+    {
+      "id": "wp-0016",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Stell den Stuhl bitte ___ Fenster.",
+      "luecke": "ans",
+      "optionen": [
+        "ans",
+        "im",
+        "der",
+        "dem"
+      ],
+      "el": "Βάλε την καρέκλα, σε παρακαλώ, στο παράθυρο.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0017",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Wir liegen ___ Strand in der Sonne.",
+      "luecke": "am",
+      "optionen": [
+        "am",
+        "ans",
+        "im",
+        "ins"
+      ],
+      "el": "Ξαπλώνουμε στην παραλία στον ήλιο.",
+      "etikett": "Δοτική · πού; (liegen)"
+    },
+    {
+      "id": "wp-0018",
+      "stufe": "A1",
+      "gruppe": "an",
+      "de": "Setz dich bitte an ___ Tisch.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Κάθισε, σε παρακαλώ, στο τραπέζι.",
+      "etikett": "Αιτιατική · προς τα πού; (setzen)"
+    },
+    {
+      "id": "wp-0019",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Dein Handy liegt auf ___ Sofa.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Το κινητό σου είναι πάνω στον καναπέ.",
+      "etikett": "Δοτική · πού; (liegen)"
+    },
+    {
+      "id": "wp-0020",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Leg die Zeitung bitte auf ___ Tisch.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Βάλε την εφημερίδα, σε παρακαλώ, πάνω στο τραπέζι.",
+      "etikett": "Αιτιατική · προς τα πού; (legen)"
+    },
+    {
+      "id": "wp-0021",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Die Katze sitzt auf ___ Fensterbank.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Η γάτα κάθεται στο περβάζι.",
+      "etikett": "Δοτική · πού; (sitzen)"
+    },
+    {
+      "id": "wp-0022",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Ich setze das Baby auf ___ Stuhl.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "die",
+        "das"
+      ],
+      "el": "Καθίζω το μωρό στην καρέκλα.",
+      "etikett": "Αιτιατική · προς τα πού; (setzen)"
+    },
+    {
+      "id": "wp-0023",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Der Bauer arbeitet auf ___ Feld.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Ο αγρότης δουλεύει στο χωράφι.",
+      "etikett": "Δοτική · πού; (arbeiten)"
+    },
+    {
+      "id": "wp-0024",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Am Sonntag gehen wir auf ___ Markt.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Την Κυριακή πάμε στη λαϊκή αγορά.",
+      "etikett": "Αιτιατική · προς τα πού; (gehen)"
+    },
+    {
+      "id": "wp-0025",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Die Blumen stehen auf ___ Balkon.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "den",
+        "der",
+        "die"
+      ],
+      "el": "Τα λουλούδια είναι στο μπαλκόνι.",
+      "etikett": "Δοτική · πού; (stehen)"
+    },
+    {
+      "id": "wp-0026",
+      "stufe": "A1",
+      "gruppe": "auf",
+      "de": "Ich bringe die Koffer auf ___ Dachboden.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Ανεβάζω τις βαλίτσες στη σοφίτα.",
+      "etikett": "Αιτιατική · προς τα πού; (bringen)"
+    },
+    {
+      "id": "wp-0027",
+      "stufe": "A1",
+      "gruppe": "über",
+      "de": "Über ___ Sofa hängt ein großes Bild.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Πάνω από τον καναπέ κρέμεται ένας μεγάλος πίνακας.",
+      "etikett": "Δοτική · πού; (hängen)"
+    },
+    {
+      "id": "wp-0028",
+      "stufe": "A1",
+      "gruppe": "über",
+      "de": "Ich hänge die Lampe über ___ Esstisch.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Κρεμάω το φωτιστικό πάνω από το τραπέζι της τραπεζαρίας.",
+      "etikett": "Αιτιατική · προς τα πού; (hängen)"
+    },
+    {
+      "id": "wp-0029",
+      "stufe": "A1",
+      "gruppe": "über",
+      "de": "Wir gehen zu Fuß über ___ Brücke.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "dem",
+        "den"
+      ],
+      "el": "Περνάμε τη γέφυρα με τα πόδια.",
+      "etikett": "Αιτιατική · προς τα πού; (gehen)"
+    },
+    {
+      "id": "wp-0030",
+      "stufe": "A1",
+      "gruppe": "über",
+      "de": "Wir wohnen über ___ Bäckerei.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Μένουμε πάνω από το αρτοποιείο.",
+      "etikett": "Δοτική · πού; (wohnen)"
+    },
+    {
+      "id": "wp-0031",
+      "stufe": "A1",
+      "gruppe": "über",
+      "de": "Leg die Decke über ___ Kind.",
+      "luecke": "das",
+      "optionen": [
+        "das",
+        "dem",
+        "der",
+        "den"
+      ],
+      "el": "Σκέπασε το παιδί με την κουβέρτα.",
+      "etikett": "Αιτιατική · προς τα πού; (legen)"
+    },
+    {
+      "id": "wp-0032",
+      "stufe": "A1",
+      "gruppe": "unter",
+      "de": "Die Schuhe stehen unter ___ Bett.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Τα παπούτσια είναι κάτω από το κρεβάτι.",
+      "etikett": "Δοτική · πού; (stehen)"
+    },
+    {
+      "id": "wp-0033",
+      "stufe": "A1",
+      "gruppe": "unter",
+      "de": "Ich lege den Schlüssel unter ___ Matte.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "dem",
+        "den"
+      ],
+      "el": "Βάζω το κλειδί κάτω από το χαλάκι.",
+      "etikett": "Αιτιατική · προς τα πού; (legen)"
+    },
+    {
+      "id": "wp-0034",
+      "stufe": "A1",
+      "gruppe": "unter",
+      "de": "Die Kinder sitzen unter ___ Baum.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "den",
+        "der",
+        "die"
+      ],
+      "el": "Τα παιδιά κάθονται κάτω από το δέντρο.",
+      "etikett": "Δοτική · πού; (sitzen)"
+    },
+    {
+      "id": "wp-0035",
+      "stufe": "A1",
+      "gruppe": "unter",
+      "de": "Stell den Eimer bitte unter ___ Wasserhahn.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Βάλε τον κουβά, σε παρακαλώ, κάτω από τη βρύση.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0036",
+      "stufe": "A1",
+      "gruppe": "unter",
+      "de": "Wir warten unter ___ Dach, weil es regnet.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Περιμένουμε κάτω από τη στέγη, γιατί βρέχει.",
+      "etikett": "Δοτική · πού; (warten)"
+    },
+    {
+      "id": "wp-0037",
+      "stufe": "A1",
+      "gruppe": "vor",
+      "de": "Das Auto steht vor ___ Haus.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Το αυτοκίνητο είναι μπροστά στο σπίτι.",
+      "etikett": "Δοτική · πού; (stehen)"
+    },
+    {
+      "id": "wp-0038",
+      "stufe": "A1",
+      "gruppe": "vor",
+      "de": "Ich stelle das Fahrrad vor ___ Tür.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "dem",
+        "den"
+      ],
+      "el": "Βάζω το ποδήλατο μπροστά στην πόρτα.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0039",
+      "stufe": "A1",
+      "gruppe": "vor",
+      "de": "Wir warten vor ___ Kino.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Περιμένουμε έξω από τον κινηματογράφο.",
+      "etikett": "Δοτική · πού; (warten)"
+    },
+    {
+      "id": "wp-0040",
+      "stufe": "A1",
+      "gruppe": "vor",
+      "de": "Fahr das Auto bitte vor ___ Garage.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "der",
+        "dem",
+        "den"
+      ],
+      "el": "Πήγαινε το αυτοκίνητο, σε παρακαλώ, μπροστά στο γκαράζ.",
+      "etikett": "Αιτιατική · προς τα πού; (fahren)"
+    },
+    {
+      "id": "wp-0041",
+      "stufe": "A1",
+      "gruppe": "vor",
+      "de": "Die Schüler stehen vor ___ Schule.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Οι μαθητές στέκονται μπροστά στο σχολείο.",
+      "etikett": "Δοτική · πού; (stehen)"
+    },
+    {
+      "id": "wp-0042",
+      "stufe": "A1",
+      "gruppe": "vor",
+      "de": "Setz dich nicht so nah vor ___ Fernseher!",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Μην κάθεσαι τόσο κοντά μπροστά στην τηλεόραση!",
+      "etikett": "Αιτιατική · προς τα πού; (setzen)"
+    },
+    {
+      "id": "wp-0043",
+      "stufe": "A1",
+      "gruppe": "hinter",
+      "de": "Der Parkplatz ist hinter ___ Supermarkt.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "den",
+        "der",
+        "die"
+      ],
+      "el": "Ο χώρος στάθμευσης είναι πίσω από το σούπερ μάρκετ.",
+      "etikett": "Δοτική · πού; (sein)"
+    },
+    {
+      "id": "wp-0044",
+      "stufe": "A1",
+      "gruppe": "hinter",
+      "de": "Wir stellen die Fahrräder hinter ___ Haus.",
+      "luecke": "das",
+      "optionen": [
+        "das",
+        "dem",
+        "der",
+        "den"
+      ],
+      "el": "Βάζουμε τα ποδήλατα πίσω από το σπίτι.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0045",
+      "stufe": "A1",
+      "gruppe": "hinter",
+      "de": "Mein Schlüssel liegt hinter ___ Kommode.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Το κλειδί μου είναι πίσω από τη συρταριέρα.",
+      "etikett": "Δοτική · πού; (liegen)"
+    },
+    {
+      "id": "wp-0046",
+      "stufe": "A1",
+      "gruppe": "hinter",
+      "de": "Ich setze mich im Bus hinter ___ Fahrer.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Στο λεωφορείο κάθομαι πίσω από τον οδηγό.",
+      "etikett": "Αιτιατική · προς τα πού; (setzen)"
+    },
+    {
+      "id": "wp-0047",
+      "stufe": "A1",
+      "gruppe": "hinter",
+      "de": "Wir wohnen hinter ___ Bahnhof.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "den",
+        "der",
+        "die"
+      ],
+      "el": "Μένουμε πίσω από τον σταθμό.",
+      "etikett": "Δοτική · πού; (wohnen)"
+    },
+    {
+      "id": "wp-0048",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Im Kino sitze ich gern neben ___ Ausgang.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "den",
+        "der",
+        "die"
+      ],
+      "el": "Στον κινηματογράφο μου αρέσει να κάθομαι δίπλα στην έξοδο.",
+      "etikett": "Δοτική · πού; (sitzen)"
+    },
+    {
+      "id": "wp-0049",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Setz dich bitte neben ___ Opa.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Κάθισε, σε παρακαλώ, δίπλα στον παππού.",
+      "etikett": "Αιτιατική · προς τα πού; (setzen)"
+    },
+    {
+      "id": "wp-0050",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Der Mülleimer steht neben ___ Eingang.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "den",
+        "der",
+        "die"
+      ],
+      "el": "Ο κάδος σκουπιδιών είναι δίπλα στην είσοδο.",
+      "etikett": "Δοτική · πού; (stehen)"
+    },
+    {
+      "id": "wp-0051",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Ich stelle die Lampe neben ___ Bett.",
+      "luecke": "das",
+      "optionen": [
+        "das",
+        "dem",
+        "der",
+        "den"
+      ],
+      "el": "Βάζω το φωτιστικό δίπλα στο κρεβάτι.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0052",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Meine Oma wohnt neben ___ Kirche.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Η γιαγιά μου μένει δίπλα στην εκκλησία.",
+      "etikett": "Δοτική · πού; (wohnen)"
+    },
+    {
+      "id": "wp-0053",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Leg das Messer bitte neben ___ Teller.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "dem",
+        "der",
+        "die"
+      ],
+      "el": "Βάλε το μαχαίρι, σε παρακαλώ, δίπλα στο πιάτο.",
+      "etikett": "Αιτιατική · προς τα πού; (legen)"
+    },
+    {
+      "id": "wp-0054",
+      "stufe": "A1",
+      "gruppe": "neben",
+      "de": "Der Supermarkt ist neben ___ Post.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Το σούπερ μάρκετ είναι δίπλα στο ταχυδρομείο.",
+      "etikett": "Δοτική · πού; (sein)"
+    },
+    {
+      "id": "wp-0055",
+      "stufe": "A1",
+      "gruppe": "zwischen",
+      "de": "Die Apotheke liegt zwischen ___ Bank und dem Café.",
+      "luecke": "der",
+      "optionen": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "el": "Το φαρμακείο είναι ανάμεσα στην τράπεζα και το καφέ.",
+      "etikett": "Δοτική · πού; (liegen)"
+    },
+    {
+      "id": "wp-0056",
+      "stufe": "A1",
+      "gruppe": "zwischen",
+      "de": "Stell den Tisch zwischen ___ Sofa und den Sessel.",
+      "luecke": "das",
+      "optionen": [
+        "das",
+        "dem",
+        "der",
+        "den"
+      ],
+      "el": "Βάλε το τραπέζι ανάμεσα στον καναπέ και την πολυθρόνα.",
+      "etikett": "Αιτιατική · προς τα πού; (stellen)"
+    },
+    {
+      "id": "wp-0057",
+      "stufe": "A1",
+      "gruppe": "zwischen",
+      "de": "Das Baby sitzt zwischen ___ Eltern.",
+      "luecke": "den",
+      "optionen": [
+        "den",
+        "die",
+        "dem",
+        "der"
+      ],
+      "el": "Το μωρό κάθεται ανάμεσα στους γονείς.",
+      "etikett": "Δοτική · πού; (sitzen)"
+    },
+    {
+      "id": "wp-0058",
+      "stufe": "A1",
+      "gruppe": "zwischen",
+      "de": "Ich setze mich zwischen ___ Kinder.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "den",
+        "der",
+        "dem"
+      ],
+      "el": "Κάθομαι ανάμεσα στα παιδιά.",
+      "etikett": "Αιτιατική · προς τα πού; (setzen)"
+    },
+    {
+      "id": "wp-0059",
+      "stufe": "A1",
+      "gruppe": "zwischen",
+      "de": "Mein Platz ist zwischen ___ Fenster und der Tür.",
+      "luecke": "dem",
+      "optionen": [
+        "dem",
+        "das",
+        "der",
+        "den"
+      ],
+      "el": "Η θέση μου είναι ανάμεσα στο παράθυρο και την πόρτα.",
+      "etikett": "Δοτική · πού; (sein)"
+    },
+    {
+      "id": "wp-0060",
+      "stufe": "A1",
+      "gruppe": "zwischen",
+      "de": "Ich lege das Foto zwischen ___ Seiten.",
+      "luecke": "die",
+      "optionen": [
+        "die",
+        "den",
+        "der",
+        "dem"
+      ],
+      "el": "Βάζω τη φωτογραφία ανάμεσα στις σελίδες.",
+      "etikett": "Αιτιατική · προς τα πού; (legen)"
+    }
+  ]
+}
